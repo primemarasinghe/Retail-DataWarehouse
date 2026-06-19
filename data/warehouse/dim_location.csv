@@ -1,0 +1,3820 @@
+location_key,city,state,region,country
+1,Los Angeles,California,West,United States
+2,San Francisco,California,West,United States
+3,San Diego,California,West,United States
+4,Roseville,California,West,United States
+5,Huntington Beach,California,West,United States
+6,Burbank,California,West,United States
+7,Pomona,California,West,United States
+8,Vallejo,California,West,United States
+9,Lodi,California,West,United States
+10,San Gabriel,California,West,United States
+11,San Jose,California,West,United States
+12,Riverside,California,West,United States
+13,Vacaville,California,West,United States
+14,Escondido,California,West,United States
+15,Santa Clara,California,West,United States
+16,Chula Vista,California,West,United States
+17,Long Beach,California,West,United States
+18,Manteca,California,West,United States
+19,Pasadena,California,West,United States
+20,Redondo Beach,California,West,United States
+21,Brentwood,California,West,United States
+22,Fresno,California,West,United States
+23,Oakland,California,West,United States
+24,Moreno Valley,California,West,United States
+25,Anaheim,California,West,United States
+26,Lancaster,California,West,United States
+27,San Bernardino,California,West,United States
+28,Santa Maria,California,West,United States
+29,Oxnard,California,West,United States
+30,Yucaipa,California,West,United States
+31,Murrieta,California,West,United States
+32,Redlands,California,West,United States
+33,Santa Barbara,California,West,United States
+34,Rancho Cucamonga,California,West,United States
+35,Salinas,California,West,United States
+36,Santa Ana,California,West,United States
+37,Lakewood,California,West,United States
+38,Chico,California,West,United States
+39,San Clemente,California,West,United States
+40,Mission Viejo,California,West,United States
+41,Visalia,California,West,United States
+42,Lake Forest,California,West,United States
+43,San Luis Obispo,California,West,United States
+44,Morgan Hill,California,West,United States
+45,Sacramento,California,West,United States
+46,Torrance,California,West,United States
+47,Fairfield,California,West,United States
+48,Westminster,California,West,United States
+49,Thousand Oaks,California,West,United States
+50,San Mateo,California,West,United States
+51,Apple Valley,California,West,United States
+52,Concord,California,West,United States
+53,Inglewood,California,West,United States
+54,Bakersfield,California,West,United States
+55,Camarillo,California,West,United States
+56,Woodland,California,West,United States
+57,Danville,California,West,United States
+58,Coachella,California,West,United States
+59,Sunnyvale,California,West,United States
+60,Costa Mesa,California,West,United States
+61,Davis,California,West,United States
+62,Laguna Niguel,California,West,United States
+63,Stockton,California,West,United States
+64,Oceanside,California,West,United States
+65,Antioch,California,West,United States
+66,Troy,New York,East,United States
+67,Watertown,New York,East,United States
+68,Long Beach,New York,East,United States
+69,New Rochelle,New York,East,United States
+70,Rochester,New York,East,United States
+71,Lindenhurst,New York,East,United States
+72,Oceanside,New York,East,United States
+73,Niagara Falls,New York,East,United States
+74,Mount Vernon,New York,East,United States
+75,Auburn,New York,East,United States
+76,Rome,New York,East,United States
+77,Hempstead,New York,East,United States
+78,Yonkers,New York,East,United States
+79,Utica,New York,East,United States
+80,Freeport,New York,East,United States
+81,Buffalo,New York,East,United States
+82,New York City,New York,East,United States
+83,Seattle,Washington,West,United States
+84,Kent,Washington,West,United States
+85,Bellevue,Washington,West,United States
+86,Pasco,Washington,West,United States
+87,Edmonds,Washington,West,United States
+88,Olympia,Washington,West,United States
+89,Spokane,Washington,West,United States
+90,Des Moines,Washington,West,United States
+91,Redmond,Washington,West,United States
+92,Covington,Washington,West,United States
+93,Marysville,Washington,West,United States
+94,Vancouver,Washington,West,United States
+95,Longview,Washington,West,United States
+96,Renton,Washington,West,United States
+97,Las Vegas,Nevada,West,United States
+98,Logan,Utah,West,United States
+99,Great Falls,Montana,West,United States
+100,West Jordan,Utah,West,United States
+101,Murray,Utah,West,United States
+102,North Las Vegas,Nevada,West,United States
+103,Pleasant Grove,Utah,West,United States
+104,Reno,Nevada,West,United States
+105,Albuquerque,New Mexico,West,United States
+106,Provo,Utah,West,United States
+107,Salt Lake City,Utah,West,United States
+108,Caldwell,Idaho,West,United States
+109,Bozeman,Montana,West,United States
+110,Las Cruces,New Mexico,West,United States
+111,Farmington,New Mexico,West,United States
+112,Orem,Utah,West,United States
+113,Layton,Utah,West,United States
+114,Santa Fe,New Mexico,West,United States
+115,Sparks,Nevada,West,United States
+116,Pocatello,Idaho,West,United States
+117,Carlsbad,New Mexico,West,United States
+118,Helena,Montana,West,United States
+119,Meridian,Idaho,West,United States
+120,Baltimore,Maryland,East,United States
+121,Dover,New Hampshire,East,United States
+122,Meriden,Connecticut,East,United States
+123,Newark,Delaware,East,United States
+124,Bristol,Connecticut,East,United States
+125,Bangor,Maine,East,United States
+126,Fairfield,Connecticut,East,United States
+127,Dover,Delaware,East,United States
+128,Concord,New Hampshire,East,United States
+129,Cranston,Rhode Island,East,United States
+130,Wilmington,Delaware,East,United States
+131,Clinton,Maryland,East,United States
+132,Providence,Rhode Island,East,United States
+133,Columbia,Maryland,East,United States
+134,Norwich,Connecticut,East,United States
+135,Washington,District of Columbia,East,United States
+136,Woonsocket,Rhode Island,East,United States
+137,Manchester,Connecticut,East,United States
+138,Lewiston,Maine,East,United States
+139,Rockville,Maryland,East,United States
+140,Middletown,Connecticut,East,United States
+141,Burlington,Vermont,East,United States
+142,Milford,Connecticut,East,United States
+143,Waterbury,Connecticut,East,United States
+144,Warwick,Rhode Island,East,United States
+145,Shelton,Connecticut,East,United States
+146,Laurel,Maryland,East,United States
+147,Wheeling,West Virginia,East,United States
+148,Nashua,New Hampshire,East,United States
+149,Hagerstown,Maryland,East,United States
+150,Revere,Massachusetts,East,United States
+151,Lawrence,Massachusetts,East,United States
+152,Lowell,Massachusetts,East,United States
+153,Everett,Massachusetts,East,United States
+154,Beverly,Massachusetts,East,United States
+155,Leominster,Massachusetts,East,United States
+156,Franklin,Massachusetts,East,United States
+157,New Bedford,Massachusetts,East,United States
+158,Cambridge,Massachusetts,East,United States
+159,Quincy,Massachusetts,East,United States
+160,Andover,Massachusetts,East,United States
+161,Malden,Massachusetts,East,United States
+162,Lakewood,New Jersey,East,United States
+163,Plainfield,New Jersey,East,United States
+164,Hackensack,New Jersey,East,United States
+165,Clifton,New Jersey,East,United States
+166,Orange,New Jersey,East,United States
+167,Perth Amboy,New Jersey,East,United States
+168,Paterson,New Jersey,East,United States
+169,Vineland,New Jersey,East,United States
+170,Bayonne,New Jersey,East,United States
+171,Morristown,New Jersey,East,United States
+172,Westfield,New Jersey,East,United States
+173,Atlantic City,New Jersey,East,United States
+174,Passaic,New Jersey,East,United States
+175,Belleville,New Jersey,East,United States
+176,Bridgeton,New Jersey,East,United States
+177,East Orange,New Jersey,East,United States
+178,New Brunswick,New Jersey,East,United States
+179,Athens,Georgia,South,United States
+180,Marietta,Georgia,South,United States
+181,Roswell,Georgia,South,United States
+182,Atlanta,Georgia,South,United States
+183,Woodstock,Georgia,South,United States
+184,Columbus,Georgia,South,United States
+185,Macon,Georgia,South,United States
+186,Sandy Springs,Georgia,South,United States
+187,East Point,Georgia,South,United States
+188,Smyrna,Georgia,South,United States
+189,Warner Robins,Georgia,South,United States
+190,Henderson,Kentucky,South,United States
+191,Richmond,Kentucky,South,United States
+192,Louisville,Kentucky,South,United States
+193,Owensboro,Kentucky,South,United States
+194,Florence,Kentucky,South,United States
+195,Georgetown,Kentucky,South,United States
+196,Murray,Kentucky,South,United States
+197,Bossier City,Louisiana,South,United States
+198,Jonesboro,Arkansas,South,United States
+199,Columbia,South Carolina,South,United States
+200,Jackson,Mississippi,South,United States
+201,Lafayette,Louisiana,South,United States
+202,Lake Charles,Louisiana,South,United States
+203,Southaven,Mississippi,South,United States
+204,Little Rock,Arkansas,South,United States
+205,Fayetteville,Arkansas,South,United States
+206,Montgomery,Alabama,South,United States
+207,Rock Hill,South Carolina,South,United States
+208,Florence,Alabama,South,United States
+209,Decatur,Alabama,South,United States
+210,Auburn,Alabama,South,United States
+211,Huntsville,Alabama,South,United States
+212,Florence,South Carolina,South,United States
+213,Monroe,Louisiana,South,United States
+214,North Charleston,South Carolina,South,United States
+215,Gulfport,Mississippi,South,United States
+216,Hot Springs,Arkansas,South,United States
+217,Hattiesburg,Mississippi,South,United States
+218,Kenner,Louisiana,South,United States
+219,Mobile,Alabama,South,United States
+220,Tuscaloosa,Alabama,South,United States
+221,Hoover,Alabama,South,United States
+222,Rogers,Arkansas,South,United States
+223,Pine Bluff,Arkansas,South,United States
+224,Springdale,Arkansas,South,United States
+225,Summerville,South Carolina,South,United States
+226,Chesapeake,Virginia,South,United States
+227,Alexandria,Virginia,South,United States
+228,Arlington,Virginia,South,United States
+229,Virginia Beach,Virginia,South,United States
+230,Waynesboro,Virginia,South,United States
+231,Richmond,Virginia,South,United States
+232,Harrisonburg,Virginia,South,United States
+233,Springfield,Virginia,South,United States
+234,Hampton,Virginia,South,United States
+235,Suffolk,Virginia,South,United States
+236,Newport News,Virginia,South,United States
+237,Salem,Virginia,South,United States
+238,Charlottesville,Virginia,South,United States
+239,Lafayette,Indiana,Central,United States
+240,Portage,Indiana,Central,United States
+241,Bloomington,Indiana,Central,United States
+242,Indianapolis,Indiana,Central,United States
+243,Columbus,Indiana,Central,United States
+244,Richmond,Indiana,Central,United States
+245,New Castle,Indiana,Central,United States
+246,New Albany,Indiana,Central,United States
+247,South Bend,Indiana,Central,United States
+248,Noblesville,Indiana,Central,United States
+249,Lawrence,Indiana,Central,United States
+250,Mishawaka,Indiana,Central,United States
+251,La Porte,Indiana,Central,United States
+252,Elkhart,Indiana,Central,United States
+253,Greenwood,Indiana,Central,United States
+254,Lakeville,Minnesota,Central,United States
+255,Apple Valley,Minnesota,Central,United States
+256,Minneapolis,Minnesota,Central,United States
+257,Coon Rapids,Minnesota,Central,United States
+258,Cottage Grove,Minnesota,Central,United States
+259,Woodbury,Minnesota,Central,United States
+260,Eagan,Minnesota,Central,United States
+261,Rochester,Minnesota,Central,United States
+262,Roseville,Minnesota,Central,United States
+263,Saint Paul,Minnesota,Central,United States
+264,Maple Grove,Minnesota,Central,United States
+265,Rapid City,South Dakota,Central,United States
+266,Columbia,Missouri,Central,United States
+267,Des Moines,Iowa,Central,United States
+268,Appleton,Wisconsin,Central,United States
+269,Eau Claire,Wisconsin,Central,United States
+270,Lawton,Oklahoma,Central,United States
+271,Sioux Falls,South Dakota,Central,United States
+272,Springfield,Missouri,Central,United States
+273,Saint Charles,Missouri,Central,United States
+274,Tulsa,Oklahoma,Central,United States
+275,Olathe,Kansas,Central,United States
+276,Omaha,Nebraska,Central,United States
+277,Wausau,Wisconsin,Central,United States
+278,Madison,Wisconsin,Central,United States
+279,Saint Louis,Missouri,Central,United States
+280,Garden City,Kansas,Central,United States
+281,Kenosha,Wisconsin,Central,United States
+282,Milwaukee,Wisconsin,Central,United States
+283,Norfolk,Nebraska,Central,United States
+284,Wichita,Kansas,Central,United States
+285,Kirkwood,Missouri,Central,United States
+286,Dubuque,Iowa,Central,United States
+287,Oklahoma City,Oklahoma,Central,United States
+288,Superior,Wisconsin,Central,United States
+289,Broken Arrow,Oklahoma,Central,United States
+290,Franklin,Wisconsin,Central,United States
+291,La Crosse,Wisconsin,Central,United States
+292,West Allis,Wisconsin,Central,United States
+293,Sheboygan,Wisconsin,Central,United States
+294,Waukesha,Wisconsin,Central,United States
+295,Iowa City,Iowa,Central,United States
+296,Urbandale,Iowa,Central,United States
+297,Edmond,Oklahoma,Central,United States
+298,Overland Park,Kansas,Central,United States
+299,Marion,Iowa,Central,United States
+300,Fremont,Nebraska,Central,United States
+301,Muskogee,Oklahoma,Central,United States
+302,Fargo,North Dakota,Central,United States
+303,Waterloo,Iowa,Central,United States
+304,Independence,Missouri,Central,United States
+305,Green Bay,Wisconsin,Central,United States
+306,Grand Island,Nebraska,Central,United States
+307,Aberdeen,South Dakota,Central,United States
+308,Burlington,Iowa,Central,United States
+309,Westland,Michigan,Central,United States
+310,Detroit,Michigan,Central,United States
+311,Royal Oak,Michigan,Central,United States
+312,Dearborn Heights,Michigan,Central,United States
+313,Jackson,Michigan,Central,United States
+314,Midland,Michigan,Central,United States
+315,Trenton,Michigan,Central,United States
+316,Grand Rapids,Michigan,Central,United States
+317,Taylor,Michigan,Central,United States
+318,Sterling Heights,Michigan,Central,United States
+319,Lansing,Michigan,Central,United States
+320,Holland,Michigan,Central,United States
+321,Lincoln Park,Michigan,Central,United States
+322,Ann Arbor,Michigan,Central,United States
+323,Dearborn,Michigan,Central,United States
+324,Roseville,Michigan,Central,United States
+325,Canton,Michigan,Central,United States
+326,Saginaw,Michigan,Central,United States
+327,Echirolles,RhÃ´ne-Alpes,Central,France
+328,Noisy-le-Sec,Ile-de-France,Central,France
+329,Carcassonne,Languedoc-Roussillon,Central,France
+330,Versailles,Ile-de-France,Central,France
+331,Argenteuil,Ile-de-France,Central,France
+332,Rennes,Brittany,Central,France
+333,Brest,Brittany,Central,France
+334,La Baule-Escoublac,Pays de la Loire,Central,France
+335,Marseille,Provence-Alpes-CÃ´te d'Azur,Central,France
+336,Lunel,Languedoc-Roussillon,Central,France
+337,Rouen,Upper Normandy,Central,France
+338,Corbeil-Essonnes,Ile-de-France,Central,France
+339,Annecy,RhÃ´ne-Alpes,Central,France
+340,Angers,Pays de la Loire,Central,France
+341,Massy,Ile-de-France,Central,France
+342,Mont-de-Marsan,Aquitaine,Central,France
+343,Montargis,Centre,Central,France
+344,Caen,Lower Normandy,Central,France
+345,Boulogne-Billancourt,Ile-de-France,Central,France
+346,Cournon-d'Auvergne,Auvergne,Central,France
+347,Auxerre,Burgundy,Central,France
+348,Nancy,Lorraine,Central,France
+349,Faches-Thumesnil,Nord-Pas-de-Calais,Central,France
+350,Sanary-sur-Mer,Provence-Alpes-CÃ´te d'Azur,Central,France
+351,Pontoise,Ile-de-France,Central,France
+352,Bergerac,Aquitaine,Central,France
+353,Alfortville,Ile-de-France,Central,France
+354,Tournefeuille,Midi-PyrÃ©nÃ©es,Central,France
+355,Albertville,RhÃ´ne-Alpes,Central,France
+356,Lyon,RhÃ´ne-Alpes,Central,France
+357,Champigny-sur-Marne,Ile-de-France,Central,France
+358,Aix-en-Provence,Provence-Alpes-CÃ´te d'Azur,Central,France
+359,Lanester,Brittany,Central,France
+360,Bayonne,Aquitaine,Central,France
+361,Palaiseau,Ile-de-France,Central,France
+362,Paris,Ile-de-France,Central,France
+363,Lorient,Brittany,Central,France
+364,Moissy-Cramayel,Ile-de-France,Central,France
+365,Vichy,Auvergne,Central,France
+366,Clermont-Ferrand,Auvergne,Central,France
+367,Cholet,Pays de la Loire,Central,France
+368,Antony,Ile-de-France,Central,France
+369,Saint-Chamond,RhÃ´ne-Alpes,Central,France
+370,Les Lilas,Ile-de-France,Central,France
+371,Bordeaux,Aquitaine,Central,France
+372,Nantes,Pays de la Loire,Central,France
+373,Villeneuve-sur-Lot,Aquitaine,Central,France
+374,Cormeilles-en-Parisis,Ile-de-France,Central,France
+375,Bagnolet,Ile-de-France,Central,France
+376,Sartrouville,Ile-de-France,Central,France
+377,Marignane,Provence-Alpes-CÃ´te d'Azur,Central,France
+378,Pessac,Aquitaine,Central,France
+379,Bochum,North Rhine-Westphalia,Central,Germany
+380,Soyapango,San Salvador,Central,El Salvador
+381,Leverkusen,North Rhine-Westphalia,Central,Germany
+382,San Salvador,San Salvador,Central,El Salvador
+383,Arnsberg,North Rhine-Westphalia,Central,Germany
+384,Wuppertal,North Rhine-Westphalia,Central,Germany
+385,Delgado,San Salvador,Central,El Salvador
+386,Huehuetenango,Huehuetenango,Central,Guatemala
+387,Vienna,Vienna,Central,Austria
+388,Managua,Managua,Central,Nicaragua
+389,Munich,Bavaria,Central,Germany
+390,Villa Nueva,Guatemala,Central,Guatemala
+391,Guatemala City,Guatemala,Central,Guatemala
+392,Rostock,Mecklenburg-Vorpommern,Central,Germany
+393,Freiburg,Baden-WÃ¼rttemberg,Central,Germany
+394,Hamburg,Hamburg,Central,Germany
+395,Mixco,Guatemala,Central,Guatemala
+396,Halle,North Rhine-Westphalia,Central,Germany
+397,Gronau,North Rhine-Westphalia,Central,Germany
+398,Masaya,Masaya,Central,Nicaragua
+399,Bremen,Bremen,Central,Germany
+400,Offenburg,Baden-WÃ¼rttemberg,Central,Germany
+401,Dorsten,North Rhine-Westphalia,Central,Germany
+402,Potsdam,Brandenburg,Central,Germany
+403,Duisburg,North Rhine-Westphalia,Central,Germany
+404,Grevenbroich,North Rhine-Westphalia,Central,Germany
+405,Solingen,North Rhine-Westphalia,Central,Germany
+406,Aschaffenburg,Bavaria,Central,Germany
+407,Munster,Lower Saxony,Central,Germany
+408,Granada,Granada,Central,Nicaragua
+409,Erfurt,Thuringia,Central,Germany
+410,Remscheid,North Rhine-Westphalia,Central,Germany
+411,Antiguo CuscatlÃ¡n,La Libertad,Central,El Salvador
+412,Mejicanos,San Salvador,Central,El Salvador
+413,Dortmund,North Rhine-Westphalia,Central,Germany
+414,Apopa,San Salvador,Central,El Salvador
+415,Villa Canales,Guatemala,Central,Guatemala
+416,Santa Ana,Santa Ana,Central,El Salvador
+417,Ghent,East Flanders,Central,Belgium
+418,Ilopango,San Salvador,Central,El Salvador
+419,Petapa,Guatemala,Central,Guatemala
+420,Genk,Limburg,Central,Belgium
+421,Sonsonate,Sonsonate,Central,El Salvador
+422,Berne,Bern,Central,Switzerland
+423,Mainz,Rhineland-Palatinate,Central,Germany
+424,Chinautla,Guatemala,Central,Guatemala
+425,Matagalpa,Matagalpa,Central,Nicaragua
+426,Offenbach,Hesse,Central,Germany
+427,Cologne,North Rhine-Westphalia,Central,Germany
+428,Escuintla,Escuintla,Central,Guatemala
+429,LeÃ³n,LeÃ³n,Central,Nicaragua
+430,Trapani,Sicily,South,Italy
+431,Bloemfontein,Free State,Africa,South Africa
+432,Hyderabad,Telangana,Central Asia,India
+433,Kowloon,Hong Kong,North Asia,Hong Kong
+434,Johannesburg,Gauteng,Africa,South Africa
+435,Kisangani,Orientale,Africa,Democratic Republic of the Congo
+436,Palma Soriano,Santiago de Cuba,Caribbean,Cuba
+437,Wigan,England,North,United Kingdom
+438,Barcelona,Catalonia,South,Spain
+439,Ponferrada,Castile and LeÃ³n,South,Spain
+440,Ufa,Bashkortostan,EMEA,Russia
+441,Jieyang,Guangdong,North Asia,China
+442,Niamey,Niamey,Africa,Niger
+443,Doha,Ad Dawhah,EMEA,Qatar
+444,Blenheim,Marlborough,Oceania,New Zealand
+445,Puebla,Puebla,North,Mexico
+446,Taizhou,Jiangsu,North Asia,China
+447,Cuajimalpa,Distrito Federal,North,Mexico
+448,Madurai,Tamil Nadu,Central Asia,India
+449,Ipoh,Perak,Southeast Asia,Malaysia
+450,Shenyang,Liaoning,North Asia,China
+451,Hastings,England,North,United Kingdom
+452,Jabalpur,Madhya Pradesh,Central Asia,India
+453,Lublin,Lublin,EMEA,Poland
+454,Hapur,Uttar Pradesh,Central Asia,India
+455,Guntur,Andhra Pradesh,Central Asia,India
+456,CancÃºn,Quintana Roo,North,Mexico
+457,Fianarantsoa,Haute-Matsiatra,Africa,Madagascar
+458,Mosul,Ninawa,EMEA,Iraq
+459,Cotia,SÃ£o Paulo,South,Brazil
+460,Manzanillo,Granma,Caribbean,Cuba
+461,ObregÃ³n,Sonora,North,Mexico
+462,BogotÃ¡,Bogota,South,Colombia
+463,Guadalajara,Jalisco,North,Mexico
+464,Valencia,Valenciana,South,Spain
+465,Madrid,Madrid,South,Spain
+466,GuantÃ¡namo,GuantÃ¡namo,Caribbean,Cuba
+467,Brahmapur,Odisha,Central Asia,India
+468,Jeddah,Makkah,EMEA,Saudi Arabia
+469,Port Said,Bur Sa'id,Africa,Egypt
+470,Santa Rosa,Rio Grande do Sul,South,Brazil
+471,Bebington,England,North,United Kingdom
+472,Saveh,Markazi,EMEA,Iran
+473,Bhilai,Chhattisgarh,Central Asia,India
+474,Ivano-Frankivs'k,Ivano-Frankivsk,EMEA,Ukraine
+475,Turin,Piedmont,South,Italy
+476,Cheltenham,England,North,United Kingdom
+477,Matsubara,Oita,North Asia,Japan
+478,Cairo,Al Qahirah,Africa,Egypt
+479,Taiyuan,Shanxi,North Asia,China
+480,Pune,Maharashtra,Central Asia,India
+481,Villahermosa,Tabasco,North,Mexico
+482,Yichun,Jiangxi,North Asia,China
+483,Aurangabad,Maharashtra,Central Asia,India
+484,San AndrÃ©s Tuxtla,Veracruz,North,Mexico
+485,Jaipur,Rajasthan,Central Asia,India
+486,Marrakech,Marrakech-Tensift-El Haouz,Africa,Morocco
+487,New Plymouth,Taranaki,Oceania,New Zealand
+488,Mathura,Uttar Pradesh,Central Asia,India
+489,Nottingham,England,North,United Kingdom
+490,Kuantan,Pahang,Southeast Asia,Malaysia
+491,Hengyang,Hunan,North Asia,China
+492,Pingxiang,Jiangxi,North Asia,China
+493,Yaounde,Centre,Africa,Cameroon
+494,Tengzhou,Shandong,North Asia,China
+495,Mexico City,Distrito Federal,North,Mexico
+496,Tianjin,Tianjin,North Asia,China
+497,Rancagua,O'Higgins,South,Chile
+498,Pinar del RÃ­o,Pinar del RÃ­o,Caribbean,Cuba
+499,Leeds,England,North,United Kingdom
+500,San JosÃ© de las Lajas,Mayabeque,Caribbean,Cuba
+501,Venice,Veneto,South,Italy
+502,Kumasi,Ashanti,Africa,Ghana
+503,Aylesbury,England,North,United Kingdom
+504,Jiutai,Jilin,North Asia,China
+505,San Fernando,San Fernando,Caribbean,Trinidad and Tobago
+506,Apodaca,Nuevo LeÃ³n,North,Mexico
+507,IbaguÃ©,Tolima,South,Colombia
+508,Jalna,Maharashtra,Central Asia,India
+509,Safi,Doukkala-Abda,Africa,Morocco
+510,San Luis PotosÃ­,San Luis PotosÃ­,North,Mexico
+511,Salamanca,Guanajuato,North,Mexico
+512,Elx,Valenciana,South,Spain
+513,Changsha,Hunan,North Asia,China
+514,Chongqing,Chongqing,North Asia,China
+515,Toledo,Parana,South,Brazil
+516,Fortaleza,CearÃ¡,South,Brazil
+517,Northwich,England,North,United Kingdom
+518,Montes Claros,Minas Gerais,South,Brazil
+519,Morelia,MichoacÃ¡n,North,Mexico
+520,Santiago de Cuba,Santiago de Cuba,Caribbean,Cuba
+521,Ottawa,Ontario,Canada,Canada
+522,Tepic,Nayarit,North,Mexico
+523,Palermo,Sicily,South,Italy
+524,Guaymas,Sonora,North,Mexico
+525,Koumra,Mandoul,Africa,Chad
+526,Thika,Central,Africa,Kenya
+527,Maidenhead,England,North,United Kingdom
+528,Edinburgh,Scotland,North,United Kingdom
+529,Bury,England,North,United Kingdom
+530,Jinjiang,Fujian,North Asia,China
+531,Dhaka,Dhaka,Central Asia,Bangladesh
+532,Plovdiv,Plovdiv,EMEA,Bulgaria
+533,Guarulhos,SÃ£o Paulo,South,Brazil
+534,Napier,Hawke's Bay,Oceania,New Zealand
+535,Ningbo,Zhejiang,North Asia,China
+536,Mississauga,Ontario,Canada,Canada
+537,Djibouti,Djibouti,Africa,Djibouti
+538,Baghdad,Baghdad,EMEA,Iraq
+539,Montevideo,Montevideo,South,Uruguay
+540,Mexicali,Baja California,North,Mexico
+541,Kalyan,Maharashtra,Central Asia,India
+542,Singapore,Singapore,Southeast Asia,Singapore
+543,Seville,AndalusÃ­a,South,Spain
+544,Kettering,England,North,United Kingdom
+545,Trani,Apulia,South,Italy
+546,JundiaÃ­,SÃ£o Paulo,South,Brazil
+547,Casablanca,Grand Casablanca,Africa,Morocco
+548,Toluca,MÃ©xico,North,Mexico
+549,Kingswood,England,North,United Kingdom
+550,Garza GarcÃ­a,Nuevo LeÃ³n,North,Mexico
+551,Marano di Napoli,Campania,South,Italy
+552,Mangalore,Karnataka,Central Asia,India
+553,Burnley,England,North,United Kingdom
+554,Huaiyin,Jiangsu,North Asia,China
+555,Kingston,Ontario,Canada,Canada
+556,Lincoln,England,North,United Kingdom
+557,Bergamo,Lombardy,South,Italy
+558,Shanghai,Shanghai,North Asia,China
+559,Prague,Prague,EMEA,Czech Republic
+560,Ndola,Copperbelt,Africa,Zambia
+561,Solihull,England,North,United Kingdom
+562,Navegantes,Santa Catarina,South,Brazil
+563,Feira de Santana,Bahia,South,Brazil
+564,Puerto Montt,Los Lagos,South,Chile
+565,Glasgow,Scotland,North,United Kingdom
+566,Santa Cruz de la Sierra,Santa Cruz,South,Bolivia
+567,Rome,Lazio,South,Italy
+568,Luanda,Luanda,Africa,Angola
+569,Lucknow,Uttar Pradesh,Central Asia,India
+570,PetrÃ³polis,Rio de Janeiro,South,Brazil
+571,Tirunelveli,Tamil Nadu,Central Asia,India
+572,Alice Springs,Northern Territory,Oceania,Australia
+573,Puertollano,Castile-La Mancha,South,Spain
+574,Milan,Lombardy,South,Italy
+575,SÃ£o Paulo,SÃ£o Paulo,South,Brazil
+576,Chittagong,Chittagong,Central Asia,Bangladesh
+577,Colima,Colima,North,Mexico
+578,Taupo,Waikato,Oceania,New Zealand
+579,Blackpool,England,North,United Kingdom
+580,Durango,Durango,North,Mexico
+581,Manizales,Caldas,South,Colombia
+582,Irapuato,Guanajuato,North,Mexico
+583,Bayamo,Granma,Caribbean,Cuba
+584,Northampton,England,North,United Kingdom
+585,Rhondda,Wales,North,United Kingdom
+586,Hirakata,Osaka,North Asia,Japan
+587,Chelyabinsk,Chelyabinsk,EMEA,Russia
+588,Dar es Salaam,Dar Es Salaam,Africa,Tanzania
+589,Tlaquepaque,Jalisco,North,Mexico
+590,JequiÃ©,Bahia,South,Brazil
+591,Madero,Tamaulipas,North,Mexico
+592,Contramaestre,Santiago de Cuba,Caribbean,Cuba
+593,Zhangzhou,Fujian,North Asia,China
+594,Rybinsk,Yaroslavl',EMEA,Russia
+595,Suzhou,Gansu,North Asia,China
+596,San CristÃ³bal de Las Casas,Chiapas,North,Mexico
+597,Bilbao,Basque Country,South,Spain
+598,Bristol,England,North,United Kingdom
+599,Kinshasa,Kinshasa,Africa,Democratic Republic of the Congo
+600,Parbhani,Maharashtra,Central Asia,India
+601,Kota Kinabalu,Sabah,Southeast Asia,Malaysia
+602,Aracaju,Sergipe,South,Brazil
+603,Guwahati,Assam,Central Asia,India
+604,Agrigento,Sicily,South,Italy
+605,Kulti,West Bengal,Central Asia,India
+606,ConsolaciÃ³n del Sur,Pinar del RÃ­o,Caribbean,Cuba
+607,TaboÃ£o da Serra,SÃ£o Paulo,South,Brazil
+608,Chaozhou,Guangdong,North Asia,China
+609,Canberra,Australian Capital Territory,Oceania,Australia
+610,Oslo,Oslo,North,Norway
+611,NicolÃ¡s Romero,MÃ©xico,North,Mexico
+612,Kozhikode,Kerala,Central Asia,India
+613,Murcia,Murcia,South,Spain
+614,Palmira,Valle del Cauca,South,Colombia
+615,Liuyang,Hunan,North Asia,China
+616,Las Tunas,Las Tunas,Caribbean,Cuba
+617,Changchun,Jilin,North Asia,China
+618,Stoke-on-Trent,England,North,United Kingdom
+619,Aligarh,Uttar Pradesh,Central Asia,India
+620,Shiraz,Fars,EMEA,Iran
+621,Accra,Greater Accra,Africa,Ghana
+622,Nanyang,Henan,North Asia,China
+623,Rovigo,Veneto,South,Italy
+624,Jixi,Heilongjiang,North Asia,China
+625,Bo,Southern,Africa,Sierra Leone
+626,MontrÃ©al,Quebec,Canada,Canada
+627,AcÃ¡mbaro,Guanajuato,North,Mexico
+628,Xinghua,Jiangsu,North Asia,China
+629,Brighton,England,North,United Kingdom
+630,Pietermaritzburg,Kwazulu-natal,Africa,South Africa
+631,Yiyang,Hunan,North Asia,China
+632,Hermosillo,Sonora,North,Mexico
+633,Preston,England,North,United Kingdom
+634,Briton Ferry,Wales,North,United Kingdom
+635,Trento,Trentino-Alto Adige,South,Italy
+636,West Bromwich,England,North,United Kingdom
+637,Mianyang,Sichuan,North Asia,China
+638,Bucaramanga,Santander,South,Colombia
+639,Santa Catarina,Nuevo LeÃ³n,North,Mexico
+640,Christchurch,Canterbury,Oceania,New Zealand
+641,Kaiyuan,Liaoning,North Asia,China
+642,Anantapur,Andhra Pradesh,Central Asia,India
+643,AraÃ§atuba,SÃ£o Paulo,South,Brazil
+644,Chandigarh,Chandigarh,Central Asia,India
+645,Hubli,Karnataka,Central Asia,India
+646,Gyula,Bekes,EMEA,Hungary
+647,Mirzapur,Uttar Pradesh,Central Asia,India
+648,Franca,SÃ£o Paulo,South,Brazil
+649,Leshan,Sichuan,North Asia,China
+650,Kharkiv,Kharkiv,EMEA,Ukraine
+651,Ahvaz,Khuzestan,EMEA,Iran
+652,Coacalco,MÃ©xico,North,Mexico
+653,GÃ³mez Palacio,Durango,North,Mexico
+654,Sandnes,Rogaland,North,Norway
+655,CoyoacÃ¡n,Distrito Federal,North,Mexico
+656,Cape Town,Western Cape,Africa,South Africa
+657,Riyadh,Ar Riyad,EMEA,Saudi Arabia
+658,Panihati,West Bengal,Central Asia,India
+659,Girona,Catalonia,South,Spain
+660,Wellington,Wellington,Oceania,New Zealand
+661,Quito,Pichincha,South,Ecuador
+662,Pretoria,Gauteng,Africa,South Africa
+663,Chaguanas,Chaguanas,Caribbean,Trinidad and Tobago
+664,Gela,Sicily,South,Italy
+665,Toronto,Ontario,Canada,Canada
+666,Laval,Quebec,Canada,Canada
+667,BagÃ©,Rio Grande do Sul,South,Brazil
+668,Laval,Pays de la Loire,Central,France
+669,Whangarei,Northland,Oceania,New Zealand
+670,Vicenza,Veneto,South,Italy
+671,Lanzhou,Gansu,North Asia,China
+672,Granollers,Catalonia,South,Spain
+673,Vancouver,British Columbia,Canada,Canada
+674,Helsinki,Uusimaa,North,Finland
+675,Hagen,North Rhine-Westphalia,Central,Germany
+676,Shenzhen,Guangdong,North Asia,China
+677,Stuttgart,Baden-WÃ¼rttemberg,Central,Germany
+678,Saanich,British Columbia,Canada,Canada
+679,Asahikawa,Hokkaido,North Asia,Japan
+680,Kabul,Kabul,Central Asia,Afghanistan
+681,MÃ©rida,YucatÃ¡n,North,Mexico
+682,Jodhpur,Rajasthan,Central Asia,India
+683,Trier,Rhineland-Palatinate,Central,Germany
+684,Evry,Ile-de-France,Central,France
+685,North York,Ontario,Canada,Canada
+686,Biarritz,Aquitaine,Central,France
+687,Les Herbiers,Pays de la Loire,Central,France
+688,Poole,England,North,United Kingdom
+689,Jingmen,Hubei,North Asia,China
+690,Santiago,Santiago,South,Chile
+691,Moers,North Rhine-Westphalia,Central,Germany
+692,Vespasiano,Minas Gerais,South,Brazil
+693,TupÃ£,SÃ£o Paulo,South,Brazil
+694,Orizaba,Veracruz,North,Mexico
+695,Tijuana,Baja California,North,Mexico
+696,Villefontaine,RhÃ´ne-Alpes,Central,France
+697,Manaus,Amazonas,South,Brazil
+698,Borazjan,Bushehr,EMEA,Iran
+699,Irkutsk,Irkutsk,EMEA,Russia
+700,Rasht,Gilan,EMEA,Iran
+701,Namangan,Namangan,EMEA,Uzbekistan
+702,Drobeta-Turnu Severin,Mehedinti,EMEA,Romania
+703,Osh,Osh,EMEA,Kyrgyzstan
+704,Rivne,Rivne,EMEA,Ukraine
+705,Belgorod,Belgorod,EMEA,Russia
+706,Zabrze,Silesia,EMEA,Poland
+707,Makhachkala,Dagestan,EMEA,Russia
+708,Kaspiysk,Dagestan,EMEA,Russia
+709,Budapest,Budapest,EMEA,Hungary
+710,Katowice,Silesia,EMEA,Poland
+711,Varamin,Tehran,EMEA,Iran
+712,Brasov,Brasov,EMEA,Romania
+713,Vienna,Vienna,EMEA,Austria
+714,Al Amarah,Maysan,EMEA,Iraq
+715,Brest,Brest,EMEA,Belarus
+716,Arbil,Arbil,EMEA,Iraq
+717,Quchan,Razavi Khorasan,EMEA,Iran
+718,Kashan,Esfahan,EMEA,Iran
+719,Warsaw,Masovia,EMEA,Poland
+720,Voronezh,Voronezh,EMEA,Russia
+721,Ulan Bator,Ulaanbaatar,EMEA,Mongolia
+722,Ivanovo,Ivanovo,EMEA,Russia
+723,K'ut'aisi,Imereti,EMEA,Georgia
+724,Basra,Al Basrah,EMEA,Iraq
+725,Dayr az Zawr,Dayr Az Zawr,EMEA,Syria
+726,Blagoveshchensk,Amur,EMEA,Russia
+727,Borujerd,Lorestan,EMEA,Iran
+728,Hrodna,Hrodna,EMEA,Belarus
+729,Zagreb,Grad Zagreb,EMEA,Croatia
+730,Kryvyy Rih,Dnipropetrovs'k,EMEA,Ukraine
+731,Rehovot,Central,EMEA,Israel
+732,Homyel',Homyel',EMEA,Belarus
+733,Astrakhan',Astrakhan',EMEA,Russia
+734,Zanjan,Zanjan,EMEA,Iran
+735,Haifa,Haifa,EMEA,Israel
+736,Luts'k,Volyn,EMEA,Ukraine
+737,Maroua,Extreme-Nord,Africa,Cameroon
+738,Monrovia,Montserrado,Africa,Liberia
+739,Agadir,Souss-Massa-DraÃ¢,Africa,Morocco
+740,Bissau,Bissau,Africa,Guinea-Bissau
+741,Kabwe,Central,Africa,Zambia
+742,Tanta,Al Gharbiyah,Africa,Egypt
+743,Mogadishu,Banaadir,Africa,Somalia
+744,Chililabombwe,Copperbelt,Africa,Zambia
+745,Antananarivo,Analamanga,Africa,Madagascar
+746,Dakar,Dakar,Africa,Senegal
+747,Alexandria,Al Iskandariyah,Africa,Egypt
+748,Chingola,Copperbelt,Africa,Zambia
+749,Tunis,Tunis,Africa,Tunisia
+750,Kananga,Kasai-Occidental,Africa,Democratic Republic of the Congo
+751,Taza,Taza-Al Hoceima-Taounate,Africa,Morocco
+752,Sale,Rabat-SalÃ©-Zemmour-Zaer,Africa,Morocco
+753,Bamako,Bamako,Africa,Mali
+754,Annaba,Annaba,Africa,Algeria
+755,Roodepoort,Gauteng,Africa,South Africa
+756,Lubumbashi,Katanga,Africa,Democratic Republic of the Congo
+757,Kisumu,Nyanza,Africa,Kenya
+758,Bertoua,Est,Africa,Cameroon
+759,Arusha,Arusha,Africa,Tanzania
+760,Meknes,MeknÃ¨s-Tafilalet,Africa,Morocco
+761,Port Elizabeth,Eastern Cape,Africa,South Africa
+762,Mpumalanga,Kwazulu-natal,Africa,South Africa
+763,Cotonou,Littoral,Africa,Benin
+764,Nairobi,Nairobi,Africa,Kenya
+765,Constantine,Constantine,Africa,Algeria
+766,Dire Dawa,Dire Dawa,Africa,Ethiopia
+767,Benghazi,Banghazi,Africa,Libya
+768,Sidi Bel Abbes,Sidi Bel Abbes,Africa,Algeria
+769,Tete,Tete,Africa,Mozambique
+770,Algiers,Alger,Africa,Algeria
+771,Kherson,Kherson,EMEA,Ukraine
+772,Manchester,England,North,United Kingdom
+773,Darmstadt,Hesse,Central,Germany
+774,Ujjain,Madhya Pradesh,Central Asia,India
+775,Shuangyashan,Heilongjiang,North Asia,China
+776,Zapopan,Jalisco,North,Mexico
+777,Les Abymes,Guadeloupe,Caribbean,Guadeloupe
+778,Nagpur,Maharashtra,Central Asia,India
+779,Likasi,Katanga,Africa,Democratic Republic of the Congo
+780,Orsha,Vitsyebsk,EMEA,Belarus
+781,Vallauris,Provence-Alpes-CÃ´te d'Azur,Central,France
+782,Wadi as Sir,'Amman,EMEA,Jordan
+783,Witten,North Rhine-Westphalia,Central,Germany
+784,CuliacÃ¡n,Sinaloa,North,Mexico
+785,CamagÃ¼ey,CamagÃ¼ey,Caribbean,Cuba
+786,Bangalore,Karnataka,Central Asia,India
+787,Chifeng,Inner Mongolia,North Asia,China
+788,Tarragona,Catalonia,South,Spain
+789,TaubatÃ©,SÃ£o Paulo,South,Brazil
+790,High Wycombe,England,North,United Kingdom
+791,Whitby,Ontario,Canada,Canada
+792,Bitonto,Apulia,South,Italy
+793,Constanta,Constanta,EMEA,Romania
+794,Cuneo,Piedmont,South,Italy
+795,Tuxtla GutiÃ©rrez,Chiapas,North,Mexico
+796,Bari,Apulia,South,Italy
+797,Monterrey,Nuevo LeÃ³n,North,Mexico
+798,Ancona,Marche,South,Italy
+799,Monza,Lombardy,South,Italy
+800,Antwerp,Antwerp,Central,Belgium
+801,Lome,Maritime,Africa,Togo
+802,Piedras Negras,Coahuila,North,Mexico
+803,Prato,Tuscany,South,Italy
+804,Holon,Tel Aviv,EMEA,Israel
+805,Ãguas Lindas de GoiÃ¡s,GoiÃ¡s,South,Brazil
+806,Gliwice,Silesia,EMEA,Poland
+807,Kitwe,Copperbelt,Africa,Zambia
+808,Arak,Markazi,EMEA,Iran
+809,Mashhad,Razavi Khorasan,EMEA,Iran
+810,Mykolayiv,Mykolayiv,EMEA,Ukraine
+811,Shangqiu,Henan,North Asia,China
+812,Babol,Mazandaran,EMEA,Iran
+813,Vence,Provence-Alpes-CÃ´te d'Azur,Central,France
+814,Birjand,South Khorasan,EMEA,Iran
+815,Cannes,Provence-Alpes-CÃ´te d'Azur,Central,France
+816,Ardabil,Ardabil,EMEA,Iran
+817,Worms,Rhineland-Palatinate,Central,Germany
+818,Medina,Al Madinah,EMEA,Saudi Arabia
+819,Bechar,Bechar,Africa,Algeria
+820,Diadema,SÃ£o Paulo,South,Brazil
+821,Molina de Segura,Murcia,South,Spain
+822,Girga,Suhaj,Africa,Egypt
+823,Maputo,Cidade De Maputo,Africa,Mozambique
+824,Zhoukou,Henan,North Asia,China
+825,Saint-Avold,Lorraine,Central,France
+826,Tokyo,Tokyo,North Asia,Japan
+827,Yuncheng,Shanxi,North Asia,China
+828,Zurich,ZÃ¼rich,Central,Switzerland
+829,Cartagena,BolÃ­var,South,Colombia
+830,Kasugai,Aichi,North Asia,Japan
+831,Valles,San Luis PotosÃ­,North,Mexico
+832,Cluj-Napoca,Cluj,EMEA,Romania
+833,Turku,Finland Proper,North,Finland
+834,Salem,Tamil Nadu,Central Asia,India
+835,Gdansk,Pomerania,EMEA,Poland
+836,LeÃ³n,Guanajuato,North,Mexico
+837,Tamale,Northern,Africa,Ghana
+838,Charleroi,Hainaut,Central,Belgium
+839,Saltillo,Coahuila,North,Mexico
+840,Wuxi,Jiangsu,North Asia,China
+841,Bamenda,Nord-Ouest,Africa,Cameroon
+842,Frankfurt,Hesse,Central,Germany
+843,Jaboticabal,SÃ£o Paulo,South,Brazil
+844,Chernihiv,Chernihiv,EMEA,Ukraine
+845,Indore,Madhya Pradesh,Central Asia,India
+846,Zwickau,Saxony,Central,Germany
+847,Qom,Qom,EMEA,Iran
+848,Karlsruhe,Baden-WÃ¼rttemberg,Central,Germany
+849,Bradford,England,North,United Kingdom
+850,Landerneau,Brittany,Central,France
+851,Waiblingen,Baden-WÃ¼rttemberg,Central,Germany
+852,Talavera de la Reina,Castile-La Mancha,South,Spain
+853,Edmonton,Alberta,Canada,Canada
+854,Tetouan,Tanger-TÃ©touan,Africa,Morocco
+855,Kolwezi,Katanga,Africa,Democratic Republic of the Congo
+856,Malakoff,Ile-de-France,Central,France
+857,Shulan,Jilin,North Asia,China
+858,Nice,Provence-Alpes-CÃ´te d'Azur,Central,France
+859,Wagga Wagga,New South Wales,Oceania,Australia
+860,Hohhot,Inner Mongolia,North Asia,China
+861,Bouake,Vallee Du Bandama,Africa,Cote d'Ivoire
+862,BudÃ«nnovsk,Stavropol',EMEA,Russia
+863,Tipitapa,Managua,Central,Nicaragua
+864,Agra,Uttar Pradesh,Central Asia,India
+865,Moradabad,Uttar Pradesh,Central Asia,India
+866,Sesto San Giovanni,Lombardy,South,Italy
+867,Yingcheng,Hubei,North Asia,China
+868,Yunyang,Henan,North Asia,China
+869,Brindisi,Apulia,South,Italy
+870,Yancheng,Jiangsu,North Asia,China
+871,Suzhou,Anhui,North Asia,China
+872,AcuÃ±a,Coahuila,North,Mexico
+873,Guangzhou,Guangdong,North Asia,China
+874,Jiangyan,Jiangsu,North Asia,China
+875,SÃ£o GonÃ§alo,Rio de Janeiro,South,Brazil
+876,Reynosa,Tamaulipas,North,Mexico
+877,Chihuahua,Chihuahua,North,Mexico
+878,Wuxi,Hunan,North Asia,China
+879,Vantaa,Uusimaa,North,Finland
+880,Muzaffarpur,Bihar,Central Asia,India
+881,Changshu,Jiangsu,North Asia,China
+882,Bolzano,Trentino-Alto Adige,South,Italy
+883,Nanning,Guangxi,North Asia,China
+884,Cabo de Santo Agostinho,Pernambuco,South,Brazil
+885,Azcapotzalco,Distrito Federal,North,Mexico
+886,Ipswich,England,North,United Kingdom
+887,Jiangyou,Sichuan,North Asia,China
+888,Taipei,Taipei City,North Asia,Taiwan
+889,Ferrara,Emilia-Romagna,South,Italy
+890,Porto Alegre,Rio Grande do Sul,South,Brazil
+891,BrasÃ­lia,Federal District,South,Brazil
+892,Lajeado,Rio Grande do Sul,South,Brazil
+893,Jhansi,Uttar Pradesh,Central Asia,India
+894,Suzhou,Jiangsu,North Asia,China
+895,Suining,Sichuan,North Asia,China
+896,Lanxi,Zhejiang,North Asia,China
+897,San Sebastian,Basque Country,South,Spain
+898,HolguÃ­n,HolguÃ­n,Caribbean,Cuba
+899,Bihar Sharif,Bihar,Central Asia,India
+900,Ciudad del Carmen,Campeche,North,Mexico
+901,Reggio nell'Emilia,Emilia-Romagna,South,Italy
+902,Guilin,Guangxi,North Asia,China
+903,SantarÃ©m,ParÃ¡,South,Brazil
+904,Watford,England,North,United Kingdom
+905,Foshan,Guangdong,North Asia,China
+906,Luoyang,Henan,North Asia,China
+907,Poza Rica de Hidalgo,Veracruz,North,Mexico
+908,Curitiba,Parana,South,Brazil
+909,Los Mochis,Sinaloa,North,Mexico
+910,Wolverhampton,England,North,United Kingdom
+911,Tawau,Sabah,Southeast Asia,Malaysia
+912,Brescia,Lombardy,South,Italy
+913,Jiaxing,Zhejiang,North Asia,China
+914,Rio Grande,Rio Grande do Sul,South,Brazil
+915,Hefei,Anhui,North Asia,China
+916,Progreso,YucatÃ¡n,North,Mexico
+917,Valladolid,Castile and LeÃ³n,South,Spain
+918,Jinan,Shandong,North Asia,China
+919,Ciego de Ãvila,Ciego de Ãvila,Caribbean,Cuba
+920,Spanish Town,Saint Catherine,Caribbean,Jamaica
+921,Portmore,Saint Catherine,Caribbean,Jamaica
+922,Alcobendas,Madrid,South,Spain
+923,Tamworth,England,North,United Kingdom
+924,Puente Alto,Santiago,South,Chile
+925,Zhuhai,Guangdong,North Asia,China
+926,Teramo,Abruzzi,South,Italy
+927,Osasco,SÃ£o Paulo,South,Brazil
+928,Nellore,Andhra Pradesh,Central Asia,India
+929,Halesowen,England,North,United Kingdom
+930,Tlalpan,Distrito Federal,North,Mexico
+931,Nueva Gerona,Isla de la Juventud,Caribbean,Cuba
+932,Mansfield,England,North,United Kingdom
+933,Licheng,Guangdong,North Asia,China
+934,Farnborough,England,North,United Kingdom
+935,Ji-ParanÃ¡,RondÃ´nia,South,Brazil
+936,Bhubaneswar,Odisha,Central Asia,India
+937,Taranto,Apulia,South,Italy
+938,Portsmouth,England,North,United Kingdom
+939,Phnom Penh,Phnom Penh,Southeast Asia,Cambodia
+940,Cardiff,Wales,North,United Kingdom
+941,Thiruvananthapuram,Kerala,Central Asia,India
+942,Meerut,Uttar Pradesh,Central Asia,India
+943,Kuala Terengganu,Trengganu,Southeast Asia,Malaysia
+944,Nagaoka,Shizuoka,North Asia,Japan
+945,Pesaro,Marche,South,Italy
+946,Itapevi,SÃ£o Paulo,South,Brazil
+947,Luton,England,North,United Kingdom
+948,Soledad,AtlÃ¡ntico,South,Colombia
+949,Aurangabad,Bihar,Central Asia,India
+950,Sangli,Maharashtra,Central Asia,India
+951,Drammen,Buskerud,North,Norway
+952,Stourbridge,England,North,United Kingdom
+953,Ravenna,Emilia-Romagna,South,Italy
+954,Caucaia,CearÃ¡,South,Brazil
+955,Miguel Hidalgo,Distrito Federal,North,Mexico
+956,Santo AndrÃ©,SÃ£o Paulo,South,Brazil
+957,South Shields,England,North,United Kingdom
+958,Puerto Padre,Las Tunas,Caribbean,Cuba
+959,MaringÃ¡,Parana,South,Brazil
+960,Delhi,Delhi,Central Asia,India
+961,Hangzhou,Zhejiang,North Asia,China
+962,Bolton,England,North,United Kingdom
+963,Tlalnepantla,MÃ©xico,North,Mexico
+964,Vijayawada,Andhra Pradesh,Central Asia,India
+965,AmatitlÃ¡n,Guatemala,Central,Guatemala
+966,Chimaltenango,Chimaltenango,Central,Guatemala
+967,Chinandega,Chinandega,Central,Nicaragua
+968,EstelÃ­,EstelÃ­,Central,Nicaragua
+969,La Seyne-sur-Mer,Provence-Alpes-CÃ´te d'Azur,Central,France
+970,Tourcoing,Nord-Pas-de-Calais,Central,France
+971,Oyonnax,RhÃ´ne-Alpes,Central,France
+972,Lormont,Aquitaine,Central,France
+973,Taverny,Ile-de-France,Central,France
+974,Friedrichshafen,Baden-WÃ¼rttemberg,Central,Germany
+975,Verdun,Lorraine,Central,France
+976,Pforzheim,Baden-WÃ¼rttemberg,Central,Germany
+977,Saint-Genis-Laval,RhÃ´ne-Alpes,Central,France
+978,Perpignan,Languedoc-Roussillon,Central,France
+979,Wiesbaden,Hesse,Central,Germany
+980,Basel,Basel-Stadt,Central,Switzerland
+981,Brandenburg,Brandenburg,Central,Germany
+982,Saint-Priest,RhÃ´ne-Alpes,Central,France
+983,Heilbronn,Baden-WÃ¼rttemberg,Central,Germany
+984,Jena,Thuringia,Central,Germany
+985,Hildesheim,Lower Saxony,Central,Germany
+986,Grasse,Provence-Alpes-CÃ´te d'Azur,Central,France
+987,Nuremberg,Bavaria,Central,Germany
+988,Thionville,Lorraine,Central,France
+989,Mougins,Provence-Alpes-CÃ´te d'Azur,Central,France
+990,Schweinfurt,Bavaria,Central,Germany
+991,Montpellier,Languedoc-Roussillon,Central,France
+992,Leipzig,Saxony,Central,Germany
+993,Forbach,Lorraine,Central,France
+994,Beaune,Burgundy,Central,France
+995,Celle,Lower Saxony,Central,Germany
+996,Le Plessis-Robinson,Ile-de-France,Central,France
+997,Roissy-en-Brie,Ile-de-France,Central,France
+998,Linz,Upper Austria,Central,Austria
+999,Mauguio,Languedoc-Roussillon,Central,France
+1000,Arles,Provence-Alpes-CÃ´te d'Azur,Central,France
+1001,Lannion,Brittany,Central,France
+1002,Vaulx-en-Velin,RhÃ´ne-Alpes,Central,France
+1003,Loos,Nord-Pas-de-Calais,Central,France
+1004,Torcy,Ile-de-France,Central,France
+1005,Conflans-Sainte-Honorine,Ile-de-France,Central,France
+1006,Recklinghausen,North Rhine-Westphalia,Central,Germany
+1007,Langenfeld,North Rhine-Westphalia,Central,Germany
+1008,Neuilly-sur-Seine,Ile-de-France,Central,France
+1009,Friedberg,Hesse,Central,Germany
+1010,Essen,North Rhine-Westphalia,Central,Germany
+1011,Hamm,North Rhine-Westphalia,Central,Germany
+1012,Nanterre,Ile-de-France,Central,France
+1013,Magdeburg,Saxony-Anhalt,Central,Germany
+1014,Kerpen,North Rhine-Westphalia,Central,Germany
+1015,Guasave,Sinaloa,North,Mexico
+1016,Qingdao,Shandong,North Asia,China
+1017,Fes,FÃ¨s-Boulemane,Africa,Morocco
+1018,Tychy,Silesia,EMEA,Poland
+1019,Dourados,Mato Grosso do Sul,South,Brazil
+1020,Matola,Maputo,Africa,Mozambique
+1021,Barranquilla,AtlÃ¡ntico,South,Colombia
+1022,Zhangjiakou,Hebei,North Asia,China
+1023,Courbevoie,Ile-de-France,Central,France
+1024,Tehran,Tehran,EMEA,Iran
+1025,Sanandaj,Kordestan,EMEA,Iran
+1026,Himeji,Hyogo,North Asia,Japan
+1027,Thies Nones,Thies,Africa,Senegal
+1028,Gawler,South Australia,Oceania,Australia
+1029,TorreÃ³n,Coahuila,North,Mexico
+1030,Kristiansand,Vest-Agder,North,Norway
+1031,Sibiu,Sibiu,EMEA,Romania
+1032,Craiova,Dolj,EMEA,Romania
+1033,Lecce,Apulia,South,Italy
+1034,Baku,Baki,EMEA,Azerbaijan
+1035,Thane,Maharashtra,Central Asia,India
+1036,Maseru,Maseru,Africa,Lesotho
+1037,Worcester,England,North,United Kingdom
+1038,Beijing,Beijing,North Asia,China
+1039,Linhai,Zhejiang,North Asia,China
+1040,Oshawa,Ontario,Canada,Canada
+1041,Aberdeen,Scotland,North,United Kingdom
+1042,Benidorm,Valenciana,South,Spain
+1043,Yueyang,Hunan,North Asia,China
+1044,Halifax,Nova Scotia,Canada,Canada
+1045,Juiz de Fora,Minas Gerais,South,Brazil
+1046,Hurghada,Al Bahr Al Ahmar,Africa,Egypt
+1047,Deuil-la-Barre,Ile-de-France,Central,France
+1048,Castelldefels,Catalonia,South,Spain
+1049,Calgary,Alberta,Canada,Canada
+1050,Ludhiana,Punjab,Central Asia,India
+1051,Morogoro,Morogoro,Africa,Tanzania
+1052,Abidjan,Lagunes,Africa,Cote d'Ivoire
+1053,SÃ£o Bernardo do Campo,SÃ£o Paulo,South,Brazil
+1054,Chenzhou,Hunan,North Asia,China
+1055,Mombasa,Coast,Africa,Kenya
+1056,Kawagoe,Saitama,North Asia,Japan
+1057,Uvarovo,Tambov,EMEA,Russia
+1058,JuÃ¡rez,Chihuahua,North,Mexico
+1059,SÃ£o LuÃ­s,MaranhÃ£o,South,Brazil
+1060,Kismaayo,Jubbada Hoose,Africa,Somalia
+1061,Varanasi,Uttar Pradesh,Central Asia,India
+1062,Oruro,Oruro,South,Bolivia
+1063,Bhiwandi,Maharashtra,Central Asia,India
+1064,Hamadan,Hamadan,EMEA,Iran
+1065,Quetzaltenango,Quezaltenango,Central,Guatemala
+1066,Kalemie,Katanga,Africa,Democratic Republic of the Congo
+1067,Khorramabad,Lorestan,EMEA,Iran
+1068,Burnie,Tasmania,Oceania,Australia
+1069,Invercargill,Southland,Oceania,New Zealand
+1070,Cessnock,New South Wales,Oceania,Australia
+1071,Ad Diwaniyah,Al Qadisiyah,EMEA,Iraq
+1072,Bukavu,South Kivu,Africa,Democratic Republic of the Congo
+1073,Donets'k,Donetsk,EMEA,Ukraine
+1074,Cluses,RhÃ´ne-Alpes,Central,France
+1075,ChapecÃ³,Santa Catarina,South,Brazil
+1076,Surat,Gujarat,Central Asia,India
+1077,ApartadÃ³,Antioquia,South,Colombia
+1078,Teresina,PiauÃ­,South,Brazil
+1079,Bron,RhÃ´ne-Alpes,Central,France
+1080,Ninghai,Zhejiang,North Asia,China
+1081,Larache,Tanger-TÃ©touan,Africa,Morocco
+1082,Al Muharraq,Muharraq,EMEA,Bahrain
+1083,Cienfuegos,Cienfuegos,Caribbean,Cuba
+1084,Port Macquarie,New South Wales,Oceania,Australia
+1085,Aswan,Aswan,Africa,Egypt
+1086,Herne,North Rhine-Westphalia,Central,Germany
+1087,Le Chesnay,Ile-de-France,Central,France
+1088,Mbeya,Mbeya,Africa,Tanzania
+1089,Bokaro,Jharkhand,Central Asia,India
+1090,Kandi,Alibori,Africa,Benin
+1091,Shantou,Guangdong,North Asia,China
+1092,Kermanshah,Kermanshah,EMEA,Iran
+1093,Soweto,Gauteng,Africa,South Africa
+1094,Artemisa,Artemisa,Caribbean,Cuba
+1095,Podgorica,Podgorica,EMEA,Montenegro
+1096,Sindelfingen,Baden-WÃ¼rttemberg,Central,Germany
+1097,Brussels,Brussels,Central,Belgium
+1098,Yamoussoukro,Lacs,Africa,Cote d'Ivoire
+1099,Torquay,England,North,United Kingdom
+1100,Garoua,Nord,Africa,Cameroon
+1101,Langen,Lower Saxony,Central,Germany
+1102,La Rochelle,Poitou-Charentes,Central,France
+1103,Mudanjiang,Heilongjiang,North Asia,China
+1104,Baden-Baden,Baden-WÃ¼rttemberg,Central,Germany
+1105,Kota,Chhattisgarh,Central Asia,India
+1106,Kuala Lumpur,Kuala Lumpur,Southeast Asia,Malaysia
+1107,GoiÃ¢nia,GoiÃ¡s,South,Brazil
+1108,Londrina,Parana,South,Brazil
+1109,Chennai,Tamil Nadu,Central Asia,India
+1110,Shah Alam,Selangor,Southeast Asia,Malaysia
+1111,Mantes-la-Jolie,Ile-de-France,Central,France
+1112,Kanpur,Uttar Pradesh,Central Asia,India
+1113,Durgapur,Maharashtra,Central Asia,India
+1114,Vittoria,Sicily,South,Italy
+1115,Acireale,Sicily,South,Italy
+1116,Albacete,Castile-La Mancha,South,Spain
+1117,Saharanpur,Uttar Pradesh,Central Asia,India
+1118,Saint-Herblain,Pays de la Loire,Central,France
+1119,Hartlepool,England,North,United Kingdom
+1120,Santa Clara,Villa Clara,Caribbean,Cuba
+1121,Miramas,Provence-Alpes-CÃ´te d'Azur,Central,France
+1122,Montauban,Midi-PyrÃ©nÃ©es,Central,France
+1123,Manzanillo,Colima,North,Mexico
+1124,Vadodara,Gujarat,Central Asia,India
+1125,Daqing,Heilongjiang,North Asia,China
+1126,Victoria,Tamaulipas,North,Mexico
+1127,MedellÃ­n,Antioquia,South,Colombia
+1128,Douai,Nord-Pas-de-Calais,Central,France
+1129,Amiens,Picardy,Central,France
+1130,Dreux,Centre,Central,France
+1131,Trieste,Friuli-Venezia Giulia,South,Italy
+1132,ValparaÃ­so,ValparaÃ­so,South,Chile
+1133,Namur,Namur,Central,Belgium
+1134,Kure,Hiroshima,North Asia,Japan
+1135,Pingnan,Guangxi,North Asia,China
+1136,Perugia,Umbria,South,Italy
+1137,Schiltigheim,Alsace,Central,France
+1138,Frontera,Tabasco,North,Mexico
+1139,Recife,Pernambuco,South,Brazil
+1140,Rambouillet,Ile-de-France,Central,France
+1141,Dijon,Burgundy,Central,France
+1142,Hasselt,Limburg,Central,Belgium
+1143,Ivry-sur-Seine,Ile-de-France,Central,France
+1144,Halle,Saxony-Anhalt,Central,Germany
+1145,Montesson,Ile-de-France,Central,France
+1146,Cuscatancingo,San Salvador,Central,El Salvador
+1147,Muret,Midi-PyrÃ©nÃ©es,Central,France
+1148,Cognac,Poitou-Charentes,Central,France
+1149,Mecca,Makkah,EMEA,Saudi Arabia
+1150,Grosseto,Tuscany,South,Italy
+1151,Chengdu,Sichuan,North Asia,China
+1152,Naples,Campania,South,Italy
+1153,Baotou,Inner Mongolia,North Asia,China
+1154,Coventry,England,North,United Kingdom
+1155,Lugo,Galicia,South,Spain
+1156,Drancy,Ile-de-France,Central,France
+1157,Tel Aviv,Tel Aviv,EMEA,Israel
+1158,Potchefstroom,North-West,Africa,South Africa
+1159,Balti,Balti,EMEA,Moldova
+1160,Saint-Ouen,Ile-de-France,Central,France
+1161,Florence,Tuscany,South,Italy
+1162,Castelnau-le-Lez,Languedoc-Roussillon,Central,France
+1163,Hargeysa,Woqooyi Galbeed,Africa,Somalia
+1164,Markham,Ontario,Canada,Canada
+1165,General Escobedo,Nuevo LeÃ³n,North,Mexico
+1166,Kawasaki,Kanagawa,North Asia,Japan
+1167,Reus,Catalonia,South,Spain
+1168,Chelles,Ile-de-France,Central,France
+1169,Kigali,Kigali,Africa,Rwanda
+1170,Koshigaya,Saitama,North Asia,Japan
+1171,MorÃ³n,Ciego de Ãvila,Caribbean,Cuba
+1172,George,Western Cape,Africa,South Africa
+1173,Palma de Mallorca,Balearic Islands,South,Spain
+1174,Plzen,Plzen,EMEA,Czech Republic
+1175,Klagenfurt,Carinthia,EMEA,Austria
+1176,Zhytomyr,Zhytomyr,EMEA,Ukraine
+1177,Paisley,Scotland,North,United Kingdom
+1178,Washington,England,North,United Kingdom
+1179,Pozzuoli,Campania,South,Italy
+1180,Albury,New South Wales,Oceania,Australia
+1181,East London,Eastern Cape,Africa,South Africa
+1182,Middlesbrough,England,North,United Kingdom
+1183,Wasquehal,Nord-Pas-de-Calais,Central,France
+1184,Anglet,Aquitaine,Central,France
+1185,Tongchuan,Shaanxi,North Asia,China
+1186,Matanzas,Matanzas,Caribbean,Cuba
+1187,Guyancourt,Ile-de-France,Central,France
+1188,Jiangmen,Guangdong,North Asia,China
+1189,Nanchang,Jiangxi,North Asia,China
+1190,Handa,Aichi,North Asia,Japan
+1191,Six-Fours-les-Plages,Provence-Alpes-CÃ´te d'Azur,Central,France
+1192,Latina,Lazio,South,Italy
+1193,Niort,Poitou-Charentes,Central,France
+1194,Cerignola,Apulia,South,Italy
+1195,Oldham,England,North,United Kingdom
+1196,Lucca,Tuscany,South,Italy
+1197,Datong,Anhui,North Asia,China
+1198,Americana,SÃ£o Paulo,South,Brazil
+1199,Caxias do Sul,Rio Grande do Sul,South,Brazil
+1200,Elda,Valenciana,South,Spain
+1201,IbiritÃ©,Minas Gerais,South,Brazil
+1202,Gandia,Valenciana,South,Spain
+1203,Slupsk,Pomerania,EMEA,Poland
+1204,Warrington,England,North,United Kingdom
+1205,Evreux,Upper Normandy,Central,France
+1206,Plymouth,England,North,United Kingdom
+1207,Las Rozas de Madrid,Madrid,South,Spain
+1208,Ixtapaluca,MÃ©xico,North,Mexico
+1209,Oran,Oran,Africa,Algeria
+1210,Imola,Emilia-Romagna,South,Italy
+1211,Saint-Brieuc,Brittany,Central,France
+1212,Erlangen,Bavaria,Central,Germany
+1213,Kathmandu,Central,Central Asia,Nepal
+1214,Bistrita,Bistrita-Nasaud,EMEA,Romania
+1215,CamaÃ§ari,Bahia,South,Brazil
+1216,Ris-Orangis,Ile-de-France,Central,France
+1217,Mococa,SÃ£o Paulo,South,Brazil
+1218,Zhengzhou,Henan,North Asia,China
+1219,Barra do PiraÃ­,Rio de Janeiro,South,Brazil
+1220,Pertuis,Provence-Alpes-CÃ´te d'Azur,Central,France
+1221,Strasbourg,Alsace,Central,France
+1222,Changzhou,Jiangsu,North Asia,China
+1223,Southend-on-Sea,England,North,United Kingdom
+1224,Tbilisi,Tbilisi,EMEA,Georgia
+1225,Shinyanga,Shinyanga,Africa,Tanzania
+1226,Barretos,SÃ£o Paulo,South,Brazil
+1227,Rabat,Rabat-SalÃ©-Zemmour-Zaer,Africa,Morocco
+1228,Magnitogorsk,Chelyabinsk,EMEA,Russia
+1229,Peterborough,England,North,United Kingdom
+1230,Doncaster,England,North,United Kingdom
+1231,Paraparaumu,Wellington,Oceania,New Zealand
+1232,Fort-de-France,Martinique,Caribbean,Martinique
+1233,Bremerhaven,Bremen,Central,Germany
+1234,Winnipeg,Manitoba,Canada,Canada
+1235,Burnaby,British Columbia,Canada,Canada
+1236,Vaughan,Ontario,Canada,Canada
+1237,Calais,Nord-Pas-de-Calais,Central,France
+1238,Linyi,Shandong,North Asia,China
+1239,Orihuela,Valenciana,South,Spain
+1240,Jammu,Jammu and Kashmir,Central Asia,India
+1241,Nasik,Maharashtra,Central Asia,India
+1242,Espoo,Uusimaa,North,Finland
+1243,Regina,Saskatchewan,Canada,Canada
+1244,El Prat de Llobregat,Catalonia,South,Spain
+1245,Wenzhou,Zhejiang,North Asia,China
+1246,Leicester,England,North,United Kingdom
+1247,Amravati,Maharashtra,Central Asia,India
+1248,Hamilton,Ontario,Canada,Canada
+1249,Durgapur,West Bengal,Central Asia,India
+1250,Sancti SpÃ­ritus,Sancti SpÃ­ritus,Caribbean,Cuba
+1251,Augsburg,Bavaria,Central,Germany
+1252,Brantford,Ontario,Canada,Canada
+1253,Saint-Laurent-du-Var,Provence-Alpes-CÃ´te d'Azur,Central,France
+1254,Harrow,England,North,United Kingdom
+1255,PatrocÃ­nio,Minas Gerais,South,Brazil
+1256,Oakville,Ontario,Canada,Canada
+1257,Tallinn,Harjumaa,EMEA,Estonia
+1258,Iasi,Iasi,EMEA,Romania
+1259,Qarshi,Qashqadaryo,EMEA,Uzbekistan
+1260,Vlore,VlorÃ«,EMEA,Albania
+1261,Usol'ye-Sibirskoye,Irkutsk,EMEA,Russia
+1262,Banska Bystrica,BanskÃ¡ Bystrica,EMEA,Slovakia
+1263,Yanbu al Bahr,Al Madinah,EMEA,Saudi Arabia
+1264,Ploiesti,Prahova,EMEA,Romania
+1265,Severodvinsk,Arkhangel'sk,EMEA,Russia
+1266,Gdynia,Pomerania,EMEA,Poland
+1267,Chisinau,Chisinau,EMEA,Moldova
+1268,Tartu,Tartumaa,EMEA,Estonia
+1269,Aligudarz,Lorestan,EMEA,Iran
+1270,Czestochowa,Silesia,EMEA,Poland
+1271,Uman',Cherkasy,EMEA,Ukraine
+1272,Sofia,Sofiya-Grad,EMEA,Bulgaria
+1273,Chalus,Mazandaran,EMEA,Iran
+1274,Kaliningrad,Kaliningrad,EMEA,Russia
+1275,Bene Beraq,Tel Aviv,EMEA,Israel
+1276,Arkhangelsk,Arkhangel'sk,EMEA,Russia
+1277,Dnipropetrovs'k,Dnipropetrovs'k,EMEA,Ukraine
+1278,Giurgiu,Giurgiu,EMEA,Romania
+1279,Javanrud,Kermanshah,EMEA,Iran
+1280,Timisoara,Timis,EMEA,Romania
+1281,Split,Splitsko-Dalmatinska,EMEA,Croatia
+1282,Berdyans'k,Zaporizhzhya,EMEA,Ukraine
+1283,Bielsko-Biala,Silesia,EMEA,Poland
+1284,Homs,Hims,EMEA,Syria
+1285,Lusaka,Lusaka,Africa,Zambia
+1286,Bur Sudan,Red Sea,Africa,Sudan
+1287,Uvira,South Kivu,Africa,Democratic Republic of the Congo
+1288,Moshi,Kilimanjaro,Africa,Tanzania
+1289,Nzerekore,NzÃ©rÃ©korÃ©,Africa,Guinea
+1290,Stanger,Kwazulu-natal,Africa,South Africa
+1291,Durban,Kwazulu-natal,Africa,South Africa
+1292,Djougou,Donga,Africa,Benin
+1293,Foumban,Ouest,Africa,Cameroon
+1294,Boksburg,Gauteng,Africa,South Africa
+1295,Mwanza,Mwanza,Africa,Tanzania
+1296,Rustenburg,North-West,Africa,South Africa
+1297,Bafoussam,Ouest,Africa,Cameroon
+1298,Beira,Sofala,Africa,Mozambique
+1299,Chimoio,Manica,Africa,Mozambique
+1300,Ouidah,Atlantique,Africa,Benin
+1301,Tangier,Tanger-TÃ©touan,Africa,Morocco
+1302,Loubomo,Niari,Africa,Republic of the Congo
+1303,Springs,Gauteng,Africa,South Africa
+1304,Ad Diwem,White Nile,Africa,Sudan
+1305,Chilpancingo,Guerrero,North,Mexico
+1306,Salamanca,Castile and LeÃ³n,South,Spain
+1307,Villavicencio,Meta,South,Colombia
+1308,Windhoek,Khomas,Africa,Namibia
+1309,Getxo,Basque Country,South,Spain
+1310,Tauranga,Bay of Plenty,Oceania,New Zealand
+1311,Qiqihar,Heilongjiang,North Asia,China
+1312,Boulogne-sur-Mer,Nord-Pas-de-Calais,Central,France
+1313,Cuernavaca,Morelos,North,Mexico
+1314,Jiaozuo,Henan,North Asia,China
+1315,Lismore,New South Wales,Oceania,Australia
+1316,Varna,Varna,EMEA,Bulgaria
+1317,Benguela,Benguela,Africa,Angola
+1318,MaceiÃ³,Alagoas,South,Brazil
+1319,San MartÃ­n,CuscatlÃ¡n,Central,El Salvador
+1320,Ziguinchor,Ziguinchor,Africa,Senegal
+1321,eMbalenhle,Mpumalanga,Africa,South Africa
+1322,Carrara,Tuscany,South,Italy
+1323,Radom,Masovia,EMEA,Poland
+1324,Castrop-Rauxel,North Rhine-Westphalia,Central,Germany
+1325,Bytom,Silesia,EMEA,Poland
+1326,Cajazeiras,ParaÃ­ba,South,Brazil
+1327,Rajkot,Gujarat,Central Asia,India
+1328,Soacha,Cundinamarca,South,Colombia
+1329,Colombo,Western,Central Asia,Sri Lanka
+1330,Kawasaki,Fukuoka,North Asia,Japan
+1331,Targu Jiu,Gorj,EMEA,Romania
+1332,Harbin,Heilongjiang,North Asia,China
+1333,Oradea,Bihor,EMEA,Romania
+1334,Thiais,Ile-de-France,Central,France
+1335,Torrevieja,Valenciana,South,Spain
+1336,Ulhasnagar,Maharashtra,Central Asia,India
+1337,Bratsk,Irkutsk,EMEA,Russia
+1338,Langenhagen,Lower Saxony,Central,Germany
+1339,Menden,North Rhine-Westphalia,Central,Germany
+1340,Samarra',Salah Ad Din,EMEA,Iraq
+1341,Montecatini Terme,Tuscany,South,Italy
+1342,Vigo,Galicia,South,Spain
+1343,Kramators'k,Donetsk,EMEA,Ukraine
+1344,Fresnillo de GonzÃ¡lez EcheverrÃ­a,Zacatecas,North,Mexico
+1345,Braila,Braila,EMEA,Romania
+1346,Andria,Apulia,South,Italy
+1347,Fuzhou,Fujian,North Asia,China
+1348,Amritsar,Punjab,Central Asia,India
+1349,Lora del RÃ­o,AndalusÃ­a,South,Spain
+1350,Bangui,Bangui,Africa,Central African Republic
+1351,Montigny-le-Bretonneux,Ile-de-France,Central,France
+1352,Messina,Sicily,South,Italy
+1353,Sandakan,Sabah,Southeast Asia,Malaysia
+1354,Rosarito,Baja California,North,Mexico
+1355,Foggia,Apulia,South,Italy
+1356,QuerÃ©taro,QuerÃ©taro,North,Mexico
+1357,Genoa,Liguria,South,Italy
+1358,Mau,Madhya Pradesh,Central Asia,India
+1359,Bishkek,Bishkek,EMEA,Kyrgyzstan
+1360,Zlatoust,Chelyabinsk,EMEA,Russia
+1361,Lianzhou,Guangxi,North Asia,China
+1362,Porirua,Wellington,Oceania,New Zealand
+1363,Kunming,Yunnan,North Asia,China
+1364,Outreau,Nord-Pas-de-Calais,Central,France
+1365,Qena,Qina,Africa,Egypt
+1366,Newcastle upon Tyne,England,North,United Kingdom
+1367,Saint-Denis,Ile-de-France,Central,France
+1368,Meudon,Ile-de-France,Central,France
+1369,Piotrkow Trybunalski,Lodz,EMEA,Poland
+1370,Xining,Qinghai,North Asia,China
+1371,Keren,Anseba,Africa,Eritrea
+1372,Ostrava,Moravian-Silesian,EMEA,Czech Republic
+1373,Modena,Emilia-Romagna,South,Italy
+1374,Misratah,Misratah,Africa,Libya
+1375,Tlemcen,Tlemcen,Africa,Algeria
+1376,Chesterfield,England,North,United Kingdom
+1377,Bielefeld,North Rhine-Westphalia,Central,Germany
+1378,Mohammedia,Grand Casablanca,Africa,Morocco
+1379,Puyang,Henan,North Asia,China
+1380,Taiping,Perak,Southeast Asia,Malaysia
+1381,Estepona,AndalusÃ­a,South,Spain
+1382,Kara,Kara,Africa,Togo
+1383,Vannes,Brittany,Central,France
+1384,Richmond,British Columbia,Canada,Canada
+1385,Exeter,England,North,United Kingdom
+1386,Delicias,Chihuahua,North,Mexico
+1387,Herten,North Rhine-Westphalia,Central,Germany
+1388,Vitoria,Basque Country,South,Spain
+1389,Istres,Provence-Alpes-CÃ´te d'Azur,Central,France
+1390,Piacenza,Emilia-Romagna,South,Italy
+1391,Jodhpur,Gujarat,Central Asia,India
+1392,Guelma,Guelma,Africa,Algeria
+1393,Puerto Vallarta,Jalisco,North,Mexico
+1394,Pelotas,Rio Grande do Sul,South,Brazil
+1395,Arapongas,Parana,South,Brazil
+1396,Belgaum,Karnataka,Central Asia,India
+1397,Colchester,England,North,United Kingdom
+1398,Frontignan,Languedoc-Roussillon,Central,France
+1399,TeziutlÃ¡n,Puebla,North,Mexico
+1400,Kollam,Kerala,Central Asia,India
+1401,Givors,RhÃ´ne-Alpes,Central,France
+1402,Las Piedras,Canelones,South,Uruguay
+1403,Tremblay-en-France,Ile-de-France,Central,France
+1404,Jiamusi,Heilongjiang,North Asia,China
+1405,Itapeva,SÃ£o Paulo,South,Brazil
+1406,Daloa,Haut-Sassandra,Africa,Cote d'Ivoire
+1407,L'viv,L'viv,EMEA,Ukraine
+1408,SÃ£o Leopoldo,Rio Grande do Sul,South,Brazil
+1409,Celaya,Guanajuato,North,Mexico
+1410,Yicheng,Hubei,North Asia,China
+1411,Villiers-le-Bel,Ile-de-France,Central,France
+1412,Neuilly-Plaisance,Ile-de-France,Central,France
+1413,Beirut,Beirut,EMEA,Lebanon
+1414,MauÃ¡,SÃ£o Paulo,South,Brazil
+1415,Ingolstadt,Bavaria,Central,Germany
+1416,Reading,England,North,United Kingdom
+1417,Berck,Nord-Pas-de-Calais,Central,France
+1418,Moncalieri,Piedmont,South,Italy
+1419,Sarajevo,Federation of Bosnia and Herzegovina,EMEA,Bosnia and Herzegovina
+1420,Neunkirchen,Saarland,Central,Germany
+1421,Velletri,Lazio,South,Italy
+1422,Sakaka,Al Jawf,EMEA,Saudi Arabia
+1423,Pasto,NariÃ±o,South,Colombia
+1424,Schwerin,Mecklenburg-Vorpommern,Central,Germany
+1425,Kitchener,Ontario,Canada,Canada
+1426,Longjumeau,Ile-de-France,Central,France
+1427,Noisy-le-Grand,Ile-de-France,Central,France
+1428,Al Minya,Al Minya,Africa,Egypt
+1429,Vladimir,Vladimir,EMEA,Russia
+1430,Yangzhou,Jiangsu,North Asia,China
+1431,Bridgetown,Saint Michael,Caribbean,Barbados
+1432,Temixco,Morelos,North,Mexico
+1433,Irun,Basque Country,South,Spain
+1434,Le Bouscat,Aquitaine,Central,France
+1435,Cergy,Ile-de-France,Central,France
+1436,Sant Boi de Llobregat,Catalonia,South,Spain
+1437,Betim,Minas Gerais,South,Brazil
+1438,Aachen,North Rhine-Westphalia,Central,Germany
+1439,Margate,England,North,United Kingdom
+1440,Fontainebleau,Ile-de-France,Central,France
+1441,Srinagar,Uttarakhand,Central Asia,India
+1442,Noda,Chiba,North Asia,Japan
+1443,Cuttack,Odisha,Central Asia,India
+1444,Usti nad Labem,Usti nad Labem,EMEA,Czech Republic
+1445,Hobart,Tasmania,Oceania,Australia
+1446,Carquefou,Pays de la Loire,Central,France
+1447,Maradi,Maradi,Africa,Niger
+1448,Antibes,Provence-Alpes-CÃ´te d'Azur,Central,France
+1449,York,England,North,United Kingdom
+1450,Kerman,Kerman,EMEA,Iran
+1451,San Pablo de las Salinas,MÃ©xico,North,Mexico
+1452,Lower Hutt,Wellington,Oceania,New Zealand
+1453,Kindia,Kindia,Africa,Guinea
+1454,Aprilia,Lazio,South,Italy
+1455,Porto-Novo,OuÃ©mÃ©,Africa,Benin
+1456,Itamaraju,Bahia,South,Brazil
+1457,Bayeux,ParaÃ­ba,South,Brazil
+1458,Lodz,Lodz,EMEA,Poland
+1459,Colombo,Parana,South,Brazil
+1460,Anqing,Anhui,North Asia,China
+1461,Khmel'nyts'kyy,Khmel'nyts'kyy,EMEA,Ukraine
+1462,Bologna,Emilia-Romagna,South,Italy
+1463,ViÃ±a del Mar,ValparaÃ­so,South,Chile
+1464,Gorakhpur,Haryana,Central Asia,India
+1465,Meizhou,Guangdong,North Asia,China
+1466,Dewas,Madhya Pradesh,Central Asia,India
+1467,Deva,Hunedoara,EMEA,Romania
+1468,Canoas,Rio Grande do Sul,South,Brazil
+1469,Saskatoon,Saskatchewan,Canada,Canada
+1470,Masjed Soleyman,Khuzestan,EMEA,Iran
+1471,Cartagena,Murcia,South,Spain
+1472,Siedlce,Masovia,EMEA,Poland
+1473,Metz,Lorraine,Central,France
+1474,Santana de ParnaÃ­ba,SÃ£o Paulo,South,Brazil
+1475,Avadi,Tamil Nadu,Central Asia,India
+1476,Zilina,Å½ilina,EMEA,Slovakia
+1477,Patna,Bihar,Central Asia,India
+1478,Bourges,Centre,Central,France
+1479,Baqubah,Diyala,EMEA,Iraq
+1480,Milpa Alta,Distrito Federal,North,Mexico
+1481,Bareilly,Uttar Pradesh,Central Asia,India
+1482,Armenia,QuindÃ­o,South,Colombia
+1483,Wuchuan,Guangdong,North Asia,China
+1484,Al Hillah,Babil,EMEA,Iraq
+1485,Tivoli,Lazio,South,Italy
+1486,Tabora,Tabora,Africa,Tanzania
+1487,Stockport,England,North,United Kingdom
+1488,Martigues,Provence-Alpes-CÃ´te d'Azur,Central,France
+1489,Molfetta,Apulia,South,Italy
+1490,Saint-Michel-sur-Orge,Ile-de-France,Central,France
+1491,Pimpri,Maharashtra,Central Asia,India
+1492,Ranchi,Jharkhand,Central Asia,India
+1493,Kenitra,Gharb-Chrarda-BÃ©ni Hssen,Africa,Morocco
+1494,Bergen,Hordaland,North,Norway
+1495,Sonipat,Haryana,Central Asia,India
+1496,Siegen,North Rhine-Westphalia,Central,Germany
+1497,Khulna,Khulna,Central Asia,Bangladesh
+1498,Altamura,Apulia,South,Italy
+1499,Rillieux-la-Pape,RhÃ´ne-Alpes,Central,France
+1500,Chester,England,North,United Kingdom
+1501,Xianyang,Shaanxi,North Asia,China
+1502,Roubaix,Nord-Pas-de-Calais,Central,France
+1503,Yichun,Heilongjiang,North Asia,China
+1504,Grigny,Ile-de-France,Central,France
+1505,Xianning,Hubei,North Asia,China
+1506,Les Clayes-sous-Bois,Ile-de-France,Central,France
+1507,Xiamen,Fujian,North Asia,China
+1508,Huizhou,Guangdong,North Asia,China
+1509,PotosÃ­,PotosÃ­,South,Bolivia
+1510,San Luis RÃ­o Colorado,Sonora,North,Mexico
+1511,Castres,Midi-PyrÃ©nÃ©es,Central,France
+1512,Amman,'Amman,EMEA,Jordan
+1513,OcaÃ±a,Norte de Santander,South,Colombia
+1514,Conselheiro Lafaiete,Minas Gerais,South,Brazil
+1515,Ajmer,Rajasthan,Central Asia,India
+1516,Dabrowa Gornicza,Silesia,EMEA,Poland
+1517,JoÃ£o Pessoa,ParaÃ­ba,South,Brazil
+1518,Wels,Upper Austria,Central,Austria
+1519,Guayaquil,Guayas,South,Ecuador
+1520,Bhavnagar,Gujarat,Central Asia,India
+1521,Guanambi,Bahia,South,Brazil
+1522,AraguaÃ­na,Tocantins,South,Brazil
+1523,Montreuil,Ile-de-France,Central,France
+1524,Newcastle,Kwazulu-natal,Africa,South Africa
+1525,Funabashi,Chiba,North Asia,Japan
+1526,Bonn,North Rhine-Westphalia,Central,Germany
+1527,Marsala,Sicily,South,Italy
+1528,Coimbatore,Tamil Nadu,Central Asia,India
+1529,Jiutepec,Morelos,North,Mexico
+1530,Oberhausen,North Rhine-Westphalia,Central,Germany
+1531,Karimnagar,Telangana,Central Asia,India
+1532,Bergisch Gladbach,North Rhine-Westphalia,Central,Germany
+1533,Wetzlar,Hesse,Central,Germany
+1534,Nizhyn,Chernihiv,EMEA,Ukraine
+1535,Wollongong,New South Wales,Oceania,Australia
+1536,Wafangdian,Liaoning,North Asia,China
+1537,Redditch,England,North,United Kingdom
+1538,Neyshabur,Razavi Khorasan,EMEA,Iran
+1539,Khorramshahr,Khuzestan,EMEA,Iran
+1540,Benevento,Campania,South,Italy
+1541,Murray Bridge,South Australia,Oceania,Australia
+1542,Marbella,AndalusÃ­a,South,Spain
+1543,Newcastle,New South Wales,Oceania,Australia
+1544,Levallois-Perret,Ile-de-France,Central,France
+1545,Reutlingen,Baden-WÃ¼rttemberg,Central,Germany
+1546,Kalisz,Greater Poland,EMEA,Poland
+1547,Andijon,Andijan,EMEA,Uzbekistan
+1548,Kiel,Schleswig-Holstein,Central,Germany
+1549,Neuilly-sur-Marne,Ile-de-France,Central,France
+1550,Kaiserslautern,Rhineland-Palatinate,Central,Germany
+1551,Fontenay-aux-Roses,Ile-de-France,Central,France
+1552,Villach,Carinthia,Central,Austria
+1553,TehuacÃ¡n,Puebla,North,Mexico
+1554,Vryburg,North-West,Africa,South Africa
+1555,Bryansk,Bryansk,EMEA,Russia
+1556,Faridabad,Haryana,Central Asia,India
+1557,Lille,Nord-Pas-de-Calais,Central,France
+1558,Wuchang,Heilongjiang,North Asia,China
+1559,Le Blanc-Mesnil,Ile-de-France,Central,France
+1560,Sanya,Hainan,North Asia,China
+1561,Sabzevar,Razavi Khorasan,EMEA,Iran
+1562,Gummersbach,North Rhine-Westphalia,Central,Germany
+1563,Gennevilliers,Ile-de-France,Central,France
+1564,Bayeux,Lower Normandy,Central,France
+1565,Serra,EspÃ­rito Santo,South,Brazil
+1566,Sumy,Sumy,EMEA,Ukraine
+1567,Shouguang,Shandong,North Asia,China
+1568,Rybnik,Silesia,EMEA,Poland
+1569,Pomezia,Lazio,South,Italy
+1570,Xintai,Shandong,North Asia,China
+1571,Vigevano,Lombardy,South,Italy
+1572,JosÃ© BonifÃ¡cio,SÃ£o Paulo,South,Brazil
+1573,RolÃ¢ndia,Parana,South,Brazil
+1574,Hamilton,Waikato,Oceania,New Zealand
+1575,Bejaia,Bejaia,Africa,Algeria
+1576,Alicante,Valenciana,South,Spain
+1577,Lagny-sur-Marne,Ile-de-France,Central,France
+1578,Anshan,Liaoning,North Asia,China
+1579,Vinnytsya,Vinnytsya,EMEA,Ukraine
+1580,Loughborough,England,North,United Kingdom
+1581,Maisons-Laffitte,Ile-de-France,Central,France
+1582,Xuzhou,Jiangsu,North Asia,China
+1583,Dos Quebradas,Risaralda,South,Colombia
+1584,Zigong,Sichuan,North Asia,China
+1585,Jamshedpur,Jharkhand,Central Asia,India
+1586,Oleksandriya,Kirovohrad,EMEA,Ukraine
+1587,Sahuayo de JosÃ© MarÃ­a Morelos,MichoacÃ¡n,North,Mexico
+1588,Chaville,Ile-de-France,Central,France
+1589,Ensenada,Baja California,North,Mexico
+1590,Luanshya,Copperbelt,Africa,Zambia
+1591,Avignon,Provence-Alpes-CÃ´te d'Azur,Central,France
+1592,BraganÃ§a Paulista,SÃ£o Paulo,South,Brazil
+1593,Potenza,Basilicata,South,Italy
+1594,Cagnes-sur-Mer,Provence-Alpes-CÃ´te d'Azur,Central,France
+1595,Ichikawa,Chiba,North Asia,Japan
+1596,Heze,Shandong,North Asia,China
+1597,Cesena,Emilia-Romagna,South,Italy
+1598,Xiangtan,Hunan,North Asia,China
+1599,Siping,Jilin,North Asia,China
+1600,Francisco BeltrÃ£o,Parana,South,Brazil
+1601,Warangal,Telangana,Central Asia,India
+1602,Palmerston North,Manawatu-Wanganui,Oceania,New Zealand
+1603,Huzhou,Zhejiang,North Asia,China
+1604,Cinisello Balsamo,Lombardy,South,Italy
+1605,Amol,Mazandaran,EMEA,Iran
+1606,Hinckley,England,North,United Kingdom
+1607,Masterton,Wellington,Oceania,New Zealand
+1608,Bhopal,Madhya Pradesh,Central Asia,India
+1609,ParanaguÃ¡,Parana,South,Brazil
+1610,Visakhapatnam,Andhra Pradesh,Central Asia,India
+1611,Graz,Styria,Central,Austria
+1612,Herat,Hirat,Central Asia,Afghanistan
+1613,Forster,New South Wales,Oceania,Australia
+1614,IbiÃºna,SÃ£o Paulo,South,Brazil
+1615,Shangyu,Zhejiang,North Asia,China
+1616,Jiaohe,Jilin,North Asia,China
+1617,Paulista,Pernambuco,South,Brazil
+1618,San Antonio,ValparaÃ­so,South,Chile
+1619,Gaspar,Santa Catarina,South,Brazil
+1620,Najafabad,Esfahan,EMEA,Iran
+1621,Salavat,Bashkortostan,EMEA,Russia
+1622,Silao,Guanajuato,North,Mexico
+1623,Ganganagar,Rajasthan,Central Asia,India
+1624,Luoyang,Guangdong,North Asia,China
+1625,Fernando de la Mora,Central,South,Paraguay
+1626,Heidelberg,Baden-WÃ¼rttemberg,Central,Germany
+1627,CÃºcuta,Norte de Santander,South,Colombia
+1628,CÃ³rdoba,Veracruz,North,Mexico
+1629,Solapur,Maharashtra,Central Asia,India
+1630,Ruda Slaska,Silesia,EMEA,Poland
+1631,Burgos,Castile and LeÃ³n,South,Spain
+1632,Bath,England,North,United Kingdom
+1633,Chaohu,Anhui,North Asia,China
+1634,Xinzhou,Shanxi,North Asia,China
+1635,MacapÃ¡,AmapÃ¡,South,Brazil
+1636,Pau,Aquitaine,Central,France
+1637,Yaroslavl',Yaroslavl',EMEA,Russia
+1638,Gaoyou,Jiangsu,North Asia,China
+1639,Poznan,Greater Poland,EMEA,Poland
+1640,Kassala,Kassala,Africa,Sudan
+1641,Krefeld,North Rhine-Westphalia,Central,Germany
+1642,Huaibei,Anhui,North Asia,China
+1643,Bry-sur-Marne,Ile-de-France,Central,France
+1644,Jizan,Jizan,EMEA,Saudi Arabia
+1645,Srinagar,Jammu and Kashmir,Central Asia,India
+1646,Vanves,Ile-de-France,Central,France
+1647,Norderstedt,Schleswig-Holstein,Central,Germany
+1648,Araraquara,SÃ£o Paulo,South,Brazil
+1649,Mbuji-mayi,Kasai-Oriental,Africa,Democratic Republic of the Congo
+1650,San Francisco del RincÃ³n,Guanajuato,North,Mexico
+1651,Sylhet,Sylhet,Central Asia,Bangladesh
+1652,Lippstadt,North Rhine-Westphalia,Central,Germany
+1653,Santander,Cantabria,South,Spain
+1654,Matehuala,San Luis PotosÃ­,North,Mexico
+1655,Shizuishan,Ningxia,North Asia,China
+1656,Mysore,Karnataka,Central Asia,India
+1657,Ariquemes,RondÃ´nia,South,Brazil
+1658,Sonneberg,Thuringia,Central,Germany
+1659,Haguenau,Alsace,Central,France
+1660,Gongzhuling,Jilin,North Asia,China
+1661,Trappes,Ile-de-France,Central,France
+1662,GravataÃ­,Rio Grande do Sul,South,Brazil
+1663,Kayes,Kayes,Africa,Mali
+1664,Gubkin,Belgorod,EMEA,Russia
+1665,Lianyuan,Hunan,North Asia,China
+1666,Creil,Picardy,Central,France
+1667,Huambo,Huambo,Africa,Angola
+1668,Villa Frontera,Coahuila,North,Mexico
+1669,Yazd,Yazd,EMEA,Iran
+1670,Pingdingshan,Henan,North Asia,China
+1671,Al Khums,Al Marqab,Africa,Libya
+1672,Dongguan,Guangdong,North Asia,China
+1673,Livingstone,Southern,Africa,Zambia
+1674,Saint-Pol-sur-Mer,Nord-Pas-de-Calais,Central,France
+1675,Gurupi,Tocantins,South,Brazil
+1676,Rotherham,England,North,United Kingdom
+1677,Kremenchuk,Poltava,EMEA,Ukraine
+1678,Garanhuns,Pernambuco,South,Brazil
+1679,Bournemouth,England,North,United Kingdom
+1680,Rochdale,England,North,United Kingdom
+1681,GuarujÃ¡,SÃ£o Paulo,South,Brazil
+1682,Khartoum,Khartoum,Africa,Sudan
+1683,Stockton-on-Tees,England,North,United Kingdom
+1684,Kindu,Maniema,Africa,Democratic Republic of the Congo
+1685,Cartago,Valle del Cauca,South,Colombia
+1686,Zacatecas,Zacatecas,North,Mexico
+1687,Al Fayyum,Al Fayyum,Africa,Egypt
+1688,Bikaner,Rajasthan,Central Asia,India
+1689,Guanajuato,Guanajuato,North,Mexico
+1690,Ueda,Nagano,North Asia,Japan
+1691,Ludwigsburg,Baden-WÃ¼rttemberg,Central,Germany
+1692,Uberaba,Minas Gerais,South,Brazil
+1693,Palmerston,Northern Territory,Oceania,Australia
+1694,Nakuru,Rift Valley,Africa,Kenya
+1695,Jiangdu,Jiangsu,North Asia,China
+1696,Yangquan,Shanxi,North Asia,China
+1697,Macheng,Hubei,North Asia,China
+1698,Basildon,England,North,United Kingdom
+1699,Chipata,Eastern,Africa,Zambia
+1700,Rafsanjan,Kerman,EMEA,Iran
+1701,Uvinza,Kigoma,Africa,Tanzania
+1702,Levin,Manawatu-Wanganui,Oceania,New Zealand
+1703,TecomÃ¡n,Colima,North,Mexico
+1704,Iguala,Guerrero,North,Mexico
+1705,Takatsuki,Osaka,North Asia,Japan
+1706,Binzhou,Shandong,North Asia,China
+1707,Lens,Nord-Pas-de-Calais,Central,France
+1708,Satna,Madhya Pradesh,Central Asia,India
+1709,Vitry-sur-Seine,Ile-de-France,Central,France
+1710,Stavanger,Rogaland,North,Norway
+1711,Qazvin,Qazvin,EMEA,Iran
+1712,Portici,Campania,South,Italy
+1713,Allahabad,Uttar Pradesh,Central Asia,India
+1714,VitÃ³ria,EspÃ­rito Santo,South,Brazil
+1715,Eastbourne,England,North,United Kingdom
+1716,Campeche,Campeche,North,Mexico
+1717,Brampton,Ontario,Canada,Canada
+1718,Pantin,Ile-de-France,Central,France
+1719,Stellenbosch,Western Cape,Africa,South Africa
+1720,Le Havre,Upper Normandy,Central,France
+1721,Pamiers,Midi-PyrÃ©nÃ©es,Central,France
+1722,Bottrop,North Rhine-Westphalia,Central,Germany
+1723,Vitrolles,Provence-Alpes-CÃ´te d'Azur,Central,France
+1724,Kassel,Hesse,Central,Germany
+1725,Fasa,Fars,EMEA,Iran
+1726,Suihua,Heilongjiang,North Asia,China
+1727,Vereeniging,Gauteng,Africa,South Africa
+1728,Salina Cruz,Oaxaca,North,Mexico
+1729,Treviso,Veneto,South,Italy
+1730,Ninghai,Shandong,North Asia,China
+1731,Huelva,AndalusÃ­a,South,Spain
+1732,Bergheim,North Rhine-Westphalia,Central,Germany
+1733,Boghni,Tizi Ouzou,Africa,Algeria
+1734,Toulon,Provence-Alpes-CÃ´te d'Azur,Central,France
+1735,Novo Gama,GoiÃ¡s,South,Brazil
+1736,Ramat Aviv,Tel Aviv,EMEA,Israel
+1737,TianguÃ¡,CearÃ¡,South,Brazil
+1738,Ain Oussera,Djelfa,Africa,Algeria
+1739,Galati,Galati,EMEA,Romania
+1740,Great Yarmouth,England,North,United Kingdom
+1741,Cholula,Puebla,North,Mexico
+1742,Roanne,RhÃ´ne-Alpes,Central,France
+1743,Pescara,Abruzzi,South,Italy
+1744,Rottingdean,England,North,United Kingdom
+1745,Yiwu,Zhejiang,North Asia,China
+1746,Aix-les-Bains,RhÃ´ne-Alpes,Central,France
+1747,Tapachula,Chiapas,North,Mexico
+1748,Kuching,Sarawak,Southeast Asia,Malaysia
+1749,Darlington,England,North,United Kingdom
+1750,CÃ¡rdenas,Matanzas,Caribbean,Cuba
+1751,Pitalito,Huila,South,Colombia
+1752,Villa Alemana,ValparaÃ­so,South,Chile
+1753,Weifang,Shandong,North Asia,China
+1754,Fareham,England,North,United Kingdom
+1755,BalneÃ¡rio CamboriÃº,Santa Catarina,South,Brazil
+1756,ValparaÃ­so de GoiÃ¡s,GoiÃ¡s,South,Brazil
+1757,Timaru,Canterbury,Oceania,New Zealand
+1758,St. Catharines,Ontario,Canada,Canada
+1759,RibeirÃ£o Preto,SÃ£o Paulo,South,Brazil
+1760,Abbotsford,British Columbia,Canada,Canada
+1761,La Paz,La Paz,South,Bolivia
+1762,Dartford,England,North,United Kingdom
+1763,GrajaÃº,MaranhÃ£o,South,Brazil
+1764,Bognor Regis,England,North,United Kingdom
+1765,Gorgan,Golestan,EMEA,Iran
+1766,Los Patios,Norte de Santander,South,Colombia
+1767,Leuven,Flemish Brabant,Central,Belgium
+1768,Kaifeng,Henan,North Asia,China
+1769,Koidu,Eastern,Africa,Sierra Leone
+1770,Hereford,England,North,United Kingdom
+1771,Jerusalem,Jerusalem,EMEA,Israel
+1772,Shkoder,ShkodÃ«r,EMEA,Albania
+1773,Medea,Medea,Africa,Algeria
+1774,Wuhai,Inner Mongolia,North Asia,China
+1775,Nouakchott,Nouakchott,Africa,Mauritania
+1776,Takestan,Qazvin,EMEA,Iran
+1777,Lichinga,Niassa,Africa,Mozambique
+1778,Altotonga,Veracruz,North,Mexico
+1779,Ngaoundere,Adamaoua,Africa,Cameroon
+1780,Santo Domingo de los Colorados,Pichincha,South,Ecuador
+1781,Be'er Sheva,Southern,EMEA,Israel
+1782,Quanzhou,Fujian,North Asia,China
+1783,Senhor do Bonfim,Bahia,South,Brazil
+1784,Liverpool,England,North,United Kingdom
+1785,Deyang,Sichuan,North Asia,China
+1786,Penedo,Alagoas,South,Brazil
+1787,Garforth,England,North,United Kingdom
+1788,Jining,Inner Mongolia,North Asia,China
+1789,Salzburg,Salzburg,EMEA,Austria
+1790,Zwedru,Grand Gedeh,Africa,Liberia
+1791,Surrey,British Columbia,Canada,Canada
+1792,Wad Madani,Gezira,Africa,Sudan
+1793,Sterlitamak,Bashkortostan,EMEA,Russia
+1794,CatalÃ£o,GoiÃ¡s,South,Brazil
+1795,Bandar Abbas,Hormozgan,EMEA,Iran
+1796,Bandundu,Bandundu,Africa,Democratic Republic of the Congo
+1797,Waterlooville,England,North,United Kingdom
+1798,Bilbeis,Ash Sharqiyah,Africa,Egypt
+1799,Kaluga,Kaluga,EMEA,Russia
+1800,Pitesti,Arges,EMEA,Romania
+1801,Ashqelon,Southern,EMEA,Israel
+1802,Fushun,Liaoning,North Asia,China
+1803,Acayucan,Veracruz,North,Mexico
+1804,Karbala',Karbala',EMEA,Iraq
+1805,London,Ontario,Canada,Canada
+1806,Poltava,Poltava,EMEA,Ukraine
+1807,Bacau,Bacau,EMEA,Romania
+1808,VitÃ³ria da Conquista,Bahia,South,Brazil
+1809,Igurusi,Mbeya,Africa,Tanzania
+1810,Cangzhou,Hebei,North Asia,China
+1811,Khasavyurt,Dagestan,EMEA,Russia
+1812,Matsudo,Chiba,North Asia,Japan
+1813,Nal'chik,Kabardino-Balkariya,EMEA,Russia
+1814,Aracati,CearÃ¡,South,Brazil
+1815,Guelmim,Guelmim-Es Semara,Africa,Morocco
+1816,Sucre,Chuquisaca,South,Bolivia
+1817,Baia Mare,Maramures,EMEA,Romania
+1818,Passos,Minas Gerais,South,Brazil
+1819,Guangshui,Hubei,North Asia,China
+1820,Beipiao,Liaoning,North Asia,China
+1821,Atakpame,Plateaux,Africa,Togo
+1822,Ibaraki,Osaka,North Asia,Japan
+1823,Mtwara,Mtwara,Africa,Tanzania
+1824,Chaoyang,Liaoning,North Asia,China
+1825,Tulancingo,Hidalgo,North,Mexico
+1826,Yuyao,Zhejiang,North Asia,China
+1827,Woking,England,North,United Kingdom
+1828,Bamberg,Bavaria,Central,Germany
+1829,Hattingen,North Rhine-Westphalia,Central,Germany
+1830,Manresa,Catalonia,South,Spain
+1831,Innsbruck,Tyrol,Central,Austria
+1832,Cremona,Lombardy,South,Italy
+1833,Widnes,England,North,United Kingdom
+1834,Paderborn,North Rhine-Westphalia,Central,Germany
+1835,Chelmsford,England,North,United Kingdom
+1836,Birkenhead,England,North,United Kingdom
+1837,Gateshead,England,North,United Kingdom
+1838,Kortrijk,West Flanders,Central,Belgium
+1839,Weston-super-Mare,England,North,United Kingdom
+1840,Flensburg,Schleswig-Holstein,Central,Germany
+1841,Sale,England,North,United Kingdom
+1842,Bedford,England,North,United Kingdom
+1843,Borken,North Rhine-Westphalia,Central,Germany
+1844,Hemel Hempstead,England,North,United Kingdom
+1845,Swindon,England,North,United Kingdom
+1846,St. Gallen,St. Gallen,Central,Switzerland
+1847,Hove,England,North,United Kingdom
+1848,Ulm,Baden-WÃ¼rttemberg,Central,Germany
+1849,Clacton-on-Sea,England,North,United Kingdom
+1850,Lisieux,Lower Normandy,Central,France
+1851,Dieppe,Upper Normandy,Central,France
+1852,Ajaccio,Corsica,Central,France
+1853,Poissy,Ile-de-France,Central,France
+1854,Quimper,Brittany,Central,France
+1855,Colmar,Alsace,Central,France
+1856,Narbonne,Languedoc-Roussillon,Central,France
+1857,Gonesse,Ile-de-France,Central,France
+1858,Mitry-Mory,Ile-de-France,Central,France
+1859,Talence,Aquitaine,Central,France
+1860,Vincennes,Ile-de-France,Central,France
+1861,Tours,Centre,Central,France
+1862,Chaumont,Champagne-Ardenne,Central,France
+1863,Pontivy,Brittany,Central,France
+1864,Abbeville,Picardy,Central,France
+1865,Saint-Nazaire,Pays de la Loire,Central,France
+1866,Mulhouse,Alsace,Central,France
+1867,Limay,Ile-de-France,Central,France
+1868,Avion,Nord-Pas-de-Calais,Central,France
+1869,La Roche-sur-Yon,Pays de la Loire,Central,France
+1870,Les Pennes-Mirabeau,Provence-Alpes-CÃ´te d'Azur,Central,France
+1871,Les Ulis,Ile-de-France,Central,France
+1872,Carpentras,Provence-Alpes-CÃ´te d'Azur,Central,France
+1873,Pulheim,North Rhine-Westphalia,Central,Germany
+1874,Parla,Madrid,South,Spain
+1875,Chemnitz,Saxony,Central,Germany
+1876,Jerez de la Frontera,AndalusÃ­a,South,Spain
+1877,Derby,England,North,United Kingdom
+1878,Bourg-en-Bresse,RhÃ´ne-Alpes,Central,France
+1879,Salon-de-Provence,Provence-Alpes-CÃ´te d'Azur,Central,France
+1880,Viterbo,Lazio,South,Italy
+1881,Tournai,Hainaut,Central,Belgium
+1882,NiterÃ³i,Rio de Janeiro,South,Brazil
+1883,Edogawa-ku,Tokyo,North Asia,Japan
+1884,Monclova,Coahuila,North,Mexico
+1885,Yanji,Jilin,North Asia,China
+1886,Fatehpur,Rajasthan,Central Asia,India
+1887,Nishinomiya,Hyogo,North Asia,Japan
+1888,Barddhaman,West Bengal,Central Asia,India
+1889,Rio Branco,Acre,South,Brazil
+1890,AsunciÃ³n,AsunciÃ³n,South,Paraguay
+1891,Coari,Amazonas,South,Brazil
+1892,Manzini,Manzini,Africa,Swaziland
+1893,Dormagen,North Rhine-Westphalia,Central,Germany
+1894,Gagny,Ile-de-France,Central,France
+1895,Barnsley,England,North,United Kingdom
+1896,Miass,Chelyabinsk,EMEA,Russia
+1897,Cochabamba,Cochabamba,South,Bolivia
+1898,Willich,North Rhine-Westphalia,Central,Germany
+1899,Concarneau,Brittany,Central,France
+1900,Al Hufuf,Ash Sharqiyah,EMEA,Saudi Arabia
+1901,Sari,Mazandaran,EMEA,Iran
+1902,Troisdorf,North Rhine-Westphalia,Central,Germany
+1903,Neu-Ulm,Bavaria,Central,Germany
+1904,Norwich,England,North,United Kingdom
+1905,Hangu,Tianjin,North Asia,China
+1906,Campina Grande,ParaÃ­ba,South,Brazil
+1907,Etawah,Uttar Pradesh,Central Asia,India
+1908,Gladbeck,North Rhine-Westphalia,Central,Germany
+1909,Barry,Wales,North,United Kingdom
+1910,SÃ£o Benedito,CearÃ¡,South,Brazil
+1911,Geneva,Geneva,Central,Switzerland
+1912,Bagneux,Ile-de-France,Central,France
+1913,Nuevo Laredo,Tamaulipas,North,Mexico
+1914,Zahedan,Sistan Va Baluchestan,EMEA,Iran
+1915,Limoges,Limousin,Central,France
+1916,Idfu,Aswan,Africa,Egypt
+1917,Pernik,Pernik,EMEA,Bulgaria
+1918,Huainan,Anhui,North Asia,China
+1919,El Jadida,Doukkala-Abda,Africa,Morocco
+1920,Faenza,Emilia-Romagna,South,Italy
+1921,Fontenay-le-Comte,Pays de la Loire,Central,France
+1922,Behbahan,Khuzestan,EMEA,Iran
+1923,Iserlohn,North Rhine-Westphalia,Central,Germany
+1924,Torbat-e Heydariyeh,Razavi Khorasan,EMEA,Iran
+1925,New Delhi,Delhi,Central Asia,India
+1926,Cruzeiro do Sul,Acre,South,Brazil
+1927,Miramar,Tamaulipas,North,Mexico
+1928,Duque de Caxias,Rio de Janeiro,South,Brazil
+1929,Irbid,Irbid,EMEA,Jordan
+1930,Runcorn,England,North,United Kingdom
+1931,Libreville,Estuaire,Africa,Gabon
+1932,Soledad DÃ­ez GutiÃ©rrez,San Luis PotosÃ­,North,Mexico
+1933,Sevran,Ile-de-France,Central,France
+1934,Raipur,Chhattisgarh,Central Asia,India
+1935,Bhatpara,West Bengal,Central Asia,India
+1936,Matadi,Bas-Congo,Africa,Democratic Republic of the Congo
+1937,Malayer,Hamadan,EMEA,Iran
+1938,Epinal,Lorraine,Central,France
+1939,Sanming,Fujian,North Asia,China
+1940,Namibe,Namibe,Africa,Angola
+1941,La Teste-de-Buch,Aquitaine,Central,France
+1942,Dartmouth,Nova Scotia,Canada,Canada
+1943,Ashford,England,North,United Kingdom
+1944,Dos Hermanas,AndalusÃ­a,South,Spain
+1945,Metepec,MÃ©xico,North,Mexico
+1946,Seremban,Negeri Sembilan,Southeast Asia,Malaysia
+1947,GuzmÃ¡n,Jalisco,North,Mexico
+1948,Toyohashi,Aichi,North Asia,Japan
+1949,Mazyr,Homyel',EMEA,Belarus
+1950,Dniprodzerzhyns'k,Dnipropetrovs'k,EMEA,Ukraine
+1951,Santa Cruz do Sul,Rio Grande do Sul,South,Brazil
+1952,Zaporizhzhya,Zaporizhzhya,EMEA,Ukraine
+1953,Vanadzor,Lori,EMEA,Armenia
+1954,Sosnowiec,Silesia,EMEA,Poland
+1955,Cherkasy,Cherkasy,EMEA,Ukraine
+1956,Jizzakh,Jizzakh,EMEA,Uzbekistan
+1957,Derbent,Dagestan,EMEA,Russia
+1958,Wenling,Zhejiang,North Asia,China
+1959,Imphal,Manipur,Central Asia,India
+1960,Limeira,SÃ£o Paulo,South,Brazil
+1961,Al Mubarraz,Ash Sharqiyah,EMEA,Saudi Arabia
+1962,Gagnoa,Fromager,Africa,Cote d'Ivoire
+1963,Mufulira,Copperbelt,Africa,Zambia
+1964,Al Mahallah al Kubra,Al Gharbiyah,Africa,Egypt
+1965,Mbandaka,Equateur,Africa,Democratic Republic of the Congo
+1966,Beni Mellal,Tadla-Azilal,Africa,Morocco
+1967,Settat,Chaouia-Ouardigha,Africa,Morocco
+1968,Ulundi,Kwazulu-natal,Africa,South Africa
+1969,Randfontein,Gauteng,Africa,South Africa
+1970,Saga,Saga,North Asia,Japan
+1971,Sunderland,England,North,United Kingdom
+1972,Santa Marta,Magdalena,South,Colombia
+1973,Sliven,Sliven,EMEA,Bulgaria
+1974,Swansea,Wales,North,United Kingdom
+1975,Piedecuesta,Santander,South,Colombia
+1976,Yibin,Sichuan,North Asia,China
+1977,Neijiang,Sichuan,North Asia,China
+1978,OcotlÃ¡n,Jalisco,North,Mexico
+1979,Ljubljana,Ljubljana,EMEA,Slovenia
+1980,Crato,CearÃ¡,South,Brazil
+1981,Barakaldo,Basque Country,South,Spain
+1982,Uruguaiana,Rio Grande do Sul,South,Brazil
+1983,La Spezia,Liguria,South,Italy
+1984,Anjo,Aichi,North Asia,Japan
+1985,Nova Serrana,Minas Gerais,South,Brazil
+1986,Toguchin,Novosibirsk,EMEA,Russia
+1987,Akola,Maharashtra,Central Asia,India
+1988,Savona,Liguria,South,Italy
+1989,San Juan del RÃ­o,QuerÃ©taro,North,Mexico
+1990,Tangshan,Hebei,North Asia,China
+1991,Rimini,Emilia-Romagna,South,Italy
+1992,Taunton,England,North,United Kingdom
+1993,Vignola,Emilia-Romagna,South,Italy
+1994,Donghai,Guangdong,North Asia,China
+1995,JacareÃ­,SÃ£o Paulo,South,Brazil
+1996,Manacapuru,Amazonas,South,Brazil
+1997,Rohtak,Haryana,Central Asia,India
+1998,Presidente Prudente,SÃ£o Paulo,South,Brazil
+1999,Sorocaba,SÃ£o Paulo,South,Brazil
+2000,Ipiales,NariÃ±o,South,Colombia
+2001,ItajaÃ­,Santa Catarina,South,Brazil
+2002,Ceuta,Ceuta,South,Spain
+2003,Nanchong,Sichuan,North Asia,China
+2004,Toledo,Castile-La Mancha,South,Spain
+2005,Cambridge,England,North,United Kingdom
+2006,Xinzhou,Hubei,North Asia,China
+2007,Jinhua,Zhejiang,North Asia,China
+2008,Stafford,England,North,United Kingdom
+2009,JaÃº,SÃ£o Paulo,South,Brazil
+2010,Hachinohe,Aomori,North Asia,Japan
+2011,Asti,Piedmont,South,Italy
+2012,Kilwinning,Scotland,North,United Kingdom
+2013,Ratlam,Madhya Pradesh,Central Asia,India
+2014,Xiaogan,Hubei,North Asia,China
+2015,Zenica,Federation of Bosnia and Herzegovina,EMEA,Bosnia and Herzegovina
+2016,Qitaihe,Heilongjiang,North Asia,China
+2017,Dalian,Liaoning,North Asia,China
+2018,Praia Grande,SÃ£o Paulo,South,Brazil
+2019,Gosport,England,North,United Kingdom
+2020,Wetter (Ruhr),North Rhine-Westphalia,Central,Germany
+2021,Lohne,Lower Saxony,Central,Germany
+2022,Erftstadt,North Rhine-Westphalia,Central,Germany
+2023,Gelsenkirchen,North Rhine-Westphalia,Central,Germany
+2024,Emden,Lower Saxony,Central,Germany
+2025,Vernon,Upper Normandy,Central,France
+2026,Villeurbanne,RhÃ´ne-Alpes,Central,France
+2027,Agde,Languedoc-Roussillon,Central,France
+2028,Sarcelles,Ile-de-France,Central,France
+2029,Lomme,Nord-Pas-de-Calais,Central,France
+2030,Wattrelos,Nord-Pas-de-Calais,Central,France
+2031,Auch,Midi-PyrÃ©nÃ©es,Central,France
+2032,Clamart,Ile-de-France,Central,France
+2033,La Ciotat,Provence-Alpes-CÃ´te d'Azur,Central,France
+2034,Viroflay,Ile-de-France,Central,France
+2035,Suresnes,Ile-de-France,Central,France
+2036,La Celle-Saint-Cloud,Ile-de-France,Central,France
+2037,Gardanne,Provence-Alpes-CÃ´te d'Azur,Central,France
+2038,Coulommiers,Ile-de-France,Central,France
+2039,Grenoble,RhÃ´ne-Alpes,Central,France
+2040,Clichy-sous-Bois,Ile-de-France,Central,France
+2041,Wallasey,England,North,United Kingdom
+2042,Beauvais,Picardy,Central,France
+2043,CuautitlÃ¡n,MÃ©xico,North,Mexico
+2044,Jining,Shandong,North Asia,China
+2045,Xi'an,Shaanxi,North Asia,China
+2046,Carlisle,England,North,United Kingdom
+2047,Lons-le-Saunier,Franche-ComtÃ©,Central,France
+2048,Gaomi,Shandong,North Asia,China
+2049,Catania,Sicily,South,Italy
+2050,Arapiraca,Alagoas,South,Brazil
+2051,GuaratinguetÃ¡,SÃ£o Paulo,South,Brazil
+2052,Datong,Shanxi,North Asia,China
+2053,Abu Kabir,Ash Sharqiyah,Africa,Egypt
+2054,Westonaria,Gauteng,Africa,South Africa
+2055,Iquique,TarapacÃ¡,South,Chile
+2056,SÃ¨te,Languedoc-Roussillon,Central,France
+2057,Yokkaichi,Oita,North Asia,Japan
+2058,Villemomble,Ile-de-France,Central,France
+2059,Talcahuano,Biobio,South,Chile
+2060,Ashdod,Southern,EMEA,Israel
+2061,Gradignan,Aquitaine,Central,France
+2062,Kidderminster,England,North,United Kingdom
+2063,San Lorenzo,Central,South,Paraguay
+2064,Tabuk,Tabuk,EMEA,Saudi Arabia
+2065,CriciÃºma,Santa Catarina,South,Brazil
+2066,Liberec,Liberec,EMEA,Czech Republic
+2067,Malegaon,Maharashtra,Central Asia,India
+2068,Montfermeil,Ile-de-France,Central,France
+2069,Bracknell,England,North,United Kingdom
+2070,Ternopil',Ternopil',EMEA,Ukraine
+2071,San Bernardo,Santiago,South,Chile
+2072,Rugby,England,North,United Kingdom
+2073,Kankan,Kankan,Africa,Guinea
+2074,Yantai,Shandong,North Asia,China
+2075,Montgeron,Ile-de-France,Central,France
+2076,Shihezi,Xinjiang Uygur,North Asia,China
+2077,Le Creusot,Burgundy,Central,France
+2078,Montmorency,Ile-de-France,Central,France
+2079,Salzburg,Salzburg,Central,Austria
+2080,Batna,Batna,Africa,Algeria
+2081,Hamamatsu,Shizuoka,North Asia,Japan
+2082,Montereau-Fault-Yonne,Ile-de-France,Central,France
+2083,Foligno,Umbria,South,Italy
+2084,Mallawi,Al Minya,Africa,Egypt
+2085,Portoviejo,Manabi,South,Ecuador
+2086,Sousa,ParaÃ­ba,South,Brazil
+2087,Nantong,Jiangsu,North Asia,China
+2088,Campo Grande,Mato Grosso do Sul,South,Brazil
+2089,MÃ¢con,Burgundy,Central,France
+2090,Ananindeua,ParÃ¡,South,Brazil
+2091,Bijie,Guizhou,North Asia,China
+2092,Roeselare,West Flanders,Central,Belgium
+2093,Gloucester,England,North,United Kingdom
+2094,Legnano,Lombardy,South,Italy
+2095,Xinxiang,Henan,North Asia,China
+2096,Oviedo,Asturias,South,Spain
+2097,Nuneaton,England,North,United Kingdom
+2098,Laiyang,Shandong,North Asia,China
+2099,An Nasiriyah,Dhi Qar,EMEA,Iraq
+2100,Colombes,Ile-de-France,Central,France
+2101,Mogi das Cruzes,SÃ£o Paulo,South,Brazil
+2102,Bruges,West Flanders,Central,Belgium
+2103,Passo Fundo,Rio Grande do Sul,South,Brazil
+2104,Ratingen,North Rhine-Westphalia,Central,Germany
+2105,Saint-Quentin,Picardy,Central,France
+2106,FacatativÃ¡,Cundinamarca,South,Colombia
+2107,Cadereyta,Nuevo LeÃ³n,North,Mexico
+2108,Fukuyama,Hiroshima,North Asia,Japan
+2109,JamundÃ­,Valle del Cauca,South,Colombia
+2110,Moa,HolguÃ­n,Caribbean,Cuba
+2111,Gwalior,Madhya Pradesh,Central Asia,India
+2112,Soissons,Picardy,Central,France
+2113,Oldenburg,Lower Saxony,Central,Germany
+2114,Issy-les-Moulineaux,Ile-de-France,Central,France
+2115,Worthing,England,North,United Kingdom
+2116,Saint-Malo,Brittany,Central,France
+2117,Carpi,Emilia-Romagna,South,Italy
+2118,Koblenz,Rhineland-Palatinate,Central,Germany
+2119,Santos,SÃ£o Paulo,South,Brazil
+2120,Arezzo,Tuscany,South,Italy
+2121,La Crau,Provence-Alpes-CÃ´te d'Azur,Central,France
+2122,Greifswald,Mecklenburg-Vorpommern,Central,Germany
+2123,Agen,Aquitaine,Central,France
+2124,Wolfsburg,Lower Saxony,Central,Germany
+2125,Lausanne,Vaud,Central,Switzerland
+2126,Blois,Centre,Central,France
+2127,Tongchuan,Sichuan,North Asia,China
+2128,Shaoxing,Zhejiang,North Asia,China
+2129,Saint-Germain-en-Laye,Ile-de-France,Central,France
+2130,Itapetininga,SÃ£o Paulo,South,Brazil
+2131,Alessandria,Piedmont,South,Italy
+2132,Peer,Limburg,Central,Belgium
+2133,Chetumal,Quintana Roo,North,Mexico
+2134,Riberalta,Beni,South,Bolivia
+2135,Coslada,Madrid,South,Spain
+2136,Ludwigshafen am Rhein,Rhineland-Palatinate,Central,Germany
+2137,Disuq,Kafr Ash Shaykh,Africa,Egypt
+2138,Resende,Rio de Janeiro,South,Brazil
+2139,Mopti,Mopti,Africa,Mali
+2140,Binzhou,Heilongjiang,North Asia,China
+2141,Nysa,Opole,EMEA,Poland
+2142,Barueri,SÃ£o Paulo,South,Brazil
+2143,Dewsbury,England,North,United Kingdom
+2144,Ilam,Ilam,EMEA,Iran
+2145,Puducherry,Puducherry,Central Asia,India
+2146,Coatzacoalcos,Veracruz,North,Mexico
+2147,Sannois,Ile-de-France,Central,France
+2148,Cottbus,Brandenburg,Central,Germany
+2149,St. John's,Newfoundland,Canada,Canada
+2150,Pato Branco,Parana,South,Brazil
+2151,Villeneuve-d'Ascq,Nord-Pas-de-Calais,Central,France
+2152,Khemisset,Rabat-SalÃ©-Zemmour-Zaer,Africa,Morocco
+2153,Ramat Gan,Tel Aviv,EMEA,Israel
+2154,Lorca,Murcia,South,Spain
+2155,Nampula,Nampula,Africa,Mozambique
+2156,CuiabÃ¡,Mato Grosso,South,Brazil
+2157,Huangshan,Anhui,North Asia,China
+2158,Parakou,Borgou,Africa,Benin
+2159,Detmold,North Rhine-Westphalia,Central,Germany
+2160,Suizhou,Hubei,North Asia,China
+2161,Valenciennes,Nord-Pas-de-Calais,Central,France
+2162,Mons-en-Baroeul,Nord-Pas-de-Calais,Central,France
+2163,Dudley,England,North,United Kingdom
+2164,Nagasaki,Nagasaki,North Asia,Japan
+2165,ItaÃºna,Minas Gerais,South,Brazil
+2166,Blagoveshchensk,Bashkortostan,EMEA,Russia
+2167,Gyor,Gyor,EMEA,Hungary
+2168,Haikou,Hainan,North Asia,China
+2169,Montbrison,RhÃ´ne-Alpes,Central,France
+2170,Burgas,Burgas,EMEA,Bulgaria
+2171,Gien,Centre,Central,France
+2172,CaÃ§ador,Santa Catarina,South,Brazil
+2173,Aksu,Xinjiang Uygur,North Asia,China
+2174,Shahreza,Esfahan,EMEA,Iran
+2175,Saida,Saida,Africa,Algeria
+2176,Bastia,Corsica,Central,France
+2177,Shashi,Hubei,North Asia,China
+2178,Shahjahanpur,Uttar Pradesh,Central Asia,India
+2179,Granada,AndalusÃ­a,South,Spain
+2180,Goulburn,New South Wales,Oceania,Australia
+2181,Segovia,Castile and LeÃ³n,South,Spain
+2182,Huadian,Jilin,North Asia,China
+2183,Quelimane,Zambezia,Africa,Mozambique
+2184,Chatham,England,North,United Kingdom
+2185,Nitra,Nitra,EMEA,Slovakia
+2186,Sevastopol,Sevastopol',EMEA,Ukraine
+2187,Oullins,RhÃ´ne-Alpes,Central,France
+2188,GuamÃºchil,Sinaloa,North,Mexico
+2189,Huddersfield,England,North,United Kingdom
+2190,ChillÃ¡n,Biobio,South,Chile
+2191,Mostaganem,Mostaganem,Africa,Algeria
+2192,Linhares,EspÃ­rito Santo,South,Brazil
+2193,Tieling,Liaoning,North Asia,China
+2194,Khomeynishahr,Esfahan,EMEA,Iran
+2195,Hamme,East Flanders,Central,Belgium
+2196,Marina di Carrara,Tuscany,South,Italy
+2197,Votuporanga,SÃ£o Paulo,South,Brazil
+2198,Seraing,LiÃ¨ge,Central,Belgium
+2199,Campo Limpo Paulista,SÃ£o Paulo,South,Brazil
+2200,Patiala,Punjab,Central Asia,India
+2201,Novara,Piedmont,South,Italy
+2202,Lowestoft,England,North,United Kingdom
+2203,Toamasina,Atsinanana,Africa,Madagascar
+2204,Wilhelmshaven,Lower Saxony,Central,Germany
+2205,Winterthur,ZÃ¼rich,Central,Switzerland
+2206,Sagamihara,Kanagawa,North Asia,Japan
+2207,Zhenjiang,Jiangsu,North Asia,China
+2208,Valence,RhÃ´ne-Alpes,Central,France
+2209,Cuenca,Azuay,South,Ecuador
+2210,MossorÃ³,Rio Grande do Norte,South,Brazil
+2211,Mahajanga,Boeny,Africa,Madagascar
+2212,Pisa,Tuscany,South,Italy
+2213,Guelph,Ontario,Canada,Canada
+2214,Huyton,England,North,United Kingdom
+2215,Benxi,Liaoning,North Asia,China
+2216,Kotka,Kymenlaakso,North,Finland
+2217,Rueil-Malmaison,Ile-de-France,Central,France
+2218,Krasnyy Luch,Luhans'k,EMEA,Ukraine
+2219,Wuzhou,Guangxi,North Asia,China
+2220,Zunyi,Guizhou,North Asia,China
+2221,Castanhal,ParÃ¡,South,Brazil
+2222,Florencia,CaquetÃ¡,South,Colombia
+2223,Sohag,Suhaj,Africa,Egypt
+2224,Baraki,Tipaza,Africa,Algeria
+2225,Mabopane,Gauteng,Africa,South Africa
+2226,Jingdezhen,Jiangxi,North Asia,China
+2227,Saint-Louis,Saint-Louis,Africa,Senegal
+2228,Crewe,England,North,United Kingdom
+2229,San Fernando,AndalusÃ­a,South,Spain
+2230,Peterborough,Ontario,Canada,Canada
+2231,Boa Vista,Roraima,South,Brazil
+2232,Cape Coast,Central,Africa,Ghana
+2233,Panipat,Haryana,Central Asia,India
+2234,Luhans'k,Luhans'k,EMEA,Ukraine
+2235,Falconara Marittima,Marche,South,Italy
+2236,Hailin,Heilongjiang,North Asia,China
+2237,Natitingou,Atakora,Africa,Benin
+2238,Villiers-sur-Marne,Ile-de-France,Central,France
+2239,Sceaux,Ile-de-France,Central,France
+2240,Dinslaken,North Rhine-Westphalia,Central,Germany
+2241,CarapicuÃ­ba,SÃ£o Paulo,South,Brazil
+2242,Latur,Maharashtra,Central Asia,India
+2243,Nikopol',Dnipropetrovs'k,EMEA,Ukraine
+2244,Xinshi,Hubei,North Asia,China
+2245,Rotorua,Bay of Plenty,Oceania,New Zealand
+2246,Akhmim,Suhaj,Africa,Egypt
+2247,Ebolowa,Sud,Africa,Cameroon
+2248,Plock,Masovia,EMEA,Poland
+2249,Mannheim,Baden-WÃ¼rttemberg,Central,Germany
+2250,Cavaillon,Provence-Alpes-CÃ´te d'Azur,Central,France
+2251,Aubervilliers,Ile-de-France,Central,France
+2252,Meaux,Ile-de-France,Central,France
+2253,Villenave-d'Ornon,Aquitaine,Central,France
+2254,Sucy-en-Brie,Ile-de-France,Central,France
+2255,Bezons,Ile-de-France,Central,France
+2256,Ercolano,Campania,South,Italy
+2257,Pontault-Combault,Ile-de-France,Central,France
+2258,Menton,Provence-Alpes-CÃ´te d'Azur,Central,France
+2259,ApatzingÃ¡n de la ConstituciÃ³n,MichoacÃ¡n,North,Mexico
+2260,Arzgir,Stavropol',EMEA,Russia
+2261,CassilÃ¢ndia,Mato Grosso do Sul,South,Brazil
+2262,Tanggu,Tianjin,North Asia,China
+2263,Qidong,Jiangsu,North Asia,China
+2264,Sapucaia do Sul,Rio Grande do Sul,South,Brazil
+2265,Fresnes,Ile-de-France,Central,France
+2266,Hayange,Lorraine,Central,France
+2267,Hradec Kralove,Hradec Kralove,EMEA,Czech Republic
+2268,Korla,Xinjiang Uygur,North Asia,China
+2269,Klagenfurt,Carinthia,Central,Austria
+2270,Heyuan,Guangdong,North Asia,China
+2271,Itu,SÃ£o Paulo,South,Brazil
+2272,Zihuatanejo,Guerrero,North,Mexico
+2273,Wakefield,England,North,United Kingdom
+2274,Bilaspur,Uttar Pradesh,Central Asia,India
+2275,Liaocheng,Shandong,North Asia,China
+2276,Valinhos,SÃ£o Paulo,South,Brazil
+2277,Kota,Rajasthan,Central Asia,India
+2278,Fano,Marche,South,Italy
+2279,Maidstone,England,North,United Kingdom
+2280,Whakatane,Bay of Plenty,Oceania,New Zealand
+2281,Messaad,Djelfa,Africa,Algeria
+2282,Baoding,Hebei,North Asia,China
+2283,Targu Mures,Mures,EMEA,Romania
+2284,Kikwit,Bandundu,Africa,Democratic Republic of the Congo
+2285,Gulbarga,Karnataka,Central Asia,India
+2286,Dubbo,New South Wales,Oceania,Australia
+2287,Stralsund,Mecklenburg-Vorpommern,Central,Germany
+2288,Botosani,Botosani,EMEA,Romania
+2289,IjuÃ­,Rio Grande do Sul,South,Brazil
+2290,Centurion,Gauteng,Africa,South Africa
+2291,Amagasaki,Hyogo,North Asia,Japan
+2292,Trinidad,Beni,South,Bolivia
+2293,Livry-Gargan,Ile-de-France,Central,France
+2294,Valle Hermoso,Tamaulipas,North,Mexico
+2295,Duitama,BoyacÃ¡,South,Colombia
+2296,Luoyang,Fujian,North Asia,China
+2297,Shushtar,Khuzestan,EMEA,Iran
+2298,Balmazujvaros,Hajdu-Bihar,EMEA,Hungary
+2299,Durg,Chhattisgarh,Central Asia,India
+2300,Tuzla,Federation of Bosnia and Herzegovina,EMEA,Bosnia and Herzegovina
+2301,Crotone,Calabria,South,Italy
+2302,Cumbernauld,Scotland,North,United Kingdom
+2303,Gorakhpur,Uttar Pradesh,Central Asia,India
+2304,Laohekou,Hubei,North Asia,China
+2305,Tarbes,Midi-PyrÃ©nÃ©es,Central,France
+2306,Clydach,Wales,North,United Kingdom
+2307,East Kilbride,Scotland,North,United Kingdom
+2308,Pistoia,Tuscany,South,Italy
+2309,Franconville,Ile-de-France,Central,France
+2310,Parma,Emilia-Romagna,South,Italy
+2311,Jilin,Jilin,North Asia,China
+2312,Taixing,Jiangsu,North Asia,China
+2313,Nagercoil,Tamil Nadu,Central Asia,India
+2314,VitÃ³ria de Santo AntÃ£o,Pernambuco,South,Brazil
+2315,IzÃºcar de Matamoros,Puebla,North,Mexico
+2316,Arica,Arica y Parinacota,South,Chile
+2317,MonterÃ­a,CÃ³rdoba,South,Colombia
+2318,Antofagasta,Antofagasta,South,Chile
+2319,Mosquera,Cundinamarca,South,Colombia
+2320,Tampico,Tamaulipas,North,Mexico
+2321,Pouso Alegre,Minas Gerais,South,Brazil
+2322,Fukui,Fukui,North Asia,Japan
+2323,Sinop,Mato Grosso,South,Brazil
+2324,Shijiazhuang,Hebei,North Asia,China
+2325,Windsor,Ontario,Canada,Canada
+2326,Sabanalarga,AtlÃ¡ntico,South,Colombia
+2327,Renqiu,Hebei,North Asia,China
+2328,TeresÃ³polis,Rio de Janeiro,South,Brazil
+2329,Volksrust,Mpumalanga,Africa,South Africa
+2330,Khouribga,Chaouia-Ouardigha,Africa,Morocco
+2331,Nkongsamba,Littoral,Africa,Cameroon
+2332,Maxixe,Inhambane,Africa,Mozambique
+2333,Innsbruck,Tyrol,EMEA,Austria
+2334,Abha,'Asir,EMEA,Saudi Arabia
+2335,Mariupol',Donetsk,EMEA,Ukraine
+2336,Bitola,Bitola,EMEA,Macedonia
+2337,Pinsk,Brest,EMEA,Belarus
+2338,Cestas,Aquitaine,Central,France
+2339,Chalinze,Pwani,Africa,Tanzania
+2340,Ar Raqqah,Ar Raqqah,EMEA,Syria
+2341,Xuanhua,Hebei,North Asia,China
+2342,Darton,England,North,United Kingdom
+2343,Veracruz,Veracruz,North,Mexico
+2344,Saint-Gratien,Ile-de-France,Central,France
+2345,Gravesend,England,North,United Kingdom
+2346,Sidi Qacem,Gharb-Chrarda-BÃ©ni Hssen,Africa,Morocco
+2347,Torre del Greco,Campania,South,Italy
+2348,PalhoÃ§a,Santa Catarina,South,Brazil
+2349,Khenifra,MeknÃ¨s-Tafilalet,Africa,Morocco
+2350,Queanbeyan,New South Wales,Oceania,Australia
+2351,Katoomba,New South Wales,Oceania,Australia
+2352,Kakinada,Andhra Pradesh,Central Asia,India
+2353,Al Manaqil,Gezira,Africa,Sudan
+2354,Giyani,Limpopo,Africa,South Africa
+2355,SumarÃ©,SÃ£o Paulo,South,Brazil
+2356,Resita,Caras-Severin,EMEA,Romania
+2357,Linz,Upper Austria,EMEA,Austria
+2358,Torremolinos,AndalusÃ­a,South,Spain
+2359,Modica,Sicily,South,Italy
+2360,Aulnay-sous-Bois,Ile-de-France,Central,France
+2361,Villeneuve-la-Garenne,Ile-de-France,Central,France
+2362,Morley,England,North,United Kingdom
+2363,Pontevedra,Galicia,South,Spain
+2364,Harrogate,England,North,United Kingdom
+2365,Cambridge,Waikato,Oceania,New Zealand
+2366,Xichang,Sichuan,North Asia,China
+2367,Valledupar,Cesar,South,Colombia
+2368,Ferndown,England,North,United Kingdom
+2369,Tiruchchirappalli,Tamil Nadu,Central Asia,India
+2370,Lucerne,Lucerne,Central,Switzerland
+2371,Darbhanga,Bihar,Central Asia,India
+2372,Heroica ZitÃ¡cuaro,MichoacÃ¡n,North,Mexico
+2373,Letchworth,England,North,United Kingdom
+2374,Barika,Batna,Africa,Algeria
+2375,Hadera,Haifa,EMEA,Israel
+2376,Aoba-ku,Kanagawa,North Asia,Japan
+2377,Crawley,England,North,United Kingdom
+2378,Rijeka,Primorsko-Goranska,EMEA,Croatia
+2379,Udaipur,Tripura,Central Asia,India
+2380,Semnan,Semnan,EMEA,Iran
+2381,Roman,Neamt,EMEA,Romania
+2382,Ambattur,Tamil Nadu,Central Asia,India
+2383,Caraguatatuba,SÃ£o Paulo,South,Brazil
+2384,Barreiras,Bahia,South,Brazil
+2385,Sokode,Centrale,Africa,Togo
+2386,Gonabad,Razavi Khorasan,EMEA,Iran
+2387,Fuji,Shizuoka,North Asia,Japan
+2388,Nogent-sur-Oise,Picardy,Central,France
+2389,Juazeiro,Bahia,South,Brazil
+2390,Raipur,Uttarakhand,Central Asia,India
+2391,Regensburg,Bavaria,Central,Germany
+2392,Buzau,Buzau,EMEA,Romania
+2393,Montrouge,Ile-de-France,Central,France
+2394,Yuci,Shanxi,North Asia,China
+2395,Cagliari,Sardinia,South,Italy
+2396,Horlivka,Donetsk,EMEA,Ukraine
+2397,Korba,Chhattisgarh,Central Asia,India
+2398,Tongzhou,Beijing,North Asia,China
+2399,Abadan,Khuzestan,EMEA,Iran
+2400,Los Ãngeles,Biobio,South,Chile
+2401,Zhuzhou,Hunan,North Asia,China
+2402,SÃ£o Vicente,SÃ£o Paulo,South,Brazil
+2403,Oxford,England,North,United Kingdom
+2404,Ube,Yamaguchi,North Asia,Japan
+2405,Afragola,Campania,South,Italy
+2406,Yopal,Casanare,South,Colombia
+2407,Neiva,Huila,South,Colombia
+2408,Fontenay-sous-Bois,Ile-de-France,Central,France
+2409,Karnal,Haryana,Central Asia,India
+2410,Huixquilucan,MÃ©xico,North,Mexico
+2411,Le Cannet,Provence-Alpes-CÃ´te d'Azur,Central,France
+2412,Jalalabad,Nangarhar,Central Asia,Afghanistan
+2413,Waterloo,Ontario,Canada,Canada
+2414,Shahriar,Tehran,EMEA,Iran
+2415,Draguignan,Provence-Alpes-CÃ´te d'Azur,Central,France
+2416,Pazardzhik,Pazardzhik,EMEA,Bulgaria
+2417,Ezhou,Hubei,North Asia,China
+2418,Kamarhati,West Bengal,Central Asia,India
+2419,Hazebrouck,Nord-Pas-de-Calais,Central,France
+2420,Malanje,Malanje,Africa,Angola
+2421,Tembisa,Gauteng,Africa,South Africa
+2422,Handan,Hebei,North Asia,China
+2423,Aalst,East Flanders,Central,Belgium
+2424,Boa EsperanÃ§a,Minas Gerais,South,Brazil
+2425,Antsiranana,Diana,Africa,Madagascar
+2426,Harlow,England,North,United Kingdom
+2427,Nguigmi,Diffa,Africa,Niger
+2428,Saint-Dizier,Champagne-Ardenne,Central,France
+2429,Le Pontet,Provence-Alpes-CÃ´te d'Azur,Central,France
+2430,Tarnow,Lesser Poland,EMEA,Poland
+2431,Lisichansk,Luhans'k,EMEA,Ukraine
+2432,Livingston,Scotland,North,United Kingdom
+2433,Zamora,Castile and LeÃ³n,South,Spain
+2434,Edea,Littoral,Africa,Cameroon
+2435,Mijas,AndalusÃ­a,South,Spain
+2436,Valdemoro,Madrid,South,Spain
+2437,Xiantao,Hubei,North Asia,China
+2438,Fujisawa,Kanagawa,North Asia,Japan
+2439,Kumba,Sud-Ouest,Africa,Cameroon
+2440,Termez,Surxondaryo,EMEA,Uzbekistan
+2441,Atlixco,Puebla,North,Mexico
+2442,Chilly-Mazarin,Ile-de-France,Central,France
+2443,Zhongxiang,Hubei,North Asia,China
+2444,Neubrandenburg,Mecklenburg-Vorpommern,Central,Germany
+2445,Opole,Opole,EMEA,Poland
+2446,Villeneuve-le-Roi,Ile-de-France,Central,France
+2447,Delmenhorst,Lower Saxony,Central,Germany
+2448,Ronchin,Nord-Pas-de-Calais,Central,France
+2449,Bento GonÃ§alves,Rio Grande do Sul,South,Brazil
+2450,Franco da Rocha,SÃ£o Paulo,South,Brazil
+2451,Kalush,Ivano-Frankivsk,EMEA,Ukraine
+2452,Nowra,New South Wales,Oceania,Australia
+2453,Maisons-Alfort,Ile-de-France,Central,France
+2454,Allauch,Provence-Alpes-CÃ´te d'Azur,Central,France
+2455,Rheine,North Rhine-Westphalia,Central,Germany
+2456,Natal,Rio Grande do Norte,South,Brazil
+2457,Barasat,West Bengal,Central Asia,India
+2458,Unna,North Rhine-Westphalia,Central,Germany
+2459,Cabo Frio,Rio de Janeiro,South,Brazil
+2460,Acerra,Campania,South,Italy
+2461,Shimoga,Karnataka,Central Asia,India
+2462,Huangshi,Hubei,North Asia,China
+2463,Halifax,England,North,United Kingdom
+2464,Kita-ku,Osaka,North Asia,Japan
+2465,Santiago de Compostela,Galicia,South,Spain
+2466,SimÃµes Filho,Bahia,South,Brazil
+2467,Kandahar,Kandahar,Central Asia,Afghanistan
+2468,Camaragibe,Pernambuco,South,Brazil
+2469,Suceava,Suceava,EMEA,Romania
+2470,Arras,Nord-Pas-de-Calais,Central,France
+2471,Bondy,Ile-de-France,Central,France
+2472,Bandar-e Anzali,Gilan,EMEA,Iran
+2473,Jamnagar,Gujarat,Central Asia,India
+2474,SÃ£o Pedro da Aldeia,Rio de Janeiro,South,Brazil
+2475,Rizhao,Shandong,North Asia,China
+2476,Angarsk,Irkutsk,EMEA,Russia
+2477,Gera,Thuringia,Central,Germany
+2478,Capannori,Tuscany,South,Italy
+2479,Anyang,Henan,North Asia,China
+2480,RubÃ­,Catalonia,South,Spain
+2481,Hod HaSharon,Central,EMEA,Israel
+2482,Luohe,Henan,North Asia,China
+2483,Osorno,Los Lagos,South,Chile
+2484,Dunstable,England,North,United Kingdom
+2485,Itaituba,ParÃ¡,South,Brazil
+2486,Korce,KorÃ§Ã«,EMEA,Albania
+2487,Umtata,Eastern Cape,Africa,South Africa
+2488,Skikda,Skikda,Africa,Algeria
+2489,Saqqez,Kordestan,EMEA,Iran
+2490,Bellary,Karnataka,Central Asia,India
+2491,Tamworth,New South Wales,Oceania,Australia
+2492,Fuenlabrada,Madrid,South,Spain
+2493,Littlehampton,England,North,United Kingdom
+2494,Cosenza,Calabria,South,Italy
+2495,Avellino,Campania,South,Italy
+2496,Getafe,Madrid,South,Spain
+2497,Langen,Hesse,Central,Germany
+2498,Colomiers,Midi-PyrÃ©nÃ©es,Central,France
+2499,Bobigny,Ile-de-France,Central,France
+2500,Schiffweiler,Saarland,Central,Germany
+2501,Dax,Aquitaine,Central,France
+2502,Pierrefitte-sur-Seine,Ile-de-France,Central,France
+2503,Zhumadian,Henan,North Asia,China
+2504,Liaoyang,Liaoning,North Asia,China
+2505,Gillingham,England,North,United Kingdom
+2506,Yangjiang,Guangdong,North Asia,China
+2507,Dundee,Scotland,North,United Kingdom
+2508,Ragusa,Sicily,South,Italy
+2509,Iranshahr,Sistan Va Baluchestan,EMEA,Iran
+2510,Ponteareas,Galicia,South,Spain
+2511,Lida,Hrodna,EMEA,Belarus
+2512,Kafr ash Shaykh,Kafr Ash Shaykh,Africa,Egypt
+2513,Kigoma,Kigoma,Africa,Tanzania
+2514,Catanduva,SÃ£o Paulo,South,Brazil
+2515,Upper Hutt,Wellington,Oceania,New Zealand
+2516,Hebi,Henan,North Asia,China
+2517,Makeni,Northern,Africa,Sierra Leone
+2518,Richmond Hill,Ontario,Canada,Canada
+2519,Indaiatuba,SÃ£o Paulo,South,Brazil
+2520,Troyes,Champagne-Ardenne,Central,France
+2521,Marly-le-Roi,Ile-de-France,Central,France
+2522,Bressuire,Poitou-Charentes,Central,France
+2523,Chartres,Centre,Central,France
+2524,Bar-le-Duc,Lorraine,Central,France
+2525,Altamira,ParÃ¡,South,Brazil
+2526,Orsay,Ile-de-France,Central,France
+2527,Darwin,Northern Territory,Oceania,Australia
+2528,La Paz,Baja California Sur,North,Mexico
+2529,Hidalgo,MichoacÃ¡n,North,Mexico
+2530,OriximinÃ¡,ParÃ¡,South,Brazil
+2531,Lokossa,Mono,Africa,Benin
+2532,Savigny-le-Temple,Ile-de-France,Central,France
+2533,Mechelen,Antwerp,Central,Belgium
+2534,Fontaine,RhÃ´ne-Alpes,Central,France
+2535,Blanquefort,Aquitaine,Central,France
+2536,Euskirchen,North Rhine-Westphalia,Central,Germany
+2537,Kita-ku,Hyogo,North Asia,Japan
+2538,Pickering,Ontario,Canada,Canada
+2539,Tiruppur,Tamil Nadu,Central Asia,India
+2540,Ghaziabad,Uttar Pradesh,Central Asia,India
+2541,Atsugacho,Hokkaido,North Asia,Japan
+2542,Bata,Litoral,Africa,Equatorial Guinea
+2543,Kolhapur,Maharashtra,Central Asia,India
+2544,Walsall,England,North,United Kingdom
+2545,Kukatpalli,Telangana,Central Asia,India
+2546,Man,Dix-Huit Montagnes,Africa,Cote d'Ivoire
+2547,Yao,Osaka,North Asia,Japan
+2548,Voiron,RhÃ´ne-Alpes,Central,France
+2549,Arauca,Arauca,South,Colombia
+2550,Envigado,Antioquia,South,Colombia
+2551,Kaiyuan,Yunnan,North Asia,China
+2552,Kumanovo,Kumanovo,EMEA,Macedonia
+2553,Badalona,Catalonia,South,Spain
+2554,Dhule,Maharashtra,Central Asia,India
+2555,Bijapur,Karnataka,Central Asia,India
+2556,Gorzow Wielkopolski,Lubusz,EMEA,Poland
+2557,Drogobych,L'viv,EMEA,Ukraine
+2558,Busto Arsizio,Lombardy,South,Italy
+2559,Burlington,Ontario,Canada,Canada
+2560,Capua,Campania,South,Italy
+2561,Sabadell,Catalonia,South,Spain
+2562,Melilla,Melilla,South,Spain
+2563,Barrie,Ontario,Canada,Canada
+2564,Obninsk,Kaluga,EMEA,Russia
+2565,Marsa Matruh,Matruh,Africa,Egypt
+2566,Slough,England,North,United Kingdom
+2567,Casoria,Campania,South,Italy
+2568,Igarassu,Pernambuco,South,Brazil
+2569,Guarapuava,Parana,South,Brazil
+2570,Birigui,SÃ£o Paulo,South,Brazil
+2571,Novo Cruzeiro,Minas Gerais,South,Brazil
+2572,Apucarana,Parana,South,Brazil
+2573,Tottori,Tottori,North Asia,Japan
+2574,Bharatpur,Rajasthan,Central Asia,India
+2575,Zhaoyuan,Heilongjiang,North Asia,China
+2576,Raipur,Rajasthan,Central Asia,India
+2577,Chigasaki,Kanagawa,North Asia,Japan
+2578,Coxâs BÄzÄr,Chittagong,Central Asia,Bangladesh
+2579,Shanwei,Guangdong,North Asia,China
+2580,Hastings,Hawke's Bay,Oceania,New Zealand
+2581,Takamatsu,Ishikawa,North Asia,Japan
+2582,Langfang,Hebei,North Asia,China
+2583,Lattes,Languedoc-Roussillon,Central,France
+2584,Le Petit-Quevilly,Upper Normandy,Central,France
+2585,Viersen,North Rhine-Westphalia,Central,Germany
+2586,Choisy-le-Roi,Ile-de-France,Central,France
+2587,Osny,Ile-de-France,Central,France
+2588,Douarnenez,Brittany,Central,France
+2589,Villeparisis,Ile-de-France,Central,France
+2590,Meyzieu,RhÃ´ne-Alpes,Central,France
+2591,La Chapelle-sur-Erdre,Pays de la Loire,Central,France
+2592,Clichy,Ile-de-France,Central,France
+2593,Stadtlohn,North Rhine-Westphalia,Central,Germany
+2594,Villejuif,Ile-de-France,Central,France
+2595,Belfort,Franche-ComtÃ©,Central,France
+2596,Avon,Ile-de-France,Central,France
+2597,Siena,Tuscany,South,Italy
+2598,Kuito,Bie,Africa,Angola
+2599,Satu Mare,Satu Mare,EMEA,Romania
+2600,El Ejido,AndalusÃ­a,South,Spain
+2601,Yushu,Jilin,North Asia,China
+2602,Lianzhou,Guangdong,North Asia,China
+2603,Fuengirola,AndalusÃ­a,South,Spain
+2604,Bialystok,Podlaskie,EMEA,Poland
+2605,Ramnicu Valcea,Valcea,EMEA,Romania
+2606,Kafr ad Dawwar,Al Buhayrah,Africa,Egypt
+2607,Berdychiv,Zhytomyr,EMEA,Ukraine
+2608,Toliara,Atsimo-Andrefana,Africa,Madagascar
+2609,CosmÃ³polis,SÃ£o Paulo,South,Brazil
+2610,EunÃ¡polis,Bahia,South,Brazil
+2611,Itapecuru Mirim,MaranhÃ£o,South,Brazil
+2612,Vacaria,Rio Grande do Sul,South,Brazil
+2613,Barra Mansa,Rio de Janeiro,South,Brazil
+2614,Lorena,SÃ£o Paulo,South,Brazil
+2615,Pindamonhangaba,SÃ£o Paulo,South,Brazil
+2616,Lins,SÃ£o Paulo,South,Brazil
+2617,Narsingdi,Dhaka,Central Asia,Bangladesh
+2618,Sarreguemines,Lorraine,Central,France
+2619,Butare,Southern,Africa,Rwanda
+2620,Sassari,Sardinia,South,Italy
+2621,Krugersdorp,Gauteng,Africa,South Africa
+2622,Rivera,Rivera,South,Uruguay
+2623,Puteaux,Ile-de-France,Central,France
+2624,Kasama,Northern,Africa,Zambia
+2625,Les Mureaux,Ile-de-France,Central,France
+2626,Rajshahi,Rajshahi,Central Asia,Bangladesh
+2627,Weihai,Shandong,North Asia,China
+2628,Huaihua,Hunan,North Asia,China
+2629,Zielona Gora,Lubusz,EMEA,Poland
+2630,Kashira,Moscow,EMEA,Russia
+2631,Naihati,West Bengal,Central Asia,India
+2632,Zaozhuang,Shandong,North Asia,China
+2633,Minden,North Rhine-Westphalia,Central,Germany
+2634,Bideford,England,North,United Kingdom
+2635,Verona,Veneto,South,Italy
+2636,Dronfield,England,North,United Kingdom
+2637,Fiumicino,Lazio,South,Italy
+2638,Hamar,Hedmark,North,Norway
+2639,Guidonia Montecelio,Lazio,South,Italy
+2640,Palmares,Pernambuco,South,Brazil
+2641,Pereira,Risaralda,South,Colombia
+2642,SeropÃ©dica,Rio de Janeiro,South,Brazil
+2643,UberlÃ¢ndia,Minas Gerais,South,Brazil
+2644,Cidade Ocidental,GoiÃ¡s,South,Brazil
+2645,Zhanjiang,Guangdong,North Asia,China
+2646,El Escorial,Madrid,South,Spain
+2647,Xinyi,Guangdong,North Asia,China
+2648,Bhatinda,Punjab,Central Asia,India
+2649,Kopeysk,Chelyabinsk,EMEA,Russia
+2650,Montenegro,QuindÃ­o,South,Colombia
+2651,Shrewsbury,England,North,United Kingdom
+2652,Olomouc,Olomouc,EMEA,Czech Republic
+2653,Basingstoke,England,North,United Kingdom
+2654,Bengbu,Anhui,North Asia,China
+2655,Joinville,Santa Catarina,South,Brazil
+2656,Kirovohrad,Kirovohrad,EMEA,Ukraine
+2657,Blackburn,England,North,United Kingdom
+2658,Zabol,Sistan Va Baluchestan,EMEA,Iran
+2659,JataÃ­,GoiÃ¡s,South,Brazil
+2660,Gitarama,Southern,Africa,Rwanda
+2661,Vratsa,Vratsa,EMEA,Bulgaria
+2662,Pleven,Pleven,EMEA,Bulgaria
+2663,Asyut,Asyut,Africa,Egypt
+2664,Beni Suef,Bani Suwayf,Africa,Egypt
+2665,Zinder,Zinder,Africa,Niger
+2666,Leoben,Styria,EMEA,Austria
+2667,Jurema,Pernambuco,South,Brazil
+2668,Berrechid,Chaouia-Ouardigha,Africa,Morocco
+2669,Oktyabr'skiy,Bashkortostan,EMEA,Russia
+2670,Tahta,Suhaj,Africa,Egypt
+2671,Gatineau,Quebec,Canada,Canada
+2672,Dar Chioukh,Djelfa,Africa,Algeria
+2673,Polatsk,Vitsyebsk,EMEA,Belarus
+2674,Musoma,Mara,Africa,Tanzania
+2675,Longueuil,Quebec,Canada,Canada
+2676,Takamatsu,Kagawa,North Asia,Japan
+2677,Yuanjiang,Hunan,North Asia,China
+2678,Chorzow,Silesia,EMEA,Poland
+2679,Verviers,LiÃ¨ge,Central,Belgium
+2680,Riom,Auvergne,Central,France
+2681,Mont-Saint-Aignan,Upper Normandy,Central,France
+2682,Domont,Ile-de-France,Central,France
+2683,Dole,Franche-ComtÃ©,Central,France
+2684,Carvin,Nord-Pas-de-Calais,Central,France
+2685,Albi,Midi-PyrÃ©nÃ©es,Central,France
+2686,Olivet,Centre,Central,France
+2687,Rochefort,Poitou-Charentes,Central,France
+2688,Les Pavillons-sous-Bois,Ile-de-France,Central,France
+2689,Eragny,Ile-de-France,Central,France
+2690,Maubeuge,Nord-Pas-de-Calais,Central,France
+2691,Thonon-les-Bains,RhÃ´ne-Alpes,Central,France
+2692,Louviers,Upper Normandy,Central,France
+2693,Yerres,Ile-de-France,Central,France
+2694,Ichalkaranji,Maharashtra,Central Asia,India
+2695,TatuÃ­,SÃ£o Paulo,South,Brazil
+2696,Majadahonda,Madrid,South,Spain
+2697,Red Deer,Alberta,Canada,Canada
+2698,Laghouat,Laghouat,Africa,Algeria
+2699,Bello,Antioquia,South,Colombia
+2700,Matsumoto,Nagano,North Asia,Japan
+2701,Massa,Tuscany,South,Italy
+2702,Zhlobin,Homyel',EMEA,Belarus
+2703,Jastrzebie Zdroj,Silesia,EMEA,Poland
+2704,Sorriso,Mato Grosso,South,Brazil
+2705,Palencia,Castile and LeÃ³n,South,Spain
+2706,Vanderbijlpark,Gauteng,Africa,South Africa
+2707,Herford,North Rhine-Westphalia,Central,Germany
+2708,Forst,Brandenburg,Central,Germany
+2709,Laon,Picardy,Central,France
+2710,Sorgues,Provence-Alpes-CÃ´te d'Azur,Central,France
+2711,Millau,Midi-PyrÃ©nÃ©es,Central,France
+2712,Firminy,RhÃ´ne-Alpes,Central,France
+2713,Montceau-les-Mines,Burgundy,Central,France
+2714,Flers,Lower Normandy,Central,France
+2715,Brive-la-Gaillarde,Limousin,Central,France
+2716,Mantes-la-Ville,Ile-de-France,Central,France
+2717,Annemasse,RhÃ´ne-Alpes,Central,France
+2718,Firozabad,Uttar Pradesh,Central Asia,India
+2719,Hechuan,Chongqing,North Asia,China
+2720,Oyama,Tochigi,North Asia,Japan
+2721,Chapel Allerton,England,North,United Kingdom
+2722,Pemba,Cabo Delgado,Africa,Mozambique
+2723,Changzhi,Shanxi,North Asia,China
+2724,Bagamoyo,Pwani,Africa,Tanzania
+2725,Orange,New South Wales,Oceania,Australia
+2726,Liaoyuan,Jilin,North Asia,China
+2727,Ituiutaba,Minas Gerais,South,Brazil
+2728,Yacuiba,Tarija,South,Bolivia
+2729,LambarÃ©,Central,South,Paraguay
+2730,Vigneux-sur-Seine,Ile-de-France,Central,France
+2731,Sobral,CearÃ¡,South,Brazil
+2732,Bayreuth,Bavaria,Central,Germany
+2733,Thanjavur,Tamil Nadu,Central Asia,India
+2734,Pinheiro,MaranhÃ£o,South,Brazil
+2735,Villingen-Schwenningen,Baden-WÃ¼rttemberg,Central,Germany
+2736,Yokkaichi,Mie,North Asia,Japan
+2737,Cruz das Almas,Bahia,South,Brazil
+2738,Yambol,Yambol,EMEA,Bulgaria
+2739,Lubango,Huila,Africa,Angola
+2740,Arad,Arad,EMEA,Romania
+2741,Benoni,Gauteng,Africa,South Africa
+2742,Ludwigsfelde,Brandenburg,Central,Germany
+2743,Hisar,Haryana,Central Asia,India
+2744,Fengcheng,Liaoning,North Asia,China
+2745,Ipatinga,Minas Gerais,South,Brazil
+2746,Lo Prado,Santiago,South,Chile
+2747,Licheng,Jiangsu,North Asia,China
+2748,Gaya,Bihar,Central Asia,India
+2749,Asansol,West Bengal,Central Asia,India
+2750,Eggenstein-Leopoldshafen,Baden-WÃ¼rttemberg,Central,Germany
+2751,Naumburg,Saxony-Anhalt,Central,Germany
+2752,Cheshunt,England,North,United Kingdom
+2753,Marsabit,Eastern,Africa,Kenya
+2754,Pila,Greater Poland,EMEA,Poland
+2755,Jaworzno,Silesia,EMEA,Poland
+2756,Juba,Central Equatoria,Africa,South Sudan
+2757,Gallarate,Lombardy,South,Italy
+2758,Mouscron,Hainaut,Central,Belgium
+2759,Anzio,Lazio,South,Italy
+2760,Marl,North Rhine-Westphalia,Central,Germany
+2761,Kurashiki,Okayama,North Asia,Japan
+2762,Bhilwara,Rajasthan,Central Asia,India
+2763,Shangzhi,Heilongjiang,North Asia,China
+2764,Pestovo,Novgorod,EMEA,Russia
+2765,Floridablanca,Santander,South,Colombia
+2766,AnÃ¡polis,GoiÃ¡s,South,Brazil
+2767,DivinÃ³polis,Minas Gerais,South,Brazil
+2768,Changde,Hunan,North Asia,China
+2769,Melitopol',Zaporizhzhya,EMEA,Ukraine
+2770,Mau,Uttar Pradesh,Central Asia,India
+2771,Southport,England,North,United Kingdom
+2772,Devonport,Tasmania,Oceania,Australia
+2773,Loum,Littoral,Africa,Cameroon
+2774,Civitavecchia,Lazio,South,Italy
+2775,Baranagar,West Bengal,Central Asia,India
+2776,Samobor,Zagrebacka,EMEA,Croatia
+2777,Umuarama,Parana,South,Brazil
+2778,Tongliao,Inner Mongolia,North Asia,China
+2779,Damanhur,Al Buhayrah,Africa,Egypt
+2780,Tripoli,North Lebanon,EMEA,Lebanon
+2781,Graz,Styria,EMEA,Austria
+2782,SÃ£o JosÃ© dos Campos,SÃ£o Paulo,South,Brazil
+2783,QuibdÃ³,ChocÃ³,South,Colombia
+2784,Cruzeiro,SÃ£o Paulo,South,Brazil
+2785,Santa Helena,MaranhÃ£o,South,Brazil
+2786,GravatÃ¡,Pernambuco,South,Brazil
+2787,Punta Arenas,Magallanes y AntÃ¡rtica Chilena,South,Chile
+2788,Francisco Morato,SÃ£o Paulo,South,Brazil
+2789,Tumkur,Karnataka,Central Asia,India
+2790,Tsukuba,Ibaraki,North Asia,Japan
+2791,Loudi,Hunan,North Asia,China
+2792,Shuangcheng,Heilongjiang,North Asia,China
+2793,Guiping,Guangxi,North Asia,China
+2794,Tirupati,Andhra Pradesh,Central Asia,India
+2795,CubatÃ£o,SÃ£o Paulo,South,Brazil
+2796,Cercola,Campania,South,Italy
+2797,Calama,Antofagasta,South,Chile
+2798,Bujumbura,Bujumbura-Mairie,Africa,Burundi
+2799,Guarapari,EspÃ­rito Santo,South,Brazil
+2800,Buriticupu,MaranhÃ£o,South,Brazil
+2801,Osijek,Osjecko-Baranjska,EMEA,Croatia
+2802,Durres,DurrÃ«s,EMEA,Albania
+2803,Coquitlam,British Columbia,Canada,Canada
+2804,Digne-les-Bains,Provence-Alpes-CÃ´te d'Azur,Central,France
+2805,Velbert,North Rhine-Westphalia,Central,Germany
+2806,Weimar,Thuringia,Central,Germany
+2807,Bonneuil-sur-Marne,Ile-de-France,Central,France
+2808,Wendeng,Shandong,North Asia,China
+2809,Saumur,Pays de la Loire,Central,France
+2810,Arcoverde,Pernambuco,South,Brazil
+2811,Anshun,Guizhou,North Asia,China
+2812,Paracatu,Minas Gerais,South,Brazil
+2813,Kawaguchi,Saitama,North Asia,Japan
+2814,Stevenage,England,North,United Kingdom
+2815,Neuwied,Rhineland-Palatinate,Central,Germany
+2816,Koforidua,Eastern,Africa,Ghana
+2817,Sogamoso,BoyacÃ¡,South,Colombia
+2818,Chengjiang,Jiangsu,North Asia,China
+2819,Shimonoseki,Yamaguchi,North Asia,Japan
+2820,Birobidzhan,Yevrey,EMEA,Russia
+2821,Yongchuan,Chongqing,North Asia,China
+2822,CopiapÃ³,Atacama,South,Chile
+2823,Whyalla,South Australia,Oceania,Australia
+2824,Erechim,Rio Grande do Sul,South,Brazil
+2825,Como,Lombardy,South,Italy
+2826,Limbe,Sud-Ouest,Africa,Cameroon
+2827,Argentan,Lower Normandy,Central,France
+2828,Guadalajara,Castile-La Mancha,South,Spain
+2829,Chiclana de la Frontera,AndalusÃ­a,South,Spain
+2830,CambÃ©,Parana,South,Brazil
+2831,Gap,Provence-Alpes-CÃ´te d'Azur,Central,France
+2832,Chevilly-Larue,Ile-de-France,Central,France
+2833,Stakhanov,Luhans'k,EMEA,Ukraine
+2834,Tongling,Anhui,North Asia,China
+2835,Zaoyang,Hubei,North Asia,China
+2836,Pamplona,Navarra,South,Spain
+2837,Dehra Dun,Uttarakhand,Central Asia,India
+2838,Tongi,Dhaka,Central Asia,Bangladesh
+2839,LenÃ§Ã³is Paulista,SÃ£o Paulo,South,Brazil
+2840,AraucÃ¡ria,Parana,South,Brazil
+2841,Guildford,England,North,United Kingdom
+2842,Piatra-Neamt,Neamt,EMEA,Romania
+2843,Kochi,Kerala,Central Asia,India
+2844,Myslowice,Silesia,EMEA,Poland
+2845,Saint-Laurent,Quebec,Canada,Canada
+2846,Focsani,Vrancea,EMEA,Romania
+2847,Katsushika-ku,Tokyo,North Asia,Japan
+2848,Jieshou,Anhui,North Asia,China
+2849,Malambo,AtlÃ¡ntico,South,Colombia
+2850,Chaoyang,Jilin,North Asia,China
+2851,Chieti,Abruzzi,South,Italy
+2852,Xiangfan,Hubei,North Asia,China
+2853,Tulle,Limousin,Central,France
+2854,Denain,Nord-Pas-de-Calais,Central,France
+2855,Ermont,Ile-de-France,Central,France
+2856,Le PrÃ©-Saint-Gervais,Ile-de-France,Central,France
+2857,Stara Zagora,Stara Zagora,EMEA,Bulgaria
+2858,Itapecerica da Serra,SÃ£o Paulo,South,Brazil
+2859,Kazerun,Fars,EMEA,Iran
+2860,Hiratsuka,Kanagawa,North Asia,Japan
+2861,IlhÃ©us,Bahia,South,Brazil
+2862,Botshabelo,Free State,Africa,South Africa
+2863,Broken Hill,New South Wales,Oceania,Australia
+2864,VÃ¡rzea Grande,Mato Grosso,South,Brazil
+2865,PaysandÃº,PaysandÃº,South,Uruguay
+2866,Sikasso,Sikasso,Africa,Mali
+2867,Jincheng,Shanxi,North Asia,China
+2868,Ennigerloh,North Rhine-Westphalia,Central,Germany
+2869,PaÃ§o do Lumiar,MaranhÃ£o,South,Brazil
+2870,Lagos de Moreno,Jalisco,North,Mexico
+2871,GirÃ³n,Santander,South,Colombia
+2872,Kamina,Katanga,Africa,Democratic Republic of the Congo
+2873,Mentougou,Beijing,North Asia,China
+2874,Guiyang,Guizhou,North Asia,China
+2875,Andradina,SÃ£o Paulo,South,Brazil
+2876,Lugoj,Timis,EMEA,Romania
+2877,Takasaki,Gunma,North Asia,Japan
+2878,LÃ¡zaro CÃ¡rdenas,MichoacÃ¡n,North,Mexico
+2879,Shumen,Shumen,EMEA,Bulgaria
+2880,Xingtai,Hebei,North Asia,China
+2881,Passau,Bavaria,Central,Germany
+2882,RondonÃ³polis,Mato Grosso,South,Brazil
+2883,Rosenheim,Bavaria,Central,Germany
+2884,Barletta,Apulia,South,Italy
+2885,Zhaoqing,Guangdong,North Asia,China
+2886,Boscoreale,Campania,South,Italy
+2887,Kawaguchi,Chiba,North Asia,Japan
+2888,Behshahr,Mazandaran,EMEA,Iran
+2889,Nizamabad,Telangana,Central Asia,India
+2890,Penglai,Shandong,North Asia,China
+2891,Southampton,England,North,United Kingdom
+2892,Elbasan,Elbasan,EMEA,Albania
+2893,Garbsen,Lower Saxony,Central,Germany
+2894,Farroupilha,Rio Grande do Sul,South,Brazil
+2895,PoÃ§os de Caldas,Minas Gerais,South,Brazil
+2896,Korhogo,Savanes,Africa,Cote d'Ivoire
+2897,Quebec,Quebec,Canada,Canada
+2898,Minuf,Al Minufiyah,Africa,Egypt
+2899,Mount Gambier,South Australia,Oceania,Australia
+2900,Salto,SÃ£o Paulo,South,Brazil
+2901,CiÃ©naga,Magdalena,South,Colombia
+2902,Fleury-les-Aubrais,Centre,Central,France
+2903,Urganch,Khorezm,EMEA,Uzbekistan
+2904,Samalut,Al Minya,Africa,Egypt
+2905,Tanga,Tanga,Africa,Tanzania
+2906,Draper,Utah,West,United States
+2907,Boise,Idaho,West,United States
+2908,Henderson,Nevada,West,United States
+2909,Lehi,Utah,West,United States
+2910,Twin Falls,Idaho,West,United States
+2911,Clovis,New Mexico,West,United States
+2912,Linden,New Jersey,East,United States
+2913,Holyoke,Massachusetts,East,United States
+2914,Gaithersburg,Maryland,East,United States
+2915,Marlborough,Massachusetts,East,United States
+2916,Danbury,Connecticut,East,United States
+2917,Manhattan,Kansas,Central,United States
+2918,Moorhead,Minnesota,Central,United States
+2919,Saint Peters,Missouri,Central,United States
+2920,Norman,Oklahoma,Central,United States
+2921,Jefferson City,Missouri,Central,United States
+2922,Cedar Rapids,Iowa,Central,United States
+2923,Saint Cloud,Minnesota,Central,United States
+2924,Gladstone,Missouri,Central,United States
+2925,Mount Pleasant,Michigan,Central,United States
+2926,Oak Park,Michigan,Central,United States
+2927,Rochester Hills,Michigan,Central,United States
+2928,Mount Pleasant,South Carolina,South,United States
+2929,Texarkana,Arkansas,South,United States
+2930,Conway,Arkansas,South,United States
+2931,Bowling Green,Kentucky,South,United States
+2932,Auburn,Washington,West,United States
+2933,Bellingham,Washington,West,United States
+2934,Jamestown,New York,East,United States
+2935,La Quinta,California,West,United States
+2936,Temecula,California,West,United States
+2937,Hesperia,California,West,United States
+2938,Montebello,California,West,United States
+2939,La Mesa,California,West,United States
+2940,Modesto,California,West,United States
+2941,Encinitas,California,West,United States
+2942,Citrus Heights,California,West,United States
+2943,Pico Rivera,California,West,United States
+2944,Garches,Ile-de-France,Central,France
+2945,Goussainville,Ile-de-France,Central,France
+2946,Cachan,Ile-de-France,Central,France
+2947,Melun,Ile-de-France,Central,France
+2948,Houilles,Ile-de-France,Central,France
+2949,Reims,Champagne-Ardenne,Central,France
+2950,Toulouse,Midi-PyrÃ©nÃ©es,Central,France
+2951,Saint-Louis,Alsace,Central,France
+2952,Le Mans,Pays de la Loire,Central,France
+2953,Poitiers,Poitou-Charentes,Central,France
+2954,Hautmont,Nord-Pas-de-Calais,Central,France
+2955,Cambrai,Nord-Pas-de-Calais,Central,France
+2956,Toul,Lorraine,Central,France
+2957,Ploemeur,Brittany,Central,France
+2958,Halluin,Nord-Pas-de-Calais,Central,France
+2959,Sivas,Sivas,EMEA,Turkey
+2960,Ankara,Ankara,EMEA,Turkey
+2961,Kartal,Istanbul,EMEA,Turkey
+2962,Gebze,Kocaeli,EMEA,Turkey
+2963,Istanbul,Istanbul,EMEA,Turkey
+2964,Nevsehir,Nevsehir,EMEA,Turkey
+2965,Corum,Corum,EMEA,Turkey
+2966,Turgutlu,Manisa,EMEA,Turkey
+2967,Tarsus,Mersin,EMEA,Turkey
+2968,Adana,Adana,EMEA,Turkey
+2969,Silivri,Istanbul,EMEA,Turkey
+2970,Osmaniye,Osmaniye,EMEA,Turkey
+2971,Bafra,Samsun,EMEA,Turkey
+2972,Polatli,Ankara,EMEA,Turkey
+2973,Izmir,Izmir,EMEA,Turkey
+2974,Kayseri,Kayseri,EMEA,Turkey
+2975,Bursa,Bursa,EMEA,Turkey
+2976,Canakkale,Canakkale,EMEA,Turkey
+2977,Cankaya,Ankara,EMEA,Turkey
+2978,Mamak,Ankara,EMEA,Turkey
+2979,Bagcilar,Istanbul,EMEA,Turkey
+2980,Konya,Konya,EMEA,Turkey
+2981,Salihli,Manisa,EMEA,Turkey
+2982,Denizli,Denizli,EMEA,Turkey
+2983,Sanliurfa,Sanliurfa,EMEA,Turkey
+2984,Gaziantep,Gaziantep,EMEA,Turkey
+2985,Eskisehir,Eskisehir,EMEA,Turkey
+2986,Buyukcekmece,Istanbul,EMEA,Turkey
+2987,Kars,Kars,EMEA,Turkey
+2988,Van,Van,EMEA,Turkey
+2989,Gaziemir,Izmir,EMEA,Turkey
+2990,Esenyurt,Istanbul,EMEA,Turkey
+2991,Bornova,Izmir,EMEA,Turkey
+2992,Batman,Batman,EMEA,Turkey
+2993,Buca,Izmir,EMEA,Turkey
+2994,Sincan,Ankara,EMEA,Turkey
+2995,Silopi,Sirnak,EMEA,Turkey
+2996,Bandirma,Balikesir,EMEA,Turkey
+2997,Torbali,Izmir,EMEA,Turkey
+2998,Balikesir,Balikesir,EMEA,Turkey
+2999,Inegol,Bursa,EMEA,Turkey
+3000,Iskenderun,Hatay,EMEA,Turkey
+3001,Kiziltepe,Mardin,EMEA,Turkey
+3002,Mezitli,Mersin,EMEA,Turkey
+3003,Samsun,Samsun,EMEA,Turkey
+3004,Menemen,Izmir,EMEA,Turkey
+3005,Diyarbakir,Diyarbakir,EMEA,Turkey
+3006,Mersin,Mersin,EMEA,Turkey
+3007,Adiyaman,Adiyaman,EMEA,Turkey
+3008,Antalya,Antalya,EMEA,Turkey
+3009,Malatya,Malatya,EMEA,Turkey
+3010,Amasya,Amasya,EMEA,Turkey
+3011,Uskudar,Istanbul,EMEA,Turkey
+3012,Duzce,DÃ¼zce,EMEA,Turkey
+3013,Corlu,Tekirdag,EMEA,Turkey
+3014,Manisa,Manisa,EMEA,Turkey
+3015,Beykoz,Istanbul,EMEA,Turkey
+3016,Kano,Kano,Africa,Nigeria
+3017,Lagos,Lagos,Africa,Nigeria
+3018,Owerri,Imo,Africa,Nigeria
+3019,Port Harcourt,Rivers,Africa,Nigeria
+3020,Ikot Ekpene,Akwa Ibom,Africa,Nigeria
+3021,Benin City,Edo,Africa,Nigeria
+3022,Kaduna,Kaduna,Africa,Nigeria
+3023,Maiduguri,Borno,Africa,Nigeria
+3024,Shagamu,Ogun,Africa,Nigeria
+3025,Bauchi,Bauchi,Africa,Nigeria
+3026,Makurdi,Benue,Africa,Nigeria
+3027,Zaria,Kaduna,Africa,Nigeria
+3028,Warri,Delta,Africa,Nigeria
+3029,Ibadan,Oyo,Africa,Nigeria
+3030,Jos,Plateau,Africa,Nigeria
+3031,Calabar,Cross River,Africa,Nigeria
+3032,Ilorin,Kwara,Africa,Nigeria
+3033,Aba,Abia,Africa,Nigeria
+3034,Enugu,Enugu,Africa,Nigeria
+3035,Ilesha,Osun,Africa,Nigeria
+3036,Minna,Niger,Africa,Nigeria
+3037,Katsina,Katsina,Africa,Nigeria
+3038,Abuja,Abuja Capital Territory,Africa,Nigeria
+3039,Ashgabat,Ashgabat,EMEA,Turkmenistan
+3040,Dzhezkazgan,Qaraghandy,EMEA,Kazakhstan
+3041,Sarkand,Almaty,EMEA,Kazakhstan
+3042,Pavlodar,Pavlodar,EMEA,Kazakhstan
+3043,Mary,Mary,EMEA,Turkmenistan
+3044,Almaty,Almaty City,EMEA,Kazakhstan
+3045,Vilnius,Vilnius,EMEA,Lithuania
+3046,Kokshetau,Aqmola,EMEA,Kazakhstan
+3047,Astana,Astana,EMEA,Kazakhstan
+3048,Kaunas,Kaunas,EMEA,Lithuania
+3049,Taizz,Ta'izz,EMEA,Yemen
+3050,Kampala,Kampala,Africa,Uganda
+3051,Chitungwiza,Harare,Africa,Zimbabwe
+3052,Bulawayo,Bulawayo,Africa,Zimbabwe
+3053,Temirtau,Qaraghandy,EMEA,Kazakhstan
+3054,Ras al Khaymah,Ra's Al Khaymah,EMEA,United Arab Emirates
+3055,Siauliai,Å iauliai,EMEA,Lithuania
+3056,Qostanay,Qostanay,EMEA,Kazakhstan
+3057,Harare,Harare,Africa,Zimbabwe
+3058,Al Hudaydah,Al Hudaydah,EMEA,Yemen
+3059,Nacka,Stockholm,North,Sweden
+3060,Halmstad,Halland,North,Sweden
+3061,Odense,South Denmark,North,Denmark
+3062,Dublin,Dublin,North,Ireland
+3063,Stockholm,Stockholm,North,Sweden
+3064,Randers,Central Jutland,North,Denmark
+3065,Huddinge,Stockholm,North,Sweden
+3066,Frederiksberg,Hovedstaden,North,Denmark
+3067,Kalundborg,Zealand,North,Denmark
+3068,Galway,Galway,North,Ireland
+3069,Cork,Cork,North,Ireland
+3070,Lund,SkÃ¥ne,North,Sweden
+3071,Upplands VÃ¤sby,Stockholm,North,Sweden
+3072,Gothenburg,VÃ¤stra GÃ¶taland,North,Sweden
+3073,Copenhagen,Hovedstaden,North,Denmark
+3074,Landskrona,SkÃ¥ne,North,Sweden
+3075,Karlstad,VÃ¤rmland,North,Sweden
+3076,Porto,Porto,South,Portugal
+3077,Lisbon,Lisboa,South,Portugal
+3078,Battipaglia,Campania,South,Italy
+3079,Arrentela,SetÃºbal,South,Portugal
+3080,San Severo,Apulia,South,Italy
+3081,Treviglio,Lombardy,South,Italy
+3082,Helmond,North Brabant,Central,Netherlands
+3083,Apeldoorn,Gelderland,Central,Netherlands
+3084,Breda,North Brabant,Central,Netherlands
+3085,Groningen,Groningen,Central,Netherlands
+3086,The Hague,South Holland,Central,Netherlands
+3087,Emmen,Drenthe,Central,Netherlands
+3088,Amsterdam,North Holland,Central,Netherlands
+3089,Haarlem,North Holland,Central,Netherlands
+3090,Eindhoven,North Brabant,Central,Netherlands
+3091,Schiedam,South Holland,Central,Netherlands
+3092,Leeuwarden,Friesland,Central,Netherlands
+3093,Deventer,Overijssel,Central,Netherlands
+3094,Utrecht,Utrecht,Central,Netherlands
+3095,Spijkenisse,South Holland,Central,Netherlands
+3096,Bergen op Zoom,North Brabant,Central,Netherlands
+3097,Zeist,Utrecht,Central,Netherlands
+3098,Heerlen,Limburg,Central,Netherlands
+3099,Vlaardingen,South Holland,Central,Netherlands
+3100,Den Helder,North Holland,Central,Netherlands
+3101,Purmerend,North Holland,Central,Netherlands
+3102,Nieuwegein,Utrecht,Central,Netherlands
+3103,Sittard,Limburg,Central,Netherlands
+3104,Rotterdam,South Holland,Central,Netherlands
+3105,Maastricht,Limburg,Central,Netherlands
+3106,Amersfoort,Utrecht,Central,Netherlands
+3107,London,England,North,United Kingdom
+3108,Sheffield,England,North,United Kingdom
+3109,Birmingham,England,North,United Kingdom
+3110,Dresden,Saxony,Central,Germany
+3111,Hanover,Lower Saxony,Central,Germany
+3112,Berlin,Berlin,Central,Germany
+3113,Hilden,North Rhine-Westphalia,Central,Germany
+3114,Waitakere,Auckland,Oceania,New Zealand
+3115,Seoul,Seoul,North Asia,South Korea
+3116,Rawalpindi,Punjab,Central Asia,Pakistan
+3117,Sukkur,Sindh,Central Asia,Pakistan
+3118,Mumbai,Maharashtra,Central Asia,India
+3119,Manukau City,Auckland,Oceania,New Zealand
+3120,Wuhan,Hubei,North Asia,China
+3121,Port Moresby,National Capital,Oceania,Papua New Guinea
+3122,Bahawalpur,Punjab,Central Asia,Pakistan
+3123,Sialkot,Punjab,Central Asia,Pakistan
+3124,Peshawar,Khyber Pakhtunkhwa,Central Asia,Pakistan
+3125,Daejeon,Daejeon,North Asia,South Korea
+3126,Lahore,Punjab,Central Asia,Pakistan
+3127,Papakura,Auckland,Oceania,New Zealand
+3128,Auckland,Auckland,Oceania,New Zealand
+3129,Nelson,Nelson,Oceania,New Zealand
+3130,Islamabad,F.C.T.,Central Asia,Pakistan
+3131,Changwon,Gyeongsangnam,North Asia,South Korea
+3132,Daegu,Daegu,North Asia,South Korea
+3133,Sakai,Osaka,North Asia,Japan
+3134,Busan,Busan,North Asia,South Korea
+3135,Sakai,Gunma,North Asia,Japan
+3136,Kwangju,Gyeonggi,North Asia,South Korea
+3137,Multan,Punjab,Central Asia,Pakistan
+3138,Hyderabad,Sindh,Central Asia,Pakistan
+3139,Dunedin,Otago,Oceania,New Zealand
+3140,Goyang,Gyeonggi,North Asia,South Korea
+3141,Bucheon,Gyeonggi,North Asia,South Korea
+3142,Sakai,Ibaraki,North Asia,Japan
+3143,Ulsan,Ulsan,North Asia,South Korea
+3144,Gujranwala,Punjab,Central Asia,Pakistan
+3145,Chuncheon,Gangwon,North Asia,South Korea
+3146,Gisborne,Gisborne,Oceania,New Zealand
+3147,Yulin,Shaanxi,North Asia,China
+3148,Bangkok,Bangkok,Southeast Asia,Thailand
+3149,Yangon,Yangon,Southeast Asia,Myanmar (Burma)
+3150,Ho Chi Minh City,Ho ChÃ­ Minh City,Southeast Asia,Vietnam
+3151,Valencia,Northern Mindanao,Southeast Asia,Philippines
+3152,Bacolod City,Western Visayas,Southeast Asia,Philippines
+3153,Hanoi,Thá»§ DÃ´ HÃ  Ná»i,Southeast Asia,Vietnam
+3154,Baguio City,Cordillera,Southeast Asia,Philippines
+3155,Can Tho,Tá»nh Cáº§n ThÆ¡,Southeast Asia,Vietnam
+3156,Bacoor,Calabarzon,Southeast Asia,Philippines
+3157,Nha Trang,KhÃ¡nh HÃ²a,Southeast Asia,Vietnam
+3158,Da Nang,DÃ  Nang,Southeast Asia,Vietnam
+3159,Cainta,Calabarzon,Southeast Asia,Philippines
+3160,San Pedro,Calabarzon,Southeast Asia,Philippines
+3161,Antipolo,Calabarzon,Southeast Asia,Philippines
+3162,Calamba,Calabarzon,Southeast Asia,Philippines
+3163,Nakhon Ratchasima,Nakhon Ratchasima,Southeast Asia,Thailand
+3164,San Jose del Monte,Central Luzon,Southeast Asia,Philippines
+3165,Manila,National Capital,Southeast Asia,Philippines
+3166,Makati,National Capital,Southeast Asia,Philippines
+3167,Marikina,National Capital,Southeast Asia,Philippines
+3168,Caloocan,National Capital,Southeast Asia,Philippines
+3169,Valenzuela,National Capital,Southeast Asia,Philippines
+3170,Pasig,National Capital,Southeast Asia,Philippines
+3171,Depok,Jawa Barat,Southeast Asia,Indonesia
+3172,Jakarta,Jakarta,Southeast Asia,Indonesia
+3173,Bekasi,Jawa Barat,Southeast Asia,Indonesia
+3174,Yogyakarta,Yogyakarta,Southeast Asia,Indonesia
+3175,Denpasar,Bali,Southeast Asia,Indonesia
+3176,Bandung,Jawa Barat,Southeast Asia,Indonesia
+3177,Semarang,Jawa Tengah,Southeast Asia,Indonesia
+3178,Kupang,Nusa Tenggara Timur,Southeast Asia,Indonesia
+3179,Kendari,Sulawesi Tenggara,Southeast Asia,Indonesia
+3180,Malang,Jawa Timur,Southeast Asia,Indonesia
+3181,Binjai,Sumatera Utara,Southeast Asia,Indonesia
+3182,Surabaya,Jawa Timur,Southeast Asia,Indonesia
+3183,Manado,Sulawesi Utara,Southeast Asia,Indonesia
+3184,Palembang,Sumatera Selatan,Southeast Asia,Indonesia
+3185,Cirebon,Jawa Barat,Southeast Asia,Indonesia
+3186,Medan,Sumatera Utara,Southeast Asia,Indonesia
+3187,Jember,Jawa Timur,Southeast Asia,Indonesia
+3188,Padang,Sumatera Barat,Southeast Asia,Indonesia
+3189,Jambi,Jambi,Southeast Asia,Indonesia
+3190,Bogor,Jawa Barat,Southeast Asia,Indonesia
+3191,Depok,Yogyakarta,Southeast Asia,Indonesia
+3192,Surakarta,Jawa Tengah,Southeast Asia,Indonesia
+3193,Pematangsiantar,Sumatera Utara,Southeast Asia,Indonesia
+3194,Balikpapan,Kalimantan Timur,Southeast Asia,Indonesia
+3195,Palu,Sulawesi Tengah,Southeast Asia,Indonesia
+3196,Banda Aceh,Aceh,Southeast Asia,Indonesia
+3197,Dumai,Riau,Southeast Asia,Indonesia
+3198,Tasikmalaya,Jawa Barat,Southeast Asia,Indonesia
+3199,Pontianak,Kalimantan Barat,Southeast Asia,Indonesia
+3200,Pekanbaru,Riau,Southeast Asia,Indonesia
+3201,Samarinda,Kalimantan Timur,Southeast Asia,Indonesia
+3202,Pekalongan,Jawa Tengah,Southeast Asia,Indonesia
+3203,Purwokerto,Jawa Tengah,Southeast Asia,Indonesia
+3204,Tegal,Jawa Tengah,Southeast Asia,Indonesia
+3205,Limoeiro do Norte,CearÃ¡,South,Brazil
+3206,Vilhena,RondÃ´nia,South,Brazil
+3207,Salvador,Bahia,South,Brazil
+3208,Ponte Nova,Minas Gerais,South,Brazil
+3209,Bezerros,Pernambuco,South,Brazil
+3210,Floriano,PiauÃ­,South,Brazil
+3211,Indaial,Santa Catarina,South,Brazil
+3212,Blumenau,Santa Catarina,South,Brazil
+3213,AÃ§u,Rio Grande do Norte,South,Brazil
+3214,Presidente Dutra,MaranhÃ£o,South,Brazil
+3215,Pirapora,Minas Gerais,South,Brazil
+3216,SÃ£o Miguel dos Campos,Alagoas,South,Brazil
+3217,Bom Jesus da Lapa,Bahia,South,Brazil
+3218,Brumado,Bahia,South,Brazil
+3219,Surubim,Pernambuco,South,Brazil
+3220,Vassouras,Rio de Janeiro,South,Brazil
+3221,Parintins,Amazonas,South,Brazil
+3222,Jacobina,Bahia,South,Brazil
+3223,Belo Horizonte,Minas Gerais,South,Brazil
+3224,Camocim,CearÃ¡,South,Brazil
+3225,QuixadÃ¡,CearÃ¡,South,Brazil
+3226,AraranguÃ¡,Santa Catarina,South,Brazil
+3227,Pilar,Alagoas,South,Brazil
+3228,Barreirinhas,MaranhÃ£o,South,Brazil
+3229,La Romana,La Romana,Caribbean,Dominican Republic
+3230,Santo Domingo,Santo Domingo,Caribbean,Dominican Republic
+3231,San Francisco de MacorÃ­s,Duarte,Caribbean,Dominican Republic
+3232,Santiago de los Caballeros,Santiago,Caribbean,Dominican Republic
+3233,Santa Cruz de Barahona,Barahona,Caribbean,Dominican Republic
+3234,La Vega,La Vega,Caribbean,Dominican Republic
+3235,BanÃ­,Peravia,Caribbean,Dominican Republic
+3236,San Pedro de MacorÃ­s,San Pedro de MacorÃ­s,Caribbean,Dominican Republic
+3237,San Juan de la Maguana,San Juan,Caribbean,Dominican Republic
+3238,Bajos de Haina,San CristÃ³bal,Caribbean,Dominican Republic
+3239,Bonao,MonseÃ±or Nouel,Caribbean,Dominican Republic
+3240,Carrefour,Ouest,Caribbean,Haiti
+3241,ArraijÃ¡n,Panama,Central,Panama
+3242,San Miguelito,Panama,Central,Panama
+3243,Tegucigalpa,Francisco MorazÃ¡n,Central,Honduras
+3244,BahÃ­a Blanca,Provincia de Buenos Aires,South,Argentina
+3245,Presidencia Roque SÃ¡enz PeÃ±a,Chaco,South,Argentina
+3246,Lima,Lima (city),South,Peru
+3247,Buenos Aires,Buenos Aires,South,Argentina
+3248,Choluteca,Choluteca,Central,Honduras
+3249,Puerto La Cruz,AnzoÃ¡tegui,South,Venezuela
+3250,Mar del Plata,Provincia de Buenos Aires,South,Argentina
+3251,Caracas,Distrito Capital,South,Venezuela
+3252,Panama City,Panama,Central,Panama
+3253,El Progreso,Yoro,Central,Honduras
+3254,Valencia,Carabobo,South,Venezuela
+3255,La Chorrera,Panama,Central,Panama
+3256,Choloma,CortÃ©s,Central,Honduras
+3257,San Pedro Sula,CortÃ©s,Central,Honduras
+3258,San Justo,Santa Fe,South,Argentina
+3259,JunÃ­n,Provincia de Buenos Aires,South,Argentina
+3260,ParanÃ¡,Entre RÃ­os,South,Argentina
+3261,Quilmes,Provincia de Buenos Aires,South,Argentina
+3262,La Ceiba,AtlÃ¡ntida,Central,Honduras
+3263,Maracaibo,Zulia,South,Venezuela
+3264,Petare,Miranda,South,Venezuela
+3265,Quevedo,Los Rios,South,Ecuador
+3266,ColÃ³n,ColÃ³n,Central,Panama
+3267,Carora,Lara,South,Venezuela
+3268,San Juan,San Juan,South,Argentina
+3269,Ayacucho,Ayacucho,South,Peru
+3270,Talara,Piura,South,Peru
+3271,Acarigua,Portuguesa,South,Venezuela
+3272,Guayana,Bolivar,South,Venezuela
+3273,Resistencia,Chaco,South,Argentina
+3274,Guarenas,Miranda,South,Venezuela
+3275,BolÃ­var,Bolivar,South,Venezuela
+3276,Santiago del Estero,Santiago del Estero,South,Argentina
+3277,NeuquÃ©n,NeuquÃ©n,South,Argentina
+3278,Santa Fe,Santa Fe,South,Argentina
+3279,Mendoza,Mendoza,South,Argentina
+3280,David,ChiriquÃ­,Central,Panama
+3281,MaturÃ­n,Monagas,South,Venezuela
+3282,Calabozo,GuÃ¡rico,South,Venezuela
+3283,Charallave,Miranda,South,Venezuela
+3284,Callao,Callao,South,Peru
+3285,CÃ³rdoba,CÃ³rdoba,South,Argentina
+3286,Guatire,Miranda,South,Venezuela
+3287,San Rafael,Mendoza,South,Argentina
+3288,Iquitos,Loreto,South,Peru
+3289,Rosario,Santa Fe,South,Argentina
+3290,San Carlos del Zulia,Zulia,South,Venezuela
+3291,Posadas,Misiones,South,Argentina
+3292,Cajamarca,Cajamarca,South,Peru
+3293,San Luis,San Luis,South,Argentina
+3294,Maracay,Aragua,South,Venezuela
+3295,Comodoro Rivadavia,Chubut,South,Argentina
+3296,La Plata,Provincia de Buenos Aires,South,Argentina
+3297,La Rioja,La Rioja,South,Argentina
+3298,Catia La Mar,Vargas,South,Venezuela
+3299,RÃ­o Bravo,Tamaulipas,North,Mexico
+3300,Akure,Ondo,Africa,Nigeria
+3301,Owo,Ondo,Africa,Nigeria
+3302,Onitsha,Anambra,Africa,Nigeria
+3303,Damaturu,Yobe,Africa,Nigeria
+3304,Ugep,Cross River,Africa,Nigeria
+3305,Gombe,Gombe,Africa,Nigeria
+3306,Mubi,Adamawa,Africa,Nigeria
+3307,Funtua,Katsina,Africa,Nigeria
+3308,Pontes e Lacerda,Mato Grosso,South,Brazil
+3309,Taraz,Zhambyl,EMEA,Kazakhstan
+3310,Victoria Falls,Matabeleland North,Africa,Zimbabwe
+3311,Fort Portal,Kabarole,Africa,Uganda
+3312,Klaipeda,Klaipeda,EMEA,Lithuania
+3313,Mutare,Manicaland,Africa,Zimbabwe
+3314,Corrientes,Corrientes,South,Argentina
+3315,Vesoul,Franche-ComtÃ©,Central,France
+3316,Quetta,Baluchistan,Central Asia,Pakistan
+3317,Gujrat,Punjab,Central Asia,Pakistan
+3318,Suwon,Gyeonggi,North Asia,South Korea
+3319,Sargodha,Punjab,Central Asia,Pakistan
+3320,Coimbra,Coimbra,South,Portugal
+3321,Vila Nova de Gaia,Porto,South,Portugal
+3322,Odivelas,Lisboa,South,Portugal
+3323,Esbjerg,South Denmark,North,Denmark
+3324,Uppsala,Uppsala,North,Sweden
+3325,Haninge,Stockholm,North,Sweden
+3326,Helsingborg,SkÃ¥ne,North,Sweden
+3327,Tallaght,South Dublin,North,Ireland
+3328,Zwolle,Overijssel,Central,Netherlands
+3329,Almelo,Overijssel,Central,Netherlands
+3330,Enschede,Overijssel,Central,Netherlands
+3331,Dordrecht,South Holland,Central,Netherlands
+3332,Zaanstad,North Holland,Central,Netherlands
+3333,Assen,Drenthe,Central,Netherlands
+3334,Nijmegen,Gelderland,Central,Netherlands
+3335,Alkmaar,North Holland,Central,Netherlands
+3336,Oosterhout,North Brabant,Central,Netherlands
+3337,Banjarmasin,Kalimantan Selatan,Southeast Asia,Indonesia
+3338,Jayapura,Papua,Southeast Asia,Indonesia
+3339,Probolinggo,Jawa Timur,Southeast Asia,Indonesia
+3340,Sukabumi,Jawa Barat,Southeast Asia,Indonesia
+3341,GonaÃ¯ves,Artibonite,Caribbean,Haiti
+3342,Trujillo,La Libertad,South,Peru
+3343,MÃ©rida,MÃ©rida,South,Venezuela
+3344,Cagua,Aragua,South,Venezuela
+3345,Salta,Salta,South,Argentina
+3346,Guanare,Portuguesa,South,Venezuela
+3347,Arequipa,Arequipa,South,Peru
+3348,San JosÃ© de Guanipa,AnzoÃ¡tegui,South,Venezuela
+3349,San Salvador de Jujuy,Jujuy,South,Argentina
+3350,Barquisimeto,Lara,South,Venezuela
+3351,Palo Negro,Aragua,South,Venezuela
+3352,Chiclayo,Lambayeque,South,Peru
+3353,Kocaeli,Kocaeli,EMEA,Turkey
+3354,Akhisar,Manisa,EMEA,Turkey
+3355,Nigde,Nigde,EMEA,Turkey
+3356,Cizre,Sirnak,EMEA,Turkey
+3357,Kahramanmaras,Kahramanmaras,EMEA,Turkey
+3358,Soma,Manisa,EMEA,Turkey
+3359,Aydin,Aydin,EMEA,Turkey
+3360,Kutahya,Kutahya,EMEA,Turkey
+3361,Etimesgut,Ankara,EMEA,Turkey
+3362,Tekirdag,Tekirdag,EMEA,Turkey
+3363,Usak,Usak,EMEA,Turkey
+3364,Bolu,Bolu,EMEA,Turkey
+3365,Cubuk,Ankara,EMEA,Turkey
+3366,Trabzon,Trabzon,EMEA,Turkey
+3367,Midyat,Mardin,EMEA,Turkey
+3368,Nazilli,Aydin,EMEA,Turkey
+3369,Mardin,Mardin,EMEA,Turkey
+3370,Ordu,Ordu,EMEA,Turkey
+3371,Aksaray,Aksaray,EMEA,Turkey
+3372,Igdir,Igdir,EMEA,Turkey
+3373,Maltepe,Istanbul,EMEA,Turkey
+3374,Umraniye,Istanbul,EMEA,Turkey
+3375,Antakya,Hatay,EMEA,Turkey
+3376,Viransehir,Sanliurfa,EMEA,Turkey
+3377,Amstelveen,North Holland,Central,Netherlands
+3378,Panevezys,Panevezys,EMEA,Lithuania
+3379,Epworth,Harare,Africa,Zimbabwe
+3380,Hengelo,Overijssel,Central,Netherlands
+3381,Ajman,'Ajman,EMEA,United Arab Emirates
+3382,Ibb,Ibb,EMEA,Yemen
+3383,Velsen,North Holland,Central,Netherlands
+3384,Chioggia,Veneto,South,Italy
+3385,Caserta,Campania,South,Italy
+3386,Quartu Sant'Elena,Sardinia,South,Italy
+3387,Stolberg,North Rhine-Westphalia,Central,Germany
+3388,Vertou,Pays de la Loire,Central,France
+3389,Sallanches,RhÃ´ne-Alpes,Central,France
+3390,Libourne,Aquitaine,Central,France
+3391,Las Pinas,National Capital,Southeast Asia,Philippines
+3392,Puno,Puno,South,Peru
+3393,Huaraz,Ancash,South,Peru
+3394,Varese,Lombardy,South,Italy
+3395,Jinja,Jinja,Africa,Uganda
+3396,Kirsehir,Kirsehir,EMEA,Turkey
+3397,Moca,Espaillat,Caribbean,Dominican Republic
+3398,Solna,Stockholm,North,Sweden
+3399,San Fernando del Valle de Catamarca,Catamarca,South,Argentina
+3400,Qaraghandy,Qaraghandy,EMEA,Kazakhstan
+3401,Barranca,Lima,South,Peru
+3402,La Madeleine,Nord-Pas-de-Calais,Central,France
+3403,Hilversum,North Holland,Central,Netherlands
+3404,Alphen aan den Rijn,South Holland,Central,Netherlands
+3405,Amadora,Lisboa,South,Portugal
+3406,Bisceglie,Apulia,South,Italy
+3407,CÃ¡rtama,AndalusÃ­a,South,Spain
+3408,Guacara,Carabobo,South,Venezuela
+3409,CumanÃ¡,Sucre,South,Venezuela
+3410,Esquina,Corrientes,South,Argentina
+3411,Registro,SÃ£o Paulo,South,Brazil
+3412,San NicolÃ¡s de los Arroyos,Provincia de Buenos Aires,South,Argentina
+3413,Pucallpa,Ucayali,South,Peru
+3414,Gulu,Gulu,Africa,Uganda
+3415,Erzurum,Erzurum,EMEA,Turkey
+3416,Gusau,Zamfara,Africa,Nigeria
+3417,Sokoto,Sokoto,Africa,Nigeria
+3418,Sapele,Delta,Africa,Nigeria
+3419,Yalova,Yalova,EMEA,Turkey
+3420,Turkmenabat,Lebap,EMEA,Turkmenistan
+3421,Bingol,Bingol,EMEA,Turkey
+3422,Ekibastuz,Pavlodar,EMEA,Kazakhstan
+3423,Mbinga,Ruvuma,Africa,Tanzania
+3424,Mardan,Khyber Pakhtunkhwa,Central Asia,Pakistan
+3425,Rach Gia,KiÃªn Giang,Southeast Asia,Vietnam
+3426,Kediri,Jawa Timur,Southeast Asia,Indonesia
+3427,Bengkulu,Bengkulu,Southeast Asia,Indonesia
+3428,Mataram,Nusa Tenggara Barat,Southeast Asia,Indonesia
+3429,Melchor Ocampo,MÃ©xico,North,Mexico
+3430,Plaisance-du-Touch,Midi-PyrÃ©nÃ©es,Central,France
+3431,Rosny-sous-Bois,Ile-de-France,Central,France
+3432,Athis-Mons,Ile-de-France,Central,France
+3433,Villeneuve-Saint-Georges,Ile-de-France,Central,France
+3434,Stains,Ile-de-France,Central,France
+3435,Annecy-le-Vieux,RhÃ´ne-Alpes,Central,France
+3436,Delft,South Holland,Central,Netherlands
+3437,Tilburg,North Brabant,Central,Netherlands
+3438,Abeokuta,Ogun,Africa,Nigeria
+3439,Roosendaal,North Brabant,Central,Netherlands
+3440,Uithoorn,North Holland,Central,Netherlands
+3441,Veenendaal,Utrecht,Central,Netherlands
+3442,El Tigre,AnzoÃ¡tegui,South,Venezuela
+3443,Baruta,Miranda,South,Venezuela
+3444,Paita,Piura,South,Peru
+3445,ConcepciÃ³n del Uruguay,Entre RÃ­os,South,Argentina
+3446,Juliaca,Puno,South,Peru
+3447,San CristÃ³bal,TÃ¡chira,South,Venezuela
+3448,Porlamar,Nueva Esparta,South,Venezuela
+3449,Cabimas,Zulia,South,Venezuela
+3450,Ceyhan,Adana,EMEA,Turkey
+3451,Kastamonu,Kastamonu,EMEA,Turkey
+3452,Eskilstuna,SÃ¶dermanland,North,Sweden
+3453,Braga,Braga,South,Portugal
+3454,Iringa,Iringa,Africa,Tanzania
+3455,Badajoz,Extremadura,South,Spain
+3456,Illkirch-Graffenstaden,Alsace,Central,France
+3457,Fulda,Hesse,Central,Germany
+3458,GÃ¼nzburg,Bavaria,Central,Germany
+3459,Caluire-et-Cuire,RhÃ´ne-Alpes,Central,France
+3460,Elazig,Elazig,EMEA,Turkey
+3461,Cuenca,Castile-La Mancha,South,Spain
+3462,Barcelona,AnzoÃ¡tegui,South,Venezuela
+3463,Sagunto,Valenciana,South,Spain
+3464,Tartagal,Salta,South,Argentina
+3465,Leiden,South Holland,Central,Netherlands
+3466,Avellaneda,Santa Fe,South,Argentina
+3467,Turmero,Aragua,South,Venezuela
+3468,El LimÃ³n,Aragua,South,Venezuela
+3469,Karliova,Bingol,EMEA,Turkey
+3470,Angeles City,Central Luzon,Southeast Asia,Philippines
+3471,Bourgoin-Jallieu,RhÃ´ne-Alpes,Central,France
+3472,Plaisir,Ile-de-France,Central,France
+3473,Contagem,Minas Gerais,South,Brazil
+3474,Linares,Nuevo LeÃ³n,North,Mexico
+3475,Kozan,Adana,EMEA,Turkey
+3476,Senlis,Picardy,Central,France
+3477,Cherbourg-Octeville,Lower Normandy,Central,France
+3478,AewÅl-li,Jeju,North Asia,South Korea
+3479,Yaritagua,Yaracuy,South,Venezuela
+3480,Chatou,Ile-de-France,Central,France
+3481,Cipolletti,RÃ­o Negro,South,Argentina
+3482,Annonay,RhÃ´ne-Alpes,Central,France
+3483,Sonderborg,South Denmark,North,Denmark
+3484,Alanya,Antalya,EMEA,Turkey
+3485,Abakaliki,Ebonyi,Africa,Nigeria
+3486,Taldyqorghan,Almaty,EMEA,Kazakhstan
+3487,Castellammare di Stabia,Campania,South,Italy
+3488,Karaman,Karaman,EMEA,Turkey
+3489,Barbacena,Minas Gerais,South,Brazil
+3490,Huancayo,JunÃ­n,South,Peru
+3491,Ilo,Moquegua,South,Peru
+3492,Bad Waldsee,Baden-WÃ¼rttemberg,Central,Germany
+3493,Coudekerque-Branche,Nord-Pas-de-Calais,Central,France
+3494,Abreu e Lima,Pernambuco,South,Brazil
+3495,Venlo,Limburg,Central,Netherlands
+3496,Isparta,Isparta,EMEA,Turkey
+3497,Elbeuf,Upper Normandy,Central,France
+3498,Cuxhaven,Lower Saxony,Central,Germany
+3499,Oss,North Brabant,Central,Netherlands
+3500,CÃºa,Miranda,South,Venezuela
+3501,Chimbote,Ancash,South,Peru
+3502,Rize,Rize,EMEA,Turkey
+3503,Terneuzen,Zeeland,Central,Netherlands
+3504,Ambon,Maluku,Southeast Asia,Indonesia
+3505,Lingolsheim,Alsace,Central,France
+3506,Saint-Jean-de-la-Ruelle,Centre,Central,France
+3507,Kulob,Khatlon,EMEA,Tajikistan
+3508,Kadoma,Mashonaland West,Africa,Zimbabwe
+3509,Anyang,Gyeonggi,North Asia,South Korea
+3510,Manfredonia,Apulia,South,Italy
+3511,GuimarÃ£es,Braga,South,Portugal
+3512,Feira,Aveiro,South,Portugal
+3513,Loures,Lisboa,South,Portugal
+3514,Ulan Bator,Ulaanbaatar,North Asia,Mongolia
+3515,Cheonan,South Chungcheong,North Asia,South Korea
+3516,La Pintana,Santiago,South,Chile
+3517,Valle de La Pascua,GuÃ¡rico,South,Venezuela
+3518,Chincha Alta,Ica,South,Peru
+3519,Piura,Piura,South,Peru
+3520,Tinaquillo,Cojedes,South,Venezuela
+3521,Necochea,Provincia de Buenos Aires,South,Argentina
+3522,Santa Rosa,La Pampa,South,Argentina
+3523,Afyon,Afyonkarahisar,EMEA,Turkey
+3524,Tokat,Tokat,EMEA,Turkey
+3525,Kilis,Kilis,EMEA,Turkey
+3526,Ardahan,Ardahan,EMEA,Turkey
+3527,Siirt,Siirt,EMEA,Turkey
+3528,Edirne,Edirne,EMEA,Turkey
+3529,Felahiye,Kayseri,EMEA,Turkey
+3530,Tangerang,Jawa Barat,Southeast Asia,Indonesia
+3531,Taytay,Calabarzon,Southeast Asia,Philippines
+3532,Hardenberg,Overijssel,Central,Netherlands
+3533,Roermond,Limburg,Central,Netherlands
+3534,Arnhem,Gelderland,Central,Netherlands
+3535,Capelle aan den IJssel,South Holland,Central,Netherlands
+3536,Barneveld,Gelderland,Central,Netherlands
+3537,Doetinchem,Gelderland,Central,Netherlands
+3538,Aalen,Baden-WÃ¼rttemberg,Central,Germany
+3539,Saint-Pierre-des-Corps,Centre,Central,France
+3540,Saint-Cyr-sur-Loire,Centre,Central,France
+3541,Issoire,Auvergne,Central,France
+3542,Moulins,Auvergne,Central,France
+3543,Saint-Cloud,Ile-de-France,Central,France
+3544,Adelaide,South Australia,Oceania,Australia
+3545,Brisbane,Queensland,Oceania,Australia
+3546,Maryborough,Queensland,Oceania,Australia
+3547,Albany,Western Australia,Oceania,Australia
+3548,Perth,Western Australia,Oceania,Australia
+3549,Kwinana,Western Australia,Oceania,Australia
+3550,Melbourne,Victoria,Oceania,Australia
+3551,Gold Coast,Queensland,Oceania,Australia
+3552,Sydney,New South Wales,Oceania,Australia
+3553,Bunbury,Western Australia,Oceania,Australia
+3554,Geelong,Victoria,Oceania,Australia
+3555,Bendigo,Victoria,Oceania,Australia
+3556,Toowoomba,Queensland,Oceania,Australia
+3557,Bundaberg,Queensland,Oceania,Australia
+3558,Geraldton,Western Australia,Oceania,Australia
+3559,Ballarat,Victoria,Oceania,Australia
+3560,Melton,Victoria,Oceania,Australia
+3561,Mandurah,Western Australia,Oceania,Australia
+3562,Traralgon,Victoria,Oceania,Australia
+3563,Sunbury,Victoria,Oceania,Australia
+3564,Echuca,Victoria,Oceania,Australia
+3565,Wodonga,Victoria,Oceania,Australia
+3566,Mildura,Victoria,Oceania,Australia
+3567,Warrnambool,Victoria,Oceania,Australia
+3568,Caloundra,Queensland,Oceania,Australia
+3569,Cairns,Queensland,Oceania,Australia
+3570,Torquay,Queensland,Oceania,Australia
+3571,Rockhampton,Queensland,Oceania,Australia
+3572,Townsville,Queensland,Oceania,Australia
+3573,Mackay,Queensland,Oceania,Australia
+3574,Mount Isa,Queensland,Oceania,Australia
+3575,Gladstone,Queensland,Oceania,Australia
+3576,Launceston,Tasmania,Oceania,Australia
+3577,Armidale,New South Wales,Oceania,Australia
+3578,Griffith,New South Wales,Oceania,Australia
+3579,Coffs Harbour,New South Wales,Oceania,Australia
+3580,Houston,Texas,Central,United States
+3581,Huntsville,Texas,Central,United States
+3582,Lubbock,Texas,Central,United States
+3583,El Paso,Texas,Central,United States
+3584,Plano,Texas,Central,United States
+3585,Brownsville,Texas,Central,United States
+3586,San Antonio,Texas,Central,United States
+3587,Fort Worth,Texas,Central,United States
+3588,San Marcos,Texas,Central,United States
+3589,League City,Texas,Central,United States
+3590,Dallas,Texas,Central,United States
+3591,Texas City,Texas,Central,United States
+3592,Odessa,Texas,Central,United States
+3593,Corpus Christi,Texas,Central,United States
+3594,Garland,Texas,Central,United States
+3595,Carrollton,Texas,Central,United States
+3596,Mesquite,Texas,Central,United States
+3597,Arlington,Texas,Central,United States
+3598,Beaumont,Texas,Central,United States
+3599,Mcallen,Texas,Central,United States
+3600,Allen,Texas,Central,United States
+3601,Grand Prairie,Texas,Central,United States
+3602,Austin,Texas,Central,United States
+3603,Amarillo,Texas,Central,United States
+3604,Port Arthur,Texas,Central,United States
+3605,Harlingen,Texas,Central,United States
+3606,Bryan,Texas,Central,United States
+3607,Pasadena,Texas,Central,United States
+3608,Pharr,Texas,Central,United States
+3609,La Porte,Texas,Central,United States
+3610,Laredo,Texas,Central,United States
+3611,San Angelo,Texas,Central,United States
+3612,Richardson,Texas,Central,United States
+3613,Tyler,Texas,Central,United States
+3614,Frisco,Texas,Central,United States
+3615,Waco,Texas,Central,United States
+3616,Mansfield,Texas,Central,United States
+3617,Round Rock,Texas,Central,United States
+3618,College Station,Texas,Central,United States
+3619,Irving,Texas,Central,United States
+3620,Abilene,Texas,Central,United States
+3621,Edinburg,Texas,Central,United States
+3622,Deer Park,Texas,Central,United States
+3623,Missouri City,Texas,Central,United States
+3624,Bedford,Texas,Central,United States
+3625,Pearland,Texas,Central,United States
+3626,Lancaster,Pennsylvania,East,United States
+3627,Chester,Pennsylvania,East,United States
+3628,Reading,Pennsylvania,East,United States
+3629,Altoona,Pennsylvania,East,United States
+3630,Bethlehem,Pennsylvania,East,United States
+3631,Allentown,Pennsylvania,East,United States
+3632,York,Pennsylvania,East,United States
+3633,Philadelphia,Pennsylvania,East,United States
+3634,Chicago,Illinois,Central,United States
+3635,Naperville,Illinois,Central,United States
+3636,Romeoville,Illinois,Central,United States
+3637,Woodstock,Illinois,Central,United States
+3638,Elmhurst,Illinois,Central,United States
+3639,Buffalo Grove,Illinois,Central,United States
+3640,Decatur,Illinois,Central,United States
+3641,Peoria,Illinois,Central,United States
+3642,Aurora,Illinois,Central,United States
+3643,Oswego,Illinois,Central,United States
+3644,Bloomington,Illinois,Central,United States
+3645,Evanston,Illinois,Central,United States
+3646,Des Plaines,Illinois,Central,United States
+3647,Bolingbrook,Illinois,Central,United States
+3648,Skokie,Illinois,Central,United States
+3649,Saint Charles,Illinois,Central,United States
+3650,Park Ridge,Illinois,Central,United States
+3651,Normal,Illinois,Central,United States
+3652,Tinley Park,Illinois,Central,United States
+3653,Frankfort,Illinois,Central,United States
+3654,Carol Stream,Illinois,Central,United States
+3655,Highland Park,Illinois,Central,United States
+3656,Quincy,Illinois,Central,United States
+3657,Champaign,Illinois,Central,United States
+3658,Rockford,Illinois,Central,United States
+3659,Wheeling,Illinois,Central,United States
+3660,Danville,Illinois,Central,United States
+3661,Freeport,Illinois,Central,United States
+3662,Columbus,Ohio,East,United States
+3663,Parma,Ohio,East,United States
+3664,Medina,Ohio,East,United States
+3665,Cleveland,Ohio,East,United States
+3666,Troy,Ohio,East,United States
+3667,Springfield,Ohio,East,United States
+3668,Newark,Ohio,East,United States
+3669,Marion,Ohio,East,United States
+3670,Lancaster,Ohio,East,United States
+3671,Mentor,Ohio,East,United States
+3672,Toledo,Ohio,East,United States
+3673,Fairfield,Ohio,East,United States
+3674,Lorain,Ohio,East,United States
+3675,Akron,Ohio,East,United States
+3676,Bowling Green,Ohio,East,United States
+3677,Cincinnati,Ohio,East,United States
+3678,Lakewood,Ohio,East,United States
+3679,Kent,Ohio,East,United States
+3680,Dublin,Ohio,East,United States
+3681,Grove City,Ohio,East,United States
+3682,Mason,Ohio,East,United States
+3683,Cuyahoga Falls,Ohio,East,United States
+3684,Elyria,Ohio,East,United States
+3685,Jacksonville,Florida,South,United States
+3686,Denver,Colorado,West,United States
+3687,Miami,Florida,South,United States
+3688,Greenville,North Carolina,South,United States
+3689,Chandler,Arizona,West,United States
+3690,Charlotte,North Carolina,South,United States
+3691,Knoxville,Tennessee,South,United States
+3692,Jacksonville,North Carolina,South,United States
+3693,Louisville,Colorado,West,United States
+3694,Springfield,Oregon,West,United States
+3695,Concord,North Carolina,South,United States
+3696,Daytona Beach,Florida,South,United States
+3697,Mesa,Arizona,West,United States
+3698,Fort Lauderdale,Florida,South,United States
+3699,Hialeah,Florida,South,United States
+3700,Pembroke Pines,Florida,South,United States
+3701,Colorado Springs,Colorado,West,United States
+3702,Memphis,Tennessee,South,United States
+3703,Phoenix,Arizona,West,United States
+3704,Tallahassee,Florida,South,United States
+3705,Chattanooga,Tennessee,South,United States
+3706,Tampa,Florida,South,United States
+3707,Lakeland,Florida,South,United States
+3708,Aurora,Colorado,West,United States
+3709,Burlington,North Carolina,South,United States
+3710,Franklin,Tennessee,South,United States
+3711,Salem,Oregon,West,United States
+3712,Tucson,Arizona,West,United States
+3713,Gilbert,Arizona,West,United States
+3714,Nashville,Tennessee,South,United States
+3715,Columbia,Tennessee,South,United States
+3716,Redmond,Oregon,West,United States
+3717,Greensboro,North Carolina,South,United States
+3718,Jackson,Tennessee,South,United States
+3719,Scottsdale,Arizona,West,United States
+3720,Portland,Oregon,West,United States
+3721,Littleton,Colorado,West,United States
+3722,Pueblo,Colorado,West,United States
+3723,Fort Collins,Colorado,West,United States
+3724,Yuma,Arizona,West,United States
+3725,Parker,Colorado,West,United States
+3726,Peoria,Arizona,West,United States
+3727,Tempe,Arizona,West,United States
+3728,Medford,Oregon,West,United States
+3729,Glendale,Arizona,West,United States
+3730,Broomfield,Colorado,West,United States
+3731,Gresham,Oregon,West,United States
+3732,Tigard,Oregon,West,United States
+3733,Hillsboro,Oregon,West,United States
+3734,Loveland,Colorado,West,United States
+3735,Palm Coast,Florida,South,United States
+3736,Smyrna,Tennessee,South,United States
+3737,Raleigh,North Carolina,South,United States
+3738,Fayetteville,North Carolina,South,United States
+3739,Tamarac,Florida,South,United States
+3740,Durham,North Carolina,South,United States
+3741,Clarksville,Tennessee,South,United States
+3742,Wilmington,North Carolina,South,United States
+3743,Boca Raton,Florida,South,United States
+3744,Pensacola,Florida,South,United States
+3745,Johnson City,Tennessee,South,United States
+3746,Boynton Beach,Florida,South,United States
+3747,Hollywood,Florida,South,United States
+3748,Miramar,Florida,South,United States
+3749,Asheville,North Carolina,South,United States
+3750,Saint Petersburg,Florida,South,United States
+3751,Deltona,Florida,South,United States
+3752,Orlando,Florida,South,United States
+3753,Bristol,Tennessee,South,United States
+3754,Wilson,North Carolina,South,United States
+3755,Murfreesboro,Tennessee,South,United States
+3756,Plantation,Florida,South,United States
+3757,Gastonia,North Carolina,South,United States
+3758,Apopka,Florida,South,United States
+3759,Port Saint Lucie,Florida,South,United States
+3760,Hendersonville,Tennessee,South,United States
+3761,Thomasville,North Carolina,South,United States
+3762,Ormond Beach,Florida,South,United States
+3763,Sanford,Florida,South,United States
+3764,Hickory,North Carolina,South,United States
+3765,Lebanon,Tennessee,South,United States
+3766,Bartlett,Tennessee,South,United States
+3767,Cary,North Carolina,South,United States
+3768,Monroe,North Carolina,South,United States
+3769,Goldsboro,North Carolina,South,United States
+3770,Chapel Hill,North Carolina,South,United States
+3771,Everett,Washington,West,United States
+3772,Thornton,Colorado,West,United States
+3773,Longmont,Colorado,West,United States
+3774,Arvada,Colorado,West,United States
+3775,Englewood,Colorado,West,United States
+3776,Greeley,Colorado,West,United States
+3777,Commerce City,Colorado,West,United States
+3778,Eugene,Oregon,West,United States
+3779,Lewiston,Idaho,West,United States
+3780,Billings,Montana,West,United States
+3781,Rio Rancho,New Mexico,West,United States
+3782,Missoula,Montana,West,United States
+3783,Cheyenne,Wyoming,West,United States
+3784,Avondale,Arizona,West,United States
+3785,Bullhead City,Arizona,West,United States
+3786,Sierra Vista,Arizona,West,United States
+3787,Orland Park,Illinois,Central,United States
+3788,Glenview,Illinois,Central,United States
+3789,Arlington Heights,Illinois,Central,United States
+3790,Palatine,Illinois,Central,United States
+3791,Oak Park,Illinois,Central,United States
+3792,Hamilton,Ohio,East,United States
+3793,Coral Springs,Florida,South,United States
+3794,Delray Beach,Florida,South,United States
+3795,North Miami,Florida,South,United States
+3796,Homestead,Florida,South,United States
+3797,Jupiter,Florida,South,United States
+3798,Port Orange,Florida,South,United States
+3799,Pompano Beach,Florida,South,United States
+3800,Kissimmee,Florida,South,United States
+3801,Melbourne,Florida,South,United States
+3802,West Palm Beach,Florida,South,United States
+3803,Coral Gables,Florida,South,United States
+3804,Margate,Florida,South,United States
+3805,Cedar Hill,Texas,Central,United States
+3806,Baytown,Texas,Central,United States
+3807,Coppell,Texas,Central,United States
+3808,Haltom City,Texas,Central,United States
+3809,Grapevine,Texas,Central,United States
+3810,The Colony,Texas,Central,United States
+3811,Conroe,Texas,Central,United States
+3812,Keller,Texas,Central,United States
+3813,El Cajon,California,West,United States
+3814,Redding,California,West,United States
+3815,Lake Elsinore,California,West,United States
+3816,Dublin,California,West,United States
+3817,Ontario,California,West,United States
+3818,Whittier,California,West,United States
+3819,Redwood City,California,West,United States

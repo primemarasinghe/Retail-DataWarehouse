@@ -1,0 +1,13 @@
+shipping_key,ship.mode,order.priority
+1,Second Class,High
+2,Standard Class,Medium
+3,Standard Class,High
+4,Same Day,Critical
+5,Second Class,Medium
+6,Second Class,Critical
+7,First Class,Medium
+8,First Class,High
+9,Standard Class,Low
+10,First Class,Critical
+11,Same Day,Medium
+12,Same Day,High
